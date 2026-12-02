@@ -13,7 +13,7 @@ const editorRequire = createRequire(beautifyRequire.resolve('editorconfig/packag
 const semver = editorRequire('semver');
 const lock = require('../package-lock.json');
 
-for (const [name, minimum] of Object.entries({ 'follow-redirects': '1.16.2', glob: '14.0.2', minimatch: '11.0.1' })) {
+for (const [name, minimum] of Object.entries({ 'follow-redirects': '1.16.2', glob: '14.0.6', minimatch: '11.0.8' })) {
   test(`all locked ${name} copies include the reviewed security fix`, () => {
     const copies = Object.entries(lock.packages).filter(([key]) => key.endsWith(`node_modules/${name}`));
     assert(copies.length > 0);
