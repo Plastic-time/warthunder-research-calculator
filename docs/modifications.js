@@ -404,21 +404,49 @@
     svg.setAttribute("height", board.scrollHeight);
     svg.querySelectorAll("path.modification-link").forEach(path => path.remove());
     const active = new Set([...(ui.result?.includedIds || []), ...ui.researched, ...ui.unlocked]);
+    const tiles = [...board.querySelectorAll("[data-mod-id]")];
+    const byId = new Map(tiles.map(tile => [tile.dataset.modId, tile]));
+    const grid = getComputedStyle(board);
+    const halfColumnGap = parseFloat(grid.columnGap) / 2;
+    const halfRowGap = parseFloat(grid.rowGap) / 2;
     for (const mod of ui.data.mods) {
-      const target = board.querySelector(`[data-mod-id="${CSS.escape(mod.id)}"]`);
+      const target = byId.get(mod.id);
       if (!target) continue;
       for (const requiredId of mod.requires || []) {
-        const source = board.querySelector(`[data-mod-id="${CSS.escape(requiredId)}"]`);
+        const source = byId.get(requiredId);
         if (!source) continue;
         const from = source.getBoundingClientRect();
         const to = target.getBoundingClientRect();
-        const x1 = from.left + from.width / 2 - boardRect.left;
-        const y1 = from.bottom - boardRect.top - 3;
-        const x2 = to.left + to.width / 2 - boardRect.left;
-        const y2 = to.top - boardRect.top + 3;
-        const middle = y1 + Math.max(8, (y2 - y1) / 2);
         const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
-        path.setAttribute("d", `M ${x1} ${y1} V ${middle} H ${x2} V ${y2}`);
+        const sourceRow = Number(source.style.gridRow), targetRow = Number(target.style.gridRow);
+        const adjacent = sourceRow === targetRow
+          && Math.abs(Number(source.style.gridColumn) - Number(target.style.gridColumn)) === 1;
+        if (adjacent) {
+          const rightward = from.left < to.left;
+          const x1 = (rightward ? from.right : from.left) - boardRect.left;
+          const x2 = (rightward ? to.left : to.right) - boardRect.left;
+          const y = from.top + from.height / 2 - boardRect.top;
+          path.setAttribute("d", `M ${x1} ${y} H ${x2}`);
+        } else if (targetRow - sourceRow > 1
+          && (source.style.gridColumn !== target.style.gridColumn || tiles.some(tile =>
+            tile.style.gridColumn === source.style.gridColumn
+            && Number(tile.style.gridRow) > sourceRow && Number(tile.style.gridRow) < targetRow))) {
+          // Follow the gutters when a skipped tier would hide a direct connection.
+          const rightward = from.left < to.left;
+          const x1 = (rightward ? from.right : from.left) - boardRect.left;
+          const y1 = from.top + from.height / 2 - boardRect.top;
+          const lane = x1 + (rightward ? halfColumnGap : -halfColumnGap);
+          const y2 = to.top - boardRect.top;
+          const x2 = to.left + to.width * (lane < to.left - boardRect.left ? 0.25 : 0.75) - boardRect.left;
+          path.setAttribute("d", `M ${x1} ${y1} H ${lane} V ${y2 - halfRowGap} H ${x2} V ${y2}`);
+        } else {
+          const x1 = from.left + from.width / 2 - boardRect.left;
+          const y1 = from.bottom - boardRect.top - 3;
+          const x2 = to.left + to.width / 2 - boardRect.left;
+          const y2 = to.top - boardRect.top + 3;
+          const middle = y1 + Math.max(8, (y2 - y1) / 2);
+          path.setAttribute("d", `M ${x1} ${y1} V ${middle} H ${x2} V ${y2}`);
+        }
         path.setAttribute("class", `modification-link${active.has(mod.id) && active.has(requiredId) ? " active" : ""}`);
         path.setAttribute("marker-end", "url(#mod-arrow)");
         svg.append(path);
