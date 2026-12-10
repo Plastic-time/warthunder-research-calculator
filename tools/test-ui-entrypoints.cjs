@@ -68,12 +68,20 @@ for (const file of ['tree-search.js', 'tree-search.css', 'plan-storage.js', 'pla
   assert(fs.readFileSync(path.join(root, 'public', file)).equals(fs.readFileSync(path.join(root, 'docs', file))), `${file}: copies differ`);
 }
 assert(fs.readFileSync(path.join(root, 'public/assets/creator-avatar.jpg')).equals(fs.readFileSync(path.join(root, 'docs/assets/creator-avatar.jpg'))));
+const releaseNotes = fs.readFileSync(path.join(root, `doc/release-v${pkg.version}.md`), 'utf8');
+const releaseRuntimes = new Set([...releaseNotes.matchAll(/\.NET (\d+\.\d+\.\d+)/g)].map(match => match[1]));
+assert.equal(releaseRuntimes.size, 1, 'Expected one .NET runtime in the published release notes');
+const [releaseRuntime] = releaseRuntimes;
 for (const file of ['README.md', 'README.zh-CN.md']) {
   const text = fs.readFileSync(path.join(root, file), 'utf8');
   const downloads = [...text.matchAll(/https:\/\/github\.com\/Plastic-time\/warthunder-research-calculator\/releases\/download\/[^)\s]+/g)].map(match => match[0]);
   assert.deepEqual(downloads, [`https://github.com/Plastic-time/warthunder-research-calculator/releases/download/v${pkg.version}/WarThunderResearchCalculator-v${pkg.version}-portable.zip`]);
   assert(text.includes(`doc/release-v${pkg.version}.md`));
-  assert(text.includes(`.NET ${runtime}`), 'README runtime must match the bundled runtime');
+  const lines = text.split(/\r?\n/);
+  assert(lines.some(line => line.includes(downloads[0]) && line.includes(`.NET ${releaseRuntime}`)),
+    'README download must name the runtime from its published release notes');
+  assert(lines.some(line => !line.includes(downloads[0]) && line.includes(`.NET ${runtime}`)),
+    'README must also name the runtime used when building current source');
   assert(text.includes('<a href="https://space.bilibili.com/543495611">扑街的靓仔</a>'));
   const readme = cheerio.load(text);
   const image = readme('img[src="doc/assets/creator-avatar.svg"]');

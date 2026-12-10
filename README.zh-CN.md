@@ -22,6 +22,8 @@
 
 需要离线运行的话，Windows 用户可以下载 [v1.0.32 便携包](https://github.com/Plastic-time/warthunder-research-calculator/releases/download/v1.0.32/WarThunderResearchCalculator-v1.0.32-portable.zip)，解压后运行 `WarThunderResearchCalculator.exe`。压缩包自带 Node.js 24.22.3 和 .NET 10.0.15 安全更新，不用另装运行库。
 
+从当前源码打包的 Windows 启动器使用 .NET 10.0.16；上面的 v1.0.32 下载包未替换。
+
 覆盖陆战、空战、直升机、远洋与近岸舰队。界面和载具名称支持中文、英语、俄语、德语、法语、日语和西班牙语，第三方 Wiki 正文不由本项目翻译。
 
 > v1.0.32 新增 F-15EX 等九架飞机，修正 F-5E 与 JAS39A 配件，并修复更新检查对正式服版本的识别。下载包不会自动获得之后的网页更新，最新改动见[网页更新日志](doc/web-updates.md)。截图仅作界面示意。
