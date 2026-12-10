@@ -22,6 +22,8 @@ Open the [web app](https://plastic-time.github.io/warthunder-research-calculator
 
 Prefer to run it locally on Windows? Download the [v1.0.32 portable package](https://github.com/Plastic-time/warthunder-research-calculator/releases/download/v1.0.32/WarThunderResearchCalculator-v1.0.32-portable.zip), extract it, and run `WarThunderResearchCalculator.exe`. Node.js 24.22.3 and .NET 10.0.15 security updates are bundled, with nothing else to install.
 
+Windows launchers packaged from current source use .NET 10.0.16; the v1.0.32 download above is unchanged.
+
 Covers ground vehicles, aircraft, helicopters, bluewater fleets, and coastal fleets. Interface and vehicle names are available in Chinese, English, Russian, German, French, Japanese, and Spanish. Third-party Wiki articles are not translated by this project.
 
 > v1.0.32 adds nine aircraft including the F-15EX, corrects F-5E and JAS39A modifications, and fixes live-version detection in the update checker. The portable download does not receive later web updates—see the [web changelog](doc/web-updates.md#english) for recent changes. Screenshots are for illustration only.
