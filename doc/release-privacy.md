@@ -16,7 +16,7 @@ and common credential patterns. Findings omit the matched value. Read errors
 and regex timeouts fail the check; no target executable is loaded or run.
 The existing text, credential-filename and standalone PDB checks remain.
 
-`config/release-privacy-runtime-paths.json` contains 216 exact UTF-8 path hashes
+`config/release-privacy-runtime-paths.json` initially recorded 216 exact UTF-8 path hashes
 for public debug/source references in the shipped runtimes. They were checked
 in the v1.0.28 portable archive
 (SHA-256 `26885081f9dbfd7669e81386cc5fcab7f3287f4d4ad07392034464bdec53cef2`).
@@ -32,6 +32,13 @@ The 10.0.14 upgrade was verified using a locally compiled launcher EXE and DLL,
 not a new installer release. Its path hashes match the existing 216-entry set;
 no exception was added or broadened. Historical release notes and installers
 still describe their original runtime versions and have not been replaced.
+
+The 10.0.16 update added 16 exact SHA-256 path hashes from Microsoft build
+and debug references. Each was matched byte-for-byte against the hash-verified
+SDK win-x64 single-file host or the official NETCore runtime package (SHA-512
+verified against its NuGet catalog entry). The WindowsDesktop package was
+also verified. No path expression, filename, or whole binary was exempted.
+
 These exceptions never exempt an entire binary, directory prefix, or filename.
 A toolchain update that changes a path must fail pending review. Verify the
 runtime provenance before adding an exception; never allow a personal build

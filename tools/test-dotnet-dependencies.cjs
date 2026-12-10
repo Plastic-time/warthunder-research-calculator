@@ -19,13 +19,13 @@ test('desktop policy is wired into the launcher, source archives and both CI gat
   }
 });
 const entry = JSON.parse(fs.readFileSync(path.join(root, 'config/dependency-inventory.json'), 'utf8')).entries.find(e => e.kind === 'nuget');
-test('launcher pins the reviewed 10.0.15 runtime without restoring debug symbols', () => {
+test('launcher pins the reviewed 10.0.16 runtime without restoring debug symbols', () => {
   const project = fs.readFileSync(path.join(root, entry.project), 'utf8');
-  assert.match(project, /<RuntimeFrameworkVersion>10\.0\.15<\/RuntimeFrameworkVersion>/);
+  assert.match(project, /<RuntimeFrameworkVersion>10\.0\.16<\/RuntimeFrameworkVersion>/);
   assert.match(project, /<DebugType>none<\/DebugType>/);
   assert.match(project, /<DebugSymbols>false<\/DebugSymbols>/);
   const registry = JSON.parse(fs.readFileSync(path.join(root, 'config/release-privacy-runtime-paths.json'), 'utf8'));
-  assert.equal(registry.reviewedRuntime, '10.0.15');
+  assert.equal(registry.reviewedRuntime, '10.0.16');
   assert.deepEqual(registry.sources.map(source => source.package).sort(),
     ['microsoft.netcore.app.runtime.win-x64', 'microsoft.windowsdesktop.app.runtime.win-x64']);
   for (const source of registry.sources) {
@@ -33,10 +33,10 @@ test('launcher pins the reviewed 10.0.15 runtime without restoring debug symbols
     assert.equal(source.metadata, `https://api.nuget.org/v3/registration5-gz-semver2/${source.package}/${source.version}.json`);
     assert.equal(Buffer.from(source.sha512, 'base64').length, 64);
   }
-  validateRuntime({ ...metadata(), 'latest-runtime': '10.0.15', releases: [
-    { runtime: { version: '10.0.15' }, windowsdesktop: { version: '10.0.15' }, 'release-date': '2026-11-10' }
-  ] }, '10.0.15', Date.parse('2026-11-14'));
-  assert.throws(() => validateRuntime({ ...metadata(), 'latest-runtime': '10.0.15' }, '10.0.14'), /current patch/);
+  validateRuntime({ ...metadata(), 'latest-runtime': '10.0.16', releases: [
+    { runtime: { version: '10.0.16' }, windowsdesktop: { version: '10.0.16' }, 'release-date': '2026-12-08' }
+  ] }, '10.0.16', Date.parse('2026-12-10'));
+  assert.throws(() => validateRuntime({ ...metadata(), 'latest-runtime': '10.0.16' }, '10.0.15'), /current patch/);
 });
 const policy = () => ({ Properties: { TargetFramework: 'net10.0-windows', RuntimeIdentifier: 'win-x64',
   RuntimeFrameworkVersion: '10.0.13', SelfContained: 'true', NuGetAudit: 'true', NuGetAuditMode: 'all',
