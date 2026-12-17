@@ -4,6 +4,12 @@
 
 这里单独记录下载版本之后的网页改动，不代表发布了新的 Windows 包。
 
+## 2026-12-16 · Spectre 35
+
+- 按 [2.63.0.12 正式服](game-data-2.63.0.12.md)新增 38 辆载具，另补录中国活动车 T-34-85/TPO-50。美德各新增一条远洋舰队潜艇线。
+- 更新科技树前置、分组、费用和 6 处等级解锁数量。修复桌面服务读取旧前置表导致的路线漏算。
+- 更新配件研发费用、层级和箭头。56 辆载具支持动态 BR 预览。
+
 ## 2026-10-24 · 版本显示与介绍同步
 
 - 桌面“更多”菜单和手机页首显示最新核对版本 **2.59.0.86**，七语提示明确保留局部更新范围。
@@ -139,6 +145,12 @@
 ## English
 
 This log covers web updates after the downloadable release. These entries do not announce new Windows packages.
+
+### 2026-12-16 · Spectre 35
+
+- Added 38 vehicles from [live build 2.63.0.12](game-data-2.63.0.12.md) and the earlier Chinese T-34-85/TPO-50 reward. The US and German bluewater trees each have a submarine line.
+- Updated research links, folders, prices and six rank requirements. Fixed missing prerequisites in the desktop service.
+- Revised modification costs, tiers and prerequisites. Variable BR previews now cover 56 vehicles.
 
 ### 2026-10-24 · Version Display and Documentation
 

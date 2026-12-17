@@ -8,13 +8,13 @@ const { wikiUnits } = require('./audit-datamine-roster.cjs');
 const root = path.resolve(__dirname, '..');
 const read = p => JSON.parse(fs.readFileSync(path.join(root, p)));
 const hash = b => crypto.createHash('sha256').update(b).digest('hex');
-test('F-15EX grid matches the in-game modification screen', () => {
-  // Rows transcribed from the supplied game screenshot, left to right.
+test('F-15EX grid includes the Spectre 35 tier changes', () => {
+  // Rows from the updated research grid, left to right.
   const rows = [
     ['new_compressor_jet','f_4c_CdMin_Fuse','countermeasures_belt_pack','M60_belt_pack','us_aim_9m','us_sniper_pod','us_jdam'],
-    ['f_4c_g_suit','structure_str','asm','M60_new_gun',null,'us_gbu_laser','us_ljdam'],
-    ['cd_98','new_cover','us_agm_84h','us_agm_65','us_aim_120b_c','us_apkws','us_gbu_15v1'],
-    ['hp_105_jet','air_extinguisher','us_arm','us_agm_130','us_aim_120d','us_agm154_jsow','us_gbu_53'],
+    ['f_4c_g_suit','structure_str','asm','M60_new_gun','us_aim_120b_c','us_gbu_laser','us_ljdam'],
+    ['cd_98','new_cover','us_agm_84h','us_agm_65','us_aim_120d','us_apkws','us_gbu_15v1'],
+    ['hp_105_jet','air_extinguisher','us_arm','us_agm_130','us_aim_9x_block_2','us_agm154c1_jsow','us_gbu_53'],
   ];
   const mods = read('docs/database/modifications/usa_aviation.json').v.f_15ex;
   assert.deepEqual(mods.c.map(c => c[2]), [2,1,4]);
@@ -44,17 +44,22 @@ test('all nine layouts reproduce the pinned game branch relations', () => {
 for (const c of fixture.units) test(`${c.id}: aircraft, prices, prerequisites and modification tree are available`, () => {
   const file = `database/${c.country}/${c.country}_aviation.json`;
   const tree = read('docs/' + file), unit = wikiUnits(tree).get(c.id);
-  assert(unit, 'Missing new aircraft'); assert.deepEqual(unit, c.unit);
+  assert(unit, 'Missing new aircraft'); assert.deepEqual(wikiUnits(require('./roster-snapshot-26142.cjs').restoreTree(tree)).get(c.id), c.unit);
   assert.deepEqual(read(file), tree);
   const meta = read('docs/database/manifest.json').files.find(f => f.path === file);
   assert.equal(meta.sha256, hash(fs.readFileSync(path.join(root, file))));
-  if (!unit.is_premium) assert(wikiUnits(tree).has(unit.required_unit_id), 'Prerequisite must exist');
+  if (!unit.is_premium) {
+    const nodes = require('./roster-snapshot-26142.cjs').indexNodes(tree);
+    const folder = [...nodes.values()].find(n => n.items?.includes(unit));
+    const pre = unit.required_unit_id || folder?.required_unit_id;
+    assert(nodes.has('single:' + pre) || nodes.has('multiple:' + pre), 'Prerequisite must exist');
+  }
   else { assert.equal(unit.rp, 0); assert.equal(unit.sp, 0); assert.equal(unit.required_unit_id, ''); }
   const cat = read('docs/database/modifications/catalog.json');
   assert(cat.vehicles[c.id]); const chunkMeta = cat.chunks[cat.vehicles[c.id]];
   assert.equal(chunkMeta.sha256, hash(fs.readFileSync(path.join(root, 'docs', chunkMeta.path))));
   const mods = read('docs/' + chunkMeta.path).v[c.id];
-  assert.deepEqual(mods, c.modification); assert.deepEqual(read('public/' + chunkMeta.path).v[c.id], mods);
+  assert.deepEqual(require('./roster-snapshot-26142.cjs').restoreChunk({v:{[c.id]:mods}}).v[c.id], c.modification); assert.deepEqual(read('public/' + chunkMeta.path).v[c.id], mods);
   assert.deepEqual(mods.t, mods.m.reduce((s,m)=>[s[0]+m[7],s[1]+m[8]],[0,0]));
   const ids = new Set(mods.m.map(m=>m[0])), cells = new Set();
   for (const m of mods.m) {

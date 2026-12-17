@@ -1364,11 +1364,67 @@
       [
         {
           "type": "single",
-          "title": "Albatros",
-          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_type143_albatros.png",
+          "title": "Marder",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_type148_marder.png",
           "br": "3.7",
           "rp": 220000,
           "sp": 640000,
+          "data_unit_id": "germ_type148_marder",
+          "required_unit_id": "germ_minelayer_drache",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "V",
+          "research_country": "Germany",
+          "main_role": "Heavy boat",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/germ_type148_marder",
+            "rank": "V",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "3.7",
+              "RB": "3.7"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "3.7",
+                "RB": "3.7"
+              }
+            },
+            "research": "220,000",
+            "purchase": "640,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "ship",
+            "by_battle": {
+              "ship": {
+                "AB": "3.7",
+                "RB": "3.7",
+                "SB": "3.7"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
+          }
+        },
+        {
+          "type": "single",
+          "title": "Albatros",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_type143_albatros.png",
+          "br": "3.7",
+          "rp": 250000,
+          "sp": 700000,
           "data_unit_id": "germ_type143_albatros",
           "required_unit_id": "germ_minelayer_drache",
           "selected": false,
@@ -1401,6 +1457,13 @@
             "status": null,
             "fetched_at": "2026-09-19T06:32:50.141Z",
             "sha256": "7346e672009764f7aca857edd6f418ccbe53a69cef3bf0b80520a95b04e8e1bf"
+          },
+          "game_costs": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "rp": 250000,
+            "sl": 700000,
+            "provenance": "doc/game-data-2.63.0.12.md"
           }
         },
         {

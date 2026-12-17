@@ -92,7 +92,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.3",
+                "AB": "9.0",
                 "RB": "9.0",
                 "SB": "9.3"
               }
@@ -158,7 +158,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "8.7",
+                "AB": "9.0",
                 "RB": "9.0",
                 "SB": "9.3"
               }
@@ -268,7 +268,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.7",
+                "AB": "11.0",
                 "RB": "11.0",
                 "SB": "9.7"
               }
@@ -332,7 +332,7 @@
           "type": "single",
           "title": "A-129 International (p)",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/a_129_a.png",
-          "br": "11.0",
+          "br": "10.3",
           "rp": 0,
           "sp": 0,
           "data_unit_id": "a_129_a",
@@ -369,6 +369,16 @@
             "status": "Premium vehicle",
             "fetched_at": "2026-09-19T06:32:05.790Z",
             "sha256": "9e4873c51348c3c27dfa22b7cbea50c57514bead78f87c7e3e607fc57df098a2"
+          },
+          "game_battle_ratings": {
+            "context": "tank",
+            "by_battle": {
+              "tank": {
+                "AB": "10.3",
+                "RB": "10.3",
+                "SB": "9.7"
+              }
+            }
           }
         }
       ]
@@ -385,7 +395,7 @@
           "type": "single",
           "title": "A129CBT",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/a_129_cbt.png",
-          "br": "11.3",
+          "br": "10.3",
           "rp": 400000,
           "sp": 1020000,
           "data_unit_id": "a_129_cbt",
@@ -427,8 +437,8 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.7",
-                "RB": "11.3",
+                "AB": "10.3",
+                "RB": "10.3",
                 "SB": "9.7"
               }
             }
@@ -438,7 +448,7 @@
           "type": "single",
           "title": "AH-129D",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/a_129_d.png",
-          "br": "13.0",
+          "br": "11.3",
           "rp": 400000,
           "sp": 1030000,
           "data_unit_id": "a_129_d",
@@ -480,9 +490,9 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "11.0",
-                "RB": "13.0",
-                "SB": "11.7"
+                "AB": "11.3",
+                "RB": "11.3",
+                "SB": "11.3"
               }
             }
           }

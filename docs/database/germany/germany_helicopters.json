@@ -94,7 +94,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "8.7",
+                "AB": "9.0",
                 "RB": "9.0",
                 "SB": "8.7"
               }
@@ -267,7 +267,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.3",
+                "AB": "9.0",
                 "RB": "9.0",
                 "SB": "9.3"
               }
@@ -548,7 +548,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.0",
+                "AB": "13.0",
                 "RB": "13.0",
                 "SB": "12.7"
               }
@@ -561,7 +561,7 @@
           "type": "single",
           "title": "EC-665 Tiger UHT",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/tiger_uht.png",
-          "br": "13.0",
+          "br": "10.7",
           "rp": 400000,
           "sp": 1020000,
           "data_unit_id": "tiger_uht",
@@ -603,9 +603,9 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.0",
-                "RB": "13.0",
-                "SB": "10.7"
+                "AB": "10.7",
+                "RB": "10.7",
+                "SB": "10.3"
               }
             }
           }
@@ -660,7 +660,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "11.3",
                 "RB": "11.3",
                 "SB": "10.7"
               }

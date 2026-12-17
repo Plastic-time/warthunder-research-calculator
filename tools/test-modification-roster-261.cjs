@@ -11,7 +11,7 @@ const window = {};
 const previous = require('./fixtures/modification-roster-261-previous.json');
 let added = 0, removed = 0;
 for (const [id, record] of Object.entries(previous.vehicles)) {
-  const current = vehicle(id);
+  const current = require('./fixtures/roster-before-263.json').vehicles[id]?.before || vehicle(id);
   assert.equal(crypto.createHash('sha256').update(JSON.stringify(current) + '\n').digest('hex'), record.afterHash, id);
   const oldIds = new Set(record.before.m.map(row => row[0]));
   const newIds = new Set(current.m.map(row => row[0]));
@@ -24,6 +24,11 @@ for (const [id, levels] of Object.entries(window.WTCustomBattleRatings)) {
   const keys = new Set(vehicle(id).m.map(row => row[0]));
   for (const level of levels) for (const key of level.mods) assert(keys.has(key), id + '/' + key);
 }
+assert.equal(Object.keys(window.WTCustomBattleRatings).length, 56);
+assert.deepEqual(Array.from(window.WTCustomBattleRatings.mig_29_9_12_sniper,
+  level => [level.air, level.ground, ...level.mods]), [
+  ['12.3', '11.3'], ['12.7', '11.7', 'mig_29_r_27er1'], ['13.0', '12.0', 'mig_29_r_73'],
+]);
 const bison = vehicle('mig-21_bison');
 const rvv = bison.m.find(row => row[0] === 'mig_21_bison_r_77e');
 assert.equal(rvv[2], 4);

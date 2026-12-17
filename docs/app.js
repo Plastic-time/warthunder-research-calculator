@@ -109,6 +109,7 @@ const zh = {
     "Interceptor": "截击机",
     "Jet fighter": "喷气战斗机",
     "Helicopter": "直升机",
+    "Submarine": "潜艇",
     "Destroyer": "驱逐舰",
     "Light cruiser": "轻巡洋舰",
     "Heavy cruiser": "重巡洋舰",

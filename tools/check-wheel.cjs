@@ -157,7 +157,7 @@ async function main() {
             return {trees:report.length, units:report.reduce((a,b)=>a+b,0), selected, dependent, gateComplete, rankRailClean, initialLabels};
           })()`);
           assert.equal(smoke.trees, 50);
-          assert.equal(smoke.units, 3278);
+          assert.equal(smoke.units, 3317);
           assert.deepEqual(smoke.selected, {rp:'2,900',sl:'700'});
           assert.deepEqual(smoke.dependent, smoke.selected);
           assert.equal(smoke.gateComplete, true, 'Restore rank unlock count and completed gate');
@@ -461,18 +461,18 @@ async function main() {
             };
           })()`);
           assert.equal(modifications.open, true);
-          assert.equal(modifications.tiles, 25);
+          assert.equal(modifications.tiles, 26);
           assert.equal(modifications.categories, 3);
           assert.deepEqual(modifications.manual, {
-            rp: '17,000', sl: '26,000', status: '手动选择 1 · 当前预算仅统计所选配件',
-            tiers: ['I0/1', 'II0/3', 'III0/3', 'IV1'],
+            rp: '13,000', sl: '20,000', status: '手动选择 1 · 当前预算仅统计所选配件',
+            tiers: ['I0/1', 'II0/3', 'III1/3', 'IV0'],
           });
-          assert.equal(modifications.rp, '110,000');
-          assert.equal(modifications.sl, '168,000');
-          assert(modifications.status.includes('自动加入 8'));
+          assert.equal(modifications.rp, '61,000');
+          assert.equal(modifications.sl, '93,000');
+          assert(modifications.status.includes('自动加入 5'));
           assert.deepEqual(modifications.dependencyIds, ['cn_pl12', 'cn_pl8b']);
-          assert(modifications.dependencies === 2 && modifications.fillers >= 4 && modifications.activeLinks >= 2, JSON.stringify(modifications));
-          assert(modifications.tiers[0].includes('2/1') && modifications.tiers[1].includes('3/3') && modifications.tiers[2].includes('3/3'));
+          assert(modifications.dependencies === 2 && modifications.fillers >= 2 && modifications.activeLinks >= 2, JSON.stringify(modifications));
+          assert(modifications.tiers[0].includes('2/1') && modifications.tiers[1].includes('3/3') && modifications.tiers[2].includes('1/3'));
           console.log(JSON.stringify({label:`j16-modifications-${width}`, ...modifications}));
           assert(modifications.flatTile && modifications.darkPanel && modifications.horizontalAtSmallWidth && modifications.footerVisible && modifications.didNotSelectVehicle && modifications.iconsLoaded);
           console.log(JSON.stringify({label:`j16-modifications-${width}-pass`, pass:true}));

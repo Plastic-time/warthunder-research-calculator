@@ -70,7 +70,9 @@ function readTree(country, type) {
 
   const raw = JSON.parse(fs.readFileSync(file, "utf-8"));
   const tree = Array.isArray(raw) ? raw : raw.data || [];
-  return normalizeSpecialVehicleCosts(enrichTreeRanks(applyShopDependencies(tree, country, type), country, type));
+  // Bundled trees already carry the reviewed prerequisites used by Pages.
+  // The shop overrides apply only to freshly fetched Wiki layouts.
+  return normalizeSpecialVehicleCosts(enrichTreeRanks(tree, country, type));
 }
 
 function getUnlockQuantity(country, type, rank) {

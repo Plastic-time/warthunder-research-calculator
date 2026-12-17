@@ -156,7 +156,7 @@ async function main() {
         assert.equal(paid.selected, 1);
         assert.deepEqual(paid.budget, [target[7].toLocaleString('en-US'), target[8].toLocaleString('en-US')]);
         await action('calculate');
-        assert.deepEqual((await snapshot()).budget, ['110,000', '168,000']);
+        assert.deepEqual((await snapshot()).budget, ['61,000', '93,000']);
         await evaluate(`document.querySelector('[data-mod-id="cn_pl12a"]').dispatchEvent(new MouseEvent('contextmenu', { bubbles: true, cancelable: true }))`);
         paid = await snapshot();
         assert.equal(paid.selected, 0);

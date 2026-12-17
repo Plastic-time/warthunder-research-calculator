@@ -9,27 +9,29 @@ const names = require('../docs/vehicle-names.json');
 const snapshot = (country, type) => require('../docs/database/' + country + '/' + country + '_' + type + '.json');
 
 test('all reviewed roster entries appear once with a localized name and a complete modification tree', () => {
-  const review = manifest.rosterUpdate;
-  assert.equal(review?.commit, '4268c8d0acfeeb8ba175176fabce053ceb74702f');
-  assert.equal(new Set(review.ids).size, 31);
-  const seen = [];
-  for (const [tree, audit] of Object.entries(roster.trees)) {
-    const [country, type] = tree.split('/');
-    for (const [id, unit] of wikiUnits(snapshot(country, type))) {
-      if (!review.ids.includes(id)) continue;
-      seen.push(id);
-      const meta = catalog.chunks[catalog.vehicles[id]];
-      const vehicle = require('../docs/' + meta.path).v[id];
-      assert.equal(catalog.vehicles[id], country + '_' + type);
-      assert.equal(vehicle.gameSource.commit, review.commit);
-      assert.deepEqual(vehicle.t, vehicle.m.reduce(([rp, sl], row) => [rp + row[7], sl + row[8]], [0, 0]));
-      assert.equal(new Set(vehicle.m.map(row => row.slice(1, 4).join('/'))).size, vehicle.m.length);
-      assert.equal(unit.game_source.commit, review.commit);
-      assert.equal(audit.units[id].matched, true);
-      assert.deepEqual(Object.keys(names.names[id]).sort(), ['de','en','es','fr','ja','ru','zh']);
+  assert.equal(manifest.rosterUpdate.commit, '4268c8d0acfeeb8ba175176fabce053ceb74702f');
+  assert.equal(manifest.spectre35.commit, '9c22889555881fc55987a54d597b5f6f84410208');
+  for (const review of [manifest.rosterUpdate, manifest.spectre35]) {
+    assert.equal(new Set(review.ids).size, review === manifest.spectre35 ? 39 : 31);
+    const seen = [];
+    for (const [tree, audit] of Object.entries(roster.trees)) {
+      const [country, type] = tree.split('/');
+      for (const [id, unit] of wikiUnits(snapshot(country, type))) {
+        if (!review.ids.includes(id)) continue;
+        seen.push(id);
+        const meta = catalog.chunks[catalog.vehicles[id]];
+        const vehicle = require('../docs/' + meta.path).v[id];
+        assert.equal(catalog.vehicles[id], country + '_' + type);
+        assert.equal(vehicle.gameSource.commit, review.commit);
+        assert.deepEqual(vehicle.t, vehicle.m.reduce(([rp, sl], row) => [rp + row[7], sl + row[8]], [0, 0]));
+        assert.equal(new Set(vehicle.m.map(row => row.slice(1, 4).join('/'))).size, vehicle.m.length);
+        assert.equal(unit.game_source.commit, review.commit);
+        assert.equal(audit.units[id].matched, true);
+        assert.deepEqual(Object.keys(names.names[id]).sort(), ['de','en','es','fr','ja','ru','zh']);
+      }
     }
+    assert.deepEqual(seen.sort(), [...review.ids].sort());
   }
-  assert.deepEqual(seen.sort(), [...review.ids].sort());
 });
 
 test('the PCE-842 event uses live battle ratings and excludes internal vehicle prices', () => {

@@ -32,10 +32,10 @@ test('October 29 default RB ratings use the correct battle context without chang
 
 test('A-10A keeps air RB separate from its changed ground-battle RB', () => {
   const aircraft = unit('usa', 'aviation', 'a_10a_early');
-  assert.equal(aircraft.br, '10.3');
+  assert.equal(aircraft.br, '9.0');
   assert.equal(aircraft.game_battle_ratings?.context, 'air');
-  assert.equal(aircraft.game_battle_ratings?.by_battle.air.RB, '10.3');
-  assert.equal(aircraft.game_battle_ratings?.by_battle.tank.RB, '11.0');
+  assert.equal(aircraft.game_battle_ratings?.by_battle.air.RB, '9.0');
+  assert.equal(aircraft.game_battle_ratings?.by_battle.tank.RB, '9.7');
   assert.equal(aircraft.wiki.battle_ratings_by_battle.tank.RB, '10.3', 'Original Wiki evidence stays historical');
 });
 

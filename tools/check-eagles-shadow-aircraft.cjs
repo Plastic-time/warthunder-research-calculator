@@ -5,7 +5,9 @@ const { once } = require('node:events');
 const express = require('express');
 const { chromium } = require('playwright');
 const { launchOptions } = require('./browser-test-runtime.cjs');
+const { wikiUnits } = require('./audit-datamine-roster.cjs');
 const fixture = require('../config/eagles-shadow-aircraft.json');
+const catalog = require('../docs/database/modifications/catalog.json');
 async function main() {
   const app = express();
   app.use('/pages', express.static(path.resolve('docs'))); app.use(require('../main'));
@@ -18,11 +20,15 @@ async function main() {
       const errors = []; page.on('pageerror', e => errors.push(e.message));
       await page.goto(`http://127.0.0.1:${server.address().port}/${mode === 'pages' ? 'pages/' : ''}`);
       await page.waitForFunction(() => typeof state !== 'undefined' && state.units.length && !treeSelectionLoading);
-      for (const c of fixture.units) {
+      for (const { id, country } of fixture.units) {
+        const unit = wikiUnits(require('../docs/database/' + country + '/' + country + '_aviation.json')).get(id);
+        const modification = require('../docs/' + catalog.chunks[catalog.vehicles[id]].path).v[id];
+        const c = { id, country, unit, modification };
         await page.evaluate(async country => { els.countrySelect.value = country; els.typeSelect.value = 'aviation'; await loadTree(); }, c.country);
         await page.waitForFunction(id => state.unitMap.has(id) && !treeSelectionLoading && window.ModificationWorkbench?.hasVehicle(id), c.id);
         const actual = await page.evaluate(id => { const u = state.unitMap.get(id); return [u.rp,u.sp,u.required_unit_id]; }, c.id);
-        assert.deepEqual(actual, [c.unit.rp,c.unit.sp,c.unit.required_unit_id]);
+        const folder = id === 'firefly_mk1_thailand' ? 'firefly_p1y1_group' : null;
+        assert.deepEqual(actual, [unit.rp, unit.sp, folder ? 'd4y3' : unit.required_unit_id]);
         const card = page.locator('.unit-tile[data-unit-id="' + c.id + '"]');
         await card.scrollIntoViewIfNeeded();
         await card.locator('img').first().evaluate(img => img.decode());
@@ -50,8 +56,8 @@ async function main() {
           const dependencies = await dialog.locator('.modification-tile.dependency').evaluateAll(
             nodes => nodes.map(node => node.dataset.modId).sort());
           assert.deepEqual(dependencies, ['us_gbu_laser', 'us_sniper_pod']);
-          assert.equal(await dialog.locator('#modificationRp').innerText(), '32,800');
-          assert.equal(await dialog.locator('#modificationSl').innerText(), '50,000');
+          assert.equal(await dialog.locator('#modificationRp').innerText(), '28,600');
+          assert.equal(await dialog.locator('#modificationSl').innerText(), '44,000');
           const horizontalLink = await dialog.evaluate(async el => {
             await new Promise(requestAnimationFrame);
             const rect = selector => el.querySelector(selector).getBoundingClientRect();

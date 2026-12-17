@@ -1281,6 +1281,68 @@
       [
         {
           "type": "single",
+          "title": "Mark VI",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/us_mark6.png",
+          "br": "3.7",
+          "rp": 0,
+          "sp": 0,
+          "data_unit_id": "us_mark6",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "prem",
+          "details": true,
+          "rank": "IV",
+          "research_country": "USA",
+          "main_role": "Boat",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": true,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/us_mark6",
+            "rank": "IV",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "3.7",
+              "RB": "3.7"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "3.7",
+                "RB": "3.7"
+              }
+            },
+            "research": null,
+            "purchase": "4,880",
+            "purchase_currency": "GE",
+            "status": "Premium vehicle"
+          },
+          "game_battle_ratings": {
+            "context": "ship",
+            "by_battle": {
+              "ship": {
+                "AB": "3.7",
+                "RB": "3.7",
+                "SB": "3.7"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://wiki.warthunder.com/unit/us_mark6",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data",
+            "acquisition": {
+              "type": "golden-eagles",
+              "price": 4880,
+              "currency": "GE",
+              "url": "https://wiki.warthunder.com/unit/us_mark6"
+            }
+          }
+        },
+        {
+          "type": "single",
           "title": "PCE-842",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/us_pce_842_class.png",
           "br": "3.0",

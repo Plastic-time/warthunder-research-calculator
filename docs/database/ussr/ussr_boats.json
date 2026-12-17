@@ -727,6 +727,68 @@
             "fetched_at": "2026-09-19T06:32:53.704Z",
             "sha256": "63f6be913e937e3d607c582d8df73f7d184613f01f4583f7d4dc2dcbba3096a6"
           }
+        },
+        {
+          "type": "single",
+          "title": "TK-1003",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/ussr_tk_1003.png",
+          "br": "2.3",
+          "rp": 0,
+          "sp": 0,
+          "data_unit_id": "ussr_tk_1003",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "prem",
+          "details": true,
+          "rank": "II",
+          "research_country": "USSR",
+          "main_role": "Boat",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": true,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/ussr_tk_1003",
+            "rank": "II",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "2.3",
+              "RB": "2.3"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "2.3",
+                "RB": "2.3"
+              }
+            },
+            "research": null,
+            "purchase": "1,150",
+            "purchase_currency": "GE",
+            "status": "Premium vehicle"
+          },
+          "game_battle_ratings": {
+            "context": "ship",
+            "by_battle": {
+              "ship": {
+                "AB": "2.3",
+                "RB": "2.3",
+                "SB": "2.3"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://wiki.warthunder.com/unit/ussr_tk_1003",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data",
+            "acquisition": {
+              "type": "golden-eagles",
+              "price": 1150,
+              "currency": "GE",
+              "url": "https://wiki.warthunder.com/unit/ussr_tk_1003"
+            }
+          }
         }
       ],
       [

@@ -1421,7 +1421,72 @@
           }
         }
       ],
-      []
+      [
+        {
+          "type": "single",
+          "title": "T-34-85 (TPO-50)",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/cn_t_34_85_tpo_50.png",
+          "br": "5.7",
+          "rp": 0,
+          "sp": 0,
+          "data_unit_id": "cn_t_34_85_tpo_50",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "prem",
+          "details": true,
+          "rank": "III",
+          "research_country": "China",
+          "main_role": "Medium tank",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": true,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/cn_t_34_85_tpo_50",
+            "rank": "III",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "5.7",
+              "RB": "5.7",
+              "SB": "5.7"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "5.7",
+                "RB": "5.7",
+                "SB": "5.7"
+              }
+            },
+            "research": null,
+            "purchase": null,
+            "purchase_currency": null,
+            "status": "Premium vehicle"
+          },
+          "game_battle_ratings": {
+            "context": "tank",
+            "by_battle": {
+              "tank": {
+                "AB": "5.7",
+                "RB": "5.7",
+                "SB": "5.7"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://wiki.warthunder.com/unit/cn_t_34_85_tpo_50",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data",
+            "acquisition": {
+              "type": "event",
+              "channel": "vehicle-event",
+              "url": "https://wiki.warthunder.com/unit/cn_t_34_85_tpo_50"
+            },
+            "cost_policy": "reward-excluded-from-ordinary-research"
+          }
+        }
+      ]
     ],
     "selected": [],
     "unlock_quantity": null,
@@ -4148,6 +4213,64 @@
             "status": null,
             "fetched_at": "2026-09-19T06:29:01.470Z",
             "sha256": "e2e95c122f35b84812610a06187d8567454504b2347953aa4b9e77838633a3ce"
+          }
+        },
+        {
+          "type": "single",
+          "title": "VN20",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/cn_vn_20.png",
+          "br": "11.3",
+          "rp": 350000,
+          "sp": 950000,
+          "data_unit_id": "cn_vn_20",
+          "required_unit_id": "cn_zbd_04a",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "VII",
+          "research_country": "China",
+          "main_role": "Light tank",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/cn_vn_20",
+            "rank": "VII",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "11.3",
+              "RB": "11.3",
+              "SB": "11.3"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "11.3",
+                "RB": "11.3",
+                "SB": "11.3"
+              }
+            },
+            "research": "350,000",
+            "purchase": "950,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "tank",
+            "by_battle": {
+              "tank": {
+                "AB": "11.3",
+                "RB": "11.3",
+                "SB": "11.3"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
           }
         }
       ]

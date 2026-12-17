@@ -4,8 +4,8 @@
   "verified_at": "2026-09-19T06:41:19.929Z",
   "battle_rating_mode": "RB",
   "tree_count": 50,
-  "unit_count": 3278,
-  "unique_units": 3278,
+  "unit_count": 3317,
+  "unique_units": 3317,
   "failures": [],
   "limitations": [
     "Wiki rank unlock counts are unavailable; the calculator retains the existing dict/unlock_quantity.js rules separately from this source snapshot.",
@@ -15,8 +15,8 @@
   "files": [
     {
       "path": "database/usa/usa_ground.json",
-      "units": 156,
-      "sha256": "313b4b60c582f17191d5319c2b3378bbf9ce419e580b6b835c1401058ea7f3fa",
+      "units": 157,
+      "sha256": "7c61f70f836309cc91089347d7398066ed7266750236cd23647413c39c52651e",
       "tree_source_sha256": "331b0c504d2bbdec6174ce12b7c83d98ce1e35464bbaec35c97730fb699bee35",
       "added": [
         "us_m7"
@@ -25,8 +25,8 @@
     },
     {
       "path": "database/germany/germany_ground.json",
-      "units": 180,
-      "sha256": "dc0e8855ef4f8b5ef3b5e29e5444ba7ba8dc8dea9911fcc1c7edd6782f4ed195",
+      "units": 181,
+      "sha256": "0af042f1be2cb9fe68fadb44cad8df77e76ae9f5107c42b7f36389b2a3ba3a0f",
       "tree_source_sha256": "331b0c504d2bbdec6174ce12b7c83d98ce1e35464bbaec35c97730fb699bee35",
       "added": [
         "germ_hummel",
@@ -40,8 +40,8 @@
     },
     {
       "path": "database/ussr/ussr_ground.json",
-      "units": 195,
-      "sha256": "473c10ee55eaa556b2817dc10bd1b60ad08e30f80c39d21894eada4e8b13d28e",
+      "units": 196,
+      "sha256": "cffe342a88e548d45f3249b3f1ff21e0e0ca2062831f96b8a6fd8616e705f28f",
       "tree_source_sha256": "331b0c504d2bbdec6174ce12b7c83d98ce1e35464bbaec35c97730fb699bee35",
       "added": [
         "ussr_t_44_kit_4rank",
@@ -68,8 +68,8 @@
     },
     {
       "path": "database/japan/japan_ground.json",
-      "units": 88,
-      "sha256": "c21be1595f6f9f829f735182085c5fd8d5d7a8476ed384636b61cf95844b7f33",
+      "units": 89,
+      "sha256": "45395f34a860766967f7135465e28ef45f092913a57f6154f6f5de3df69d00ab",
       "tree_source_sha256": "331b0c504d2bbdec6174ce12b7c83d98ce1e35464bbaec35c97730fb699bee35",
       "added": [
         "jp_harimau",
@@ -80,8 +80,8 @@
     },
     {
       "path": "database/china/china_ground.json",
-      "units": 100,
-      "sha256": "4074de0414346894fc696920dfbe8cd1e5b4362d100d374cca84a9a69e29c3e5",
+      "units": 102,
+      "sha256": "979d062981e8651cb36b8ed54975f447af3f86c772422585b1e83f1dc95b006f",
       "tree_source_sha256": "331b0c504d2bbdec6174ce12b7c83d98ce1e35464bbaec35c97730fb699bee35",
       "added": [
         "cn_plz_45",
@@ -93,8 +93,8 @@
     },
     {
       "path": "database/italy/italy_ground.json",
-      "units": 110,
-      "sha256": "b03b43b9b651c01943bfc40e5c3d730a2d7b13836ca523d1816cb2242a91c1c1",
+      "units": 111,
+      "sha256": "54b204013d757c367809ededb6536602efe664c6fe83c95283bb3807d8845325",
       "tree_source_sha256": "331b0c504d2bbdec6174ce12b7c83d98ce1e35464bbaec35c97730fb699bee35",
       "added": [
         "it_palmaria",
@@ -105,8 +105,8 @@
     },
     {
       "path": "database/france/france_ground.json",
-      "units": 108,
-      "sha256": "b75b4a1db32bee0ba1a20860bbc02e3e3b0a2886733a8fdf2ad7faeb19f9d8a0",
+      "units": 109,
+      "sha256": "fe268d706e9f44965291a0db286576652ab5b111ebc886c9a1644e50d42b5fdc",
       "tree_source_sha256": "331b0c504d2bbdec6174ce12b7c83d98ce1e35464bbaec35c97730fb699bee35",
       "added": [
         "fr_arl_44_mod",
@@ -140,8 +140,8 @@
     },
     {
       "path": "database/usa/usa_aviation.json",
-      "units": 202,
-      "sha256": "b711fd6f2c87dfe1957d6748e230782b52d8a76bd270304fb1ce2a96593101f9",
+      "units": 204,
+      "sha256": "f9cd9441e1d61e65ad90eb44fe23e3b286031db9742fa0e33df5f8e75b32cfb3",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "f_102a_late",
@@ -155,8 +155,8 @@
     },
     {
       "path": "database/germany/germany_aviation.json",
-      "units": 189,
-      "sha256": "04147547ad70983d937b0b59c810acf15f8d749696880fa5e9bf7a8acb4c1686",
+      "units": 191,
+      "sha256": "8ee4ccef93b58ae20dcb253c31dbf50ea298e2b2f9b3e0e229feff972bb83242",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "fw_189c_0",
@@ -170,8 +170,8 @@
     },
     {
       "path": "database/ussr/ussr_aviation.json",
-      "units": 199,
-      "sha256": "154d6fde006a27523bd3bdfe9b2086f87aacc46b9509459bbe19de8be7905024",
+      "units": 201,
+      "sha256": "628c031f8b7183ed805a5cbbc37593b63479e1319896b3ee5ca3efebecefa074",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "mig_35"
@@ -180,8 +180,8 @@
     },
     {
       "path": "database/britain/britain_aviation.json",
-      "units": 165,
-      "sha256": "1cc8caf4b03ded0d6b7637f59076bc96a8540b5242365168661b3df32bca63a1",
+      "units": 167,
+      "sha256": "09befcab3cf3ad4bdae2d9e46c922fed69735c9394c155fcb922a367a86b5ae4",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "hawk_t1a_early",
@@ -192,8 +192,8 @@
     },
     {
       "path": "database/japan/japan_aviation.json",
-      "units": 142,
-      "sha256": "baa86f58a231447efc92632fe991b69c60d2a28b70b035c6a4fe191fe88f6e82",
+      "units": 144,
+      "sha256": "f9f109069f0c57edd73ab4f845951d377e51f04685c4a52a39bf31ab832dcc66",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "ki_93_1_ko",
@@ -205,8 +205,8 @@
     },
     {
       "path": "database/china/china_aviation.json",
-      "units": 90,
-      "sha256": "488f5594e56052845515164fcb48c965289a2d4b130440a038d858675144cd4f",
+      "units": 92,
+      "sha256": "8d8c666a259bfe0ad1c826ff3cd5452265f85b041614f75092fcbff4c98cbd57",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "j_16"
@@ -215,8 +215,8 @@
     },
     {
       "path": "database/italy/italy_aviation.json",
-      "units": 111,
-      "sha256": "3cc857acaf5531394e5298b278464f89f95af48ba16110fb591a25666d9dd0b6",
+      "units": 112,
+      "sha256": "405cdac07d0c478ac7551979f0f22cf0975d7e414b8de977d032352456f8a611",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "iar_81c_db_605"
@@ -225,8 +225,8 @@
     },
     {
       "path": "database/france/france_aviation.json",
-      "units": 114,
-      "sha256": "0f736136d24496e1030735e2f46790839e6816ac329202d3841151a180b5e0d8",
+      "units": 116,
+      "sha256": "4809ef126d07735cf449429f47bb52ad6b768e23d2c0572942bd8e5bee384671",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "se_203"
@@ -235,8 +235,8 @@
     },
     {
       "path": "database/sweden/sweden_aviation.json",
-      "units": 76,
-      "sha256": "88880b5e6acdb59b1c01b78243949bd9ebd9d6f4598b715da9048c8a35aaf42a",
+      "units": 77,
+      "sha256": "88f2c30713decfba5173c86a36828bc2de3429a2949c2083eb0e1e9ce6e5a558",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "saab_j35j",
@@ -246,8 +246,8 @@
     },
     {
       "path": "database/israel/israel_aviation.json",
-      "units": 50,
-      "sha256": "50a4f6b47c5f5ba32109ebfd96a5c33196bf20999ef5792d62c3acdec765270a",
+      "units": 51,
+      "sha256": "5ff423f988cfe24faa0b525765ba43cf74e048b5dd18db746e02cff7b8ba2e8e",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "sb2c_5_greece",
@@ -268,7 +268,7 @@
     {
       "path": "database/usa/usa_helicopters.json",
       "units": 19,
-      "sha256": "1b514b0f3e376d52ad625feb0d1a636145555bc40de0c581b2aa877d66fa1b89",
+      "sha256": "7300a2f72c6679307e7237aba2b73993b04121a431db05c0ecf759874d8bd6cb",
       "tree_source_sha256": "add4e859794427b969aa615da05494132ebb9a5e1ad285e225c0cabed58f0d0d",
       "added": [],
       "removed": []
@@ -276,7 +276,7 @@
     {
       "path": "database/germany/germany_helicopters.json",
       "units": 12,
-      "sha256": "f3af3acea9b8211defe866fca028f90290d6aab0249f7c86e88989a623c298cb",
+      "sha256": "43ded91eda62df0ac5ba1d587357c0d4ef6acbb41613dbce12a5ed10d1f4d650",
       "tree_source_sha256": "add4e859794427b969aa615da05494132ebb9a5e1ad285e225c0cabed58f0d0d",
       "added": [
         "mi_24d_german",
@@ -287,7 +287,7 @@
     {
       "path": "database/ussr/ussr_helicopters.json",
       "units": 15,
-      "sha256": "db8aa0d6285dc2cd7fc7b2f504492556e021b37233ebd40d9cc883f16de8c83b",
+      "sha256": "76adb843339fa071fa0638d2c55f6b35694dda1f2ace8e68aac3d850343d05f4",
       "tree_source_sha256": "add4e859794427b969aa615da05494132ebb9a5e1ad285e225c0cabed58f0d0d",
       "added": [],
       "removed": []
@@ -295,7 +295,7 @@
     {
       "path": "database/britain/britain_helicopters.json",
       "units": 10,
-      "sha256": "4683f0ca0d6fda12646386acee87abcbd65592f9b2ec174f8494e95c906f63af",
+      "sha256": "4ef995cc598eff41cfa8d2efc8a41f0fb43396889e6f266ab74f0b31bb9c1982",
       "tree_source_sha256": "add4e859794427b969aa615da05494132ebb9a5e1ad285e225c0cabed58f0d0d",
       "added": [
         "aw_159"
@@ -305,7 +305,7 @@
     {
       "path": "database/japan/japan_helicopters.json",
       "units": 8,
-      "sha256": "af71f456f7b8fd2af15de9c539717a0d3ba03ed0d73a45f6de2ecc9a921474ff",
+      "sha256": "71341a07ea0d48f7d0ea227fbbb83a16b985f9fd9a1aa4891946ecbf38d33695",
       "tree_source_sha256": "add4e859794427b969aa615da05494132ebb9a5e1ad285e225c0cabed58f0d0d",
       "added": [],
       "removed": []
@@ -313,7 +313,7 @@
     {
       "path": "database/china/china_helicopters.json",
       "units": 13,
-      "sha256": "7aafedb5c9ce6019e1531cac80509d205e21851b0c6807260282163d10a98681",
+      "sha256": "0d7c276aa9f3f17cee348634d0ff1eae0455626790650ad2e1024d739b4ce0f7",
       "tree_source_sha256": "add4e859794427b969aa615da05494132ebb9a5e1ad285e225c0cabed58f0d0d",
       "added": [],
       "removed": []
@@ -321,7 +321,7 @@
     {
       "path": "database/italy/italy_helicopters.json",
       "units": 10,
-      "sha256": "96fed0e8fa77bf9552648aba1fc616fb370f68e6a43687e4cd70d819a33aae5e",
+      "sha256": "0cbeee1521808c67b021866ba4d3656497d4a60dd9e8ab97ea913cdfb817599e",
       "tree_source_sha256": "add4e859794427b969aa615da05494132ebb9a5e1ad285e225c0cabed58f0d0d",
       "added": [],
       "removed": []
@@ -329,7 +329,7 @@
     {
       "path": "database/france/france_helicopters.json",
       "units": 12,
-      "sha256": "1f28042e4da35ca20caa3083d8f2b55f5ca29b4a8b121b5b0702210e962514b8",
+      "sha256": "a134f9e350f178b12a60de0f13c624d5db5bc6875f88f208e294e8b68f3b4b45",
       "tree_source_sha256": "add4e859794427b969aa615da05494132ebb9a5e1ad285e225c0cabed58f0d0d",
       "added": [],
       "removed": []
@@ -337,7 +337,7 @@
     {
       "path": "database/sweden/sweden_helicopters.json",
       "units": 6,
-      "sha256": "1737d12bdde9c00797463e5ad968d255349da38fc66f5948299e763f75bc0634",
+      "sha256": "185fd4f429644ea609c57d6910230d0d3643e65d1fd8f9978d533a75884c65bd",
       "tree_source_sha256": "add4e859794427b969aa615da05494132ebb9a5e1ad285e225c0cabed58f0d0d",
       "added": [],
       "removed": []
@@ -345,15 +345,15 @@
     {
       "path": "database/israel/israel_helicopters.json",
       "units": 8,
-      "sha256": "1cb6e0923cc5669d4aa018f757016568b4b9e3ad37e41427627220c0067aa378",
+      "sha256": "0d537f7e4d13c47196e264fdd4450e9e977337a63ad03c6e2f432f930e7302f6",
       "tree_source_sha256": "add4e859794427b969aa615da05494132ebb9a5e1ad285e225c0cabed58f0d0d",
       "added": [],
       "removed": []
     },
     {
       "path": "database/usa/usa_ships.json",
-      "units": 57,
-      "sha256": "8b73220824f9bfb99d97bea079e95e698ea02eadb7d2eedd90abfb1e59ffe8ef",
+      "units": 62,
+      "sha256": "b75fb7933bbc18fe69f055836fe1dc1c616304c1651b9c1f6daffbcb8a3493e8",
       "tree_source_sha256": "68089cf4b12f9f785a5cbfb9544ccfcd6ad09ba165ee5c0ff304db363e243dda",
       "added": [
         "us_destroyer_mahan_class",
@@ -364,8 +364,8 @@
     },
     {
       "path": "database/germany/germany_ships.json",
-      "units": 47,
-      "sha256": "2011cf1fa947f6702cb2b3bfb06148c98ed3d03630c05ec2387d317e29765506",
+      "units": 51,
+      "sha256": "7e6d82bdaf524c5c65847d0c9184688c5df9b439b9ef54fe9bb098d99182bf1f",
       "tree_source_sha256": "68089cf4b12f9f785a5cbfb9544ccfcd6ad09ba165ee5c0ff304db363e243dda",
       "added": [
         "germ_kanonenboot_k4_lorelei",
@@ -376,7 +376,7 @@
     {
       "path": "database/ussr/ussr_ships.json",
       "units": 46,
-      "sha256": "68993f6c81965409430ce7e9d200369c550efa1adcd3f7f1838acbc551677728",
+      "sha256": "f1f959051094421df891c23a6c8aec7f08afc247035be614228e507c812d518b",
       "tree_source_sha256": "68089cf4b12f9f785a5cbfb9544ccfcd6ad09ba165ee5c0ff304db363e243dda",
       "added": [
         "ussr_cruiser_chervona_ukraina",
@@ -387,7 +387,7 @@
     {
       "path": "database/britain/britain_ships.json",
       "units": 59,
-      "sha256": "8ada0d3f7996d7f249acf80430df36e6a71e379625b3f73e0115fd5843b4f294",
+      "sha256": "f65834b737efd7c555333efb3044492215caff868ee1dbb4d7cc1f09d469f9cc",
       "tree_source_sha256": "68089cf4b12f9f785a5cbfb9544ccfcd6ad09ba165ee5c0ff304db363e243dda",
       "added": [
         "uk_egret_class",
@@ -397,8 +397,8 @@
     },
     {
       "path": "database/japan/japan_ships.json",
-      "units": 55,
-      "sha256": "0814933e6aacf43318b753dfe3644320c624656f40404e4fda629ee9f6f07678",
+      "units": 56,
+      "sha256": "c828b0e0674d74ae415129c2854e61a4cfafba369c057b9b50175ec78a55e5c9",
       "tree_source_sha256": "68089cf4b12f9f785a5cbfb9544ccfcd6ad09ba165ee5c0ff304db363e243dda",
       "added": [
         "jp_destroyer_suzutsuki"
@@ -425,8 +425,8 @@
     },
     {
       "path": "database/france/france_ships.json",
-      "units": 37,
-      "sha256": "4f97af17881635902a9bae84a51fd06dc6d4c6aaf2ccc96309ca702fcb3fc686",
+      "units": 38,
+      "sha256": "72b6ffbef33672f3c3377d4065f9a31fb935a5eb07f04f8374e7d8c4d34d0f32",
       "tree_source_sha256": "68089cf4b12f9f785a5cbfb9544ccfcd6ad09ba165ee5c0ff304db363e243dda",
       "added": [
         "fr_cruiser_algerie_class",
@@ -452,16 +452,16 @@
     },
     {
       "path": "database/usa/usa_boats.json",
-      "units": 36,
-      "sha256": "b3142223569d9407102b250da519734b516d544270a3483c82ef734995192b13",
+      "units": 37,
+      "sha256": "6fa7f3907b5cb759db387ccad3af15202147b24a4509d676df59cf5af2b367a2",
       "tree_source_sha256": "0d0d322252922211a2167e630f6b1a2fd1bc6ed84cb045b6dd93d1990afbd9fe",
       "added": [],
       "removed": []
     },
     {
       "path": "database/germany/germany_boats.json",
-      "units": 39,
-      "sha256": "91a284041d160a72c7144309affe2716691f7246f27a5fb29a9ea37f3e1b7707",
+      "units": 40,
+      "sha256": "58fee85bbbd11539afa56287b50e6d4a35ea2070d279ad8d4af71d3d4f102582",
       "tree_source_sha256": "0d0d322252922211a2167e630f6b1a2fd1bc6ed84cb045b6dd93d1990afbd9fe",
       "added": [
         "germ_rboot_r310"
@@ -473,8 +473,8 @@
     },
     {
       "path": "database/ussr/ussr_boats.json",
-      "units": 47,
-      "sha256": "501c70c088260488f6a24354876c16652c2b028d6528a88e5fe3d3aff7984fe4",
+      "units": 48,
+      "sha256": "59a837be9c545bcb21c4dbf6003650a8a1dd465f9d198694607b803847d3ea88",
       "tree_source_sha256": "0d0d322252922211a2167e630f6b1a2fd1bc6ed84cb045b6dd93d1990afbd9fe",
       "added": [
         "ussr_fugas_t1_strela"
@@ -523,7 +523,7 @@
     {
       "path": "database/france/france_boats.json",
       "units": 28,
-      "sha256": "980009a3eef5cc3b1974a7f9cf4f07d20b9e22c80744f235c3c902d298bb08fd",
+      "sha256": "56a4e5bfad6a56df024f9b3ad730112b7a2601bfb35eddb3a047589950d3d3fe",
       "tree_source_sha256": "0d0d322252922211a2167e630f6b1a2fd1bc6ed84cb045b6dd93d1990afbd9fe",
       "added": [
         "fr_lcm_monitor",
@@ -1898,5 +1898,62 @@
     ],
     "provenance": "doc/game-data-2.61.0.42.md",
     "fullSnapshotUpgrade": false
+  },
+  "spectre35": {
+    "version": "2.63.0.12",
+    "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+    "ids": [
+      "f_35a",
+      "p_35a",
+      "f_35a_germany",
+      "f_4f_kws_lv_wtd61",
+      "su_35s",
+      "mig_29m2_egypt",
+      "f_35a_raaf",
+      "mig_29k_india",
+      "f_35a_japan",
+      "f_16bm_indonesia",
+      "j_35",
+      "j_15",
+      "f_35a_italy",
+      "f_35a_netherlands",
+      "mirage_2000_9ead_uae",
+      "f_35a_finland",
+      "f_35i_adir",
+      "us_m1134",
+      "germ_leopard_1a3",
+      "ussr_t_80bv_rm",
+      "jp_mmpm",
+      "cn_vn_20",
+      "cn_t_34_85_tpo_50",
+      "it_c1_ariete_hitfact_mk2",
+      "fr_vbci_philoctetes",
+      "us_cruiser_juneau_class",
+      "us_sub_cachalot",
+      "us_sub_porpoise",
+      "us_sub_dolphin",
+      "us_sub_plunger",
+      "germ_sub_type_7",
+      "germ_sub_type_7c_41",
+      "germ_sub_type_9c_40",
+      "germ_sub_type_7b",
+      "jp_destroyer_akizuki1959",
+      "fr_destroyer_jurien_de_la_graviere_class_duchaffault",
+      "us_mark6",
+      "germ_type148_marder",
+      "ussr_tk_1003"
+    ],
+    "provenance": "doc/game-data-2.63.0.12.md",
+    "fullSnapshotUpgrade": false,
+    "sources": {
+      "version": "8013bcbdddd890c7d80d4d5935866027c5696b24ca1ffde6b583ee04ee692b32",
+      "shop.blkx": "b0e7bcdc3b7879218a6819145afd43aff30859e51764de150bdba5ad0356bd29",
+      "rank.blkx": "92755a34bc15db4025fb5f0a8c75bf97ba03cc9baeafe8e4ea5dcb25e2e0bb22",
+      "wpcost.blkx": "ff9f95374a6e284e554296a8835a3f26cce7c8f69ebca368130087f02d84acc7",
+      "modifications.blkx": "05c4a3629368c0f0a29ae00c5604b632c1b496bf0e61c6e2e8a99c6c46c3b1f0",
+      "units.csv": "669062a040e31302c1983b22672039b6f8e96b934f4534cd94e79f511aa5567c",
+      "units_modifications.csv": "12c7f0e438f08037a091cb49826e275622787691d4bc6106c8ba22ed2829b336",
+      "units_weaponry.csv": "327f2b840bd13e16347b83ece73b3521bb5f3e1b0ce1dc355a606e4e8ba80cb8"
+    }
   }
 }

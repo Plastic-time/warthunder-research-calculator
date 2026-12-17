@@ -8,10 +8,10 @@ const { buildVehicleUpdates } = require('./build-vehicle-updates.cjs');
 const root = path.resolve(__dirname, '..');
 const release = JSON.parse(fs.readFileSync(path.join(root, 'config/vehicle-release.json'), 'utf8'));
 const marked = Object.values(release.trees).flat();
-const aircraft = require('../config/eagles-shadow-aircraft.json').units;
-const additions = require('../docs/database/manifest.json').rosterUpdate.ids;
-const earlierRewards = new Set(['ussr_bt_7_m_816', 'sw_patria_bmp_3', 'fw_190a_8_mistel']);
-assert.deepEqual([...marked].sort(), [...aircraft.map(unit => unit.id), ...additions.filter(id => !earlierRewards.has(id))].sort());
+const additions = require('../docs/database/manifest.json').spectre35.ids;
+assert.equal(release.major, '2.63');
+assert.equal(marked.length, 38);
+assert.deepEqual([...marked].sort(), additions.filter(id => id !== 'cn_t_34_85_tpo_50').sort());
 const readData = file => {
   const context = { window: {} };
   vm.runInNewContext(fs.readFileSync(file, 'utf8'), context);

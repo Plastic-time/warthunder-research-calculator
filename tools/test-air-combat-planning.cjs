@@ -126,12 +126,12 @@ const golden = {
 const goldenPlan = run(golden, ['us_aim_120d']);
 assert.deepEqual(new Set(goldenPlan.dependencyIds), new Set(['us_aim_9m', 'us_aim_120c']));
 assert(goldenPlan.fillerIds.includes('hydravlic_power'));
-assert(goldenPlan.fillerIds.includes('f_4c_g_suit'));
+assert(!goldenPlan.fillerIds.includes('f_4c_g_suit'));
 assert(goldenPlan.fillerIds.includes('uk_ltc_bol'));
 assert(!goldenPlan.includedIds.includes('structure_str'));
 assert(!goldenPlan.includedIds.includes('new_compressor_jet'));
-assert.equal(goldenPlan.tierCounts[2], 2);
-assert.equal(goldenPlan.tierCounts[3], 3);
-assert.equal(goldenPlan.rp, 104600);
-assert.equal(goldenPlan.sl, 163000);
+assert.equal(goldenPlan.tierCounts[2], 3);
+assert.equal(goldenPlan.tierCounts[3], 1);
+assert.equal(goldenPlan.rp, 66600);
+assert.equal(goldenPlan.sl, 102000);
 console.log('Air combat preference: targeted missiles, countermeasures, tier fillers and costs passed');

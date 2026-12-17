@@ -88,7 +88,7 @@ async function run() {
           const a = state.unitMap.get('a_10a_early');
           return { eagle: state.unitMap.get('f_15c_golden_eagle').br, air: a.br, tank: a.game_battle_ratings.by_battle.tank.RB };
         });
-        assert.deepEqual(br, { eagle: '15.0', air: '10.3', tank: '11.0' });
+        assert.deepEqual(br, { eagle: '15.0', air: '9.0', tank: '9.7' });
         assert.equal(await page.locator('[data-unit-id="f_15c_golden_eagle"] [data-unit-br]').innerText(), 'BR 15.0');
         await page.locator('[data-unit-id="f_15c_golden_eagle"]').scrollIntoViewIfNeeded();
         await page.waitForFunction(() => document.querySelector('[data-unit-id="f_15c_golden_eagle"] img')?.naturalWidth > 0);

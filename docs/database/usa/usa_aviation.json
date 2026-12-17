@@ -1545,11 +1545,80 @@
       [
         {
           "type": "single",
+          "title": "P-35A",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/p_35a.png",
+          "br": "2.3",
+          "rp": 7900,
+          "sp": 10000,
+          "data_unit_id": "p_35a",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "II",
+          "research_country": "USA",
+          "main_role": "Fighter",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/p_35a",
+            "rank": "II",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "2.3",
+              "RB": "2.3",
+              "SB": "2.0"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "2.3",
+                "RB": "2.3",
+                "SB": "2.0"
+              }
+            },
+            "research": "7,900",
+            "purchase": "10,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "2.3",
+                "RB": "2.3",
+                "SB": "2.0"
+              },
+              "tank": {
+                "AB": "2.3",
+                "RB": "2.3",
+                "SB": "2.0"
+              },
+              "ship": {
+                "AB": "2.3",
+                "RB": "2.3",
+                "SB": "2.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
+          },
+          "required_unit_id_explicit": true
+        },
+        {
+          "type": "single",
           "title": "P-36G",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/p-36g.png",
           "br": "2.7",
-          "rp": 7900,
-          "sp": 10000,
+          "rp": 9200,
+          "sp": 16000,
           "data_unit_id": "p-36g",
           "required_unit_id": "",
           "selected": false,
@@ -1584,7 +1653,15 @@
             "status": null,
             "fetched_at": "2026-09-19T06:29:54.768Z",
             "sha256": "a58de74581feeec042ea1e7b0eb2173fa2cb2a4445b0542ce3e76849f796554a"
-          }
+          },
+          "game_costs": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "rp": 9200,
+            "sl": 16000,
+            "provenance": "doc/game-data-2.63.0.12.md"
+          },
+          "required_unit_id_explicit": true
         },
         {
           "type": "multiple",
@@ -1601,8 +1678,8 @@
               "title": "P-40E-1",
               "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/p-40e.png",
               "br": "2.7",
-              "rp": 9200,
-              "sp": 16000,
+              "rp": 11000,
+              "sp": 22000,
               "data_unit_id": "p-40e",
               "required_unit_id": "",
               "selected": false,
@@ -1637,6 +1714,13 @@
                 "status": null,
                 "fetched_at": "2026-09-19T06:29:56.113Z",
                 "sha256": "a74cbe32220c84b6f74ec894fededcbf16488192e9438a857246785acd20c0b2"
+              },
+              "game_costs": {
+                "version": "2.63.0.12",
+                "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+                "rp": 11000,
+                "sl": 22000,
+                "provenance": "doc/game-data-2.63.0.12.md"
               }
             },
             {
@@ -1684,16 +1768,16 @@
             }
           ],
           "details": true,
-          "rp": 14800,
-          "sp": 38000
+          "rp": 16600,
+          "sp": 44000
         },
         {
           "type": "single",
           "title": "P-51C-10",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/p-51c-10-nt.png",
           "br": "3.7",
-          "rp": 11000,
-          "sp": 22000,
+          "rp": 14000,
+          "sp": 32000,
           "data_unit_id": "p-51c-10-nt",
           "required_unit_id": "p-40_group",
           "selected": false,
@@ -1728,6 +1812,13 @@
             "status": null,
             "fetched_at": "2026-09-19T06:29:57.386Z",
             "sha256": "bb8ee5d53a84e60f25105f7b158cda1e41c0b20403ad850cc5ba91812eb46540"
+          },
+          "game_costs": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "rp": 14000,
+            "sl": 32000,
+            "provenance": "doc/game-data-2.63.0.12.md"
           }
         }
       ],
@@ -7308,7 +7399,7 @@
           "type": "single",
           "title": "F3H-2",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f3h-2.png",
-          "br": "9.3",
+          "br": "9.0",
           "rp": 150000,
           "sp": 420000,
           "data_unit_id": "f3h-2",
@@ -7360,19 +7451,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "9.3",
-                "RB": "9.3",
-                "SB": "9.3"
+                "AB": "9.0",
+                "RB": "9.0",
+                "SB": "9.0"
               },
               "tank": {
-                "AB": "9.3",
-                "RB": "8.7",
-                "SB": "8.7"
+                "AB": "9.0",
+                "RB": "8.3",
+                "SB": "8.3"
               },
               "ship": {
                 "AB": "9.3",
                 "RB": "9.3",
-                "SB": "9.3"
+                "SB": "9.0"
               }
             }
           }
@@ -7888,7 +7979,7 @@
           "type": "single",
           "title": "A-10A",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/a_10a_early.png",
-          "br": "10.3",
+          "br": "9.0",
           "rp": 0,
           "sp": 0,
           "data_unit_id": "a_10a_early",
@@ -7940,19 +8031,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "10.0",
-                "RB": "10.3",
-                "SB": "10.7"
+                "AB": "8.7",
+                "RB": "9.0",
+                "SB": "9.3"
               },
               "tank": {
-                "AB": "10.0",
-                "RB": "11.0",
-                "SB": "10.3"
+                "AB": "8.7",
+                "RB": "9.7",
+                "SB": "9.7"
               },
               "ship": {
-                "AB": "10.0",
-                "RB": "10.3",
-                "SB": "10.7"
+                "AB": "8.7",
+                "RB": "9.0",
+                "SB": "9.3"
               }
             }
           }
@@ -10862,6 +10953,84 @@
                 "SB": "14.3"
               }
             }
+          }
+        },
+        {
+          "type": "single",
+          "title": "F-35A",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_35a.png",
+          "br": "15.0",
+          "rp": 410000,
+          "sp": 1100000,
+          "data_unit_id": "f_35a",
+          "required_unit_id": "f_16c_block_52_aesa",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "IX",
+          "research_country": "USA",
+          "main_role": "Fighter",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/f_35a",
+            "rank": "IX",
+            "battle_rating_context": "air",
+            "battle_ratings": {
+              "AB": "15.0",
+              "RB": "15.0",
+              "SB": "15.0"
+            },
+            "battle_ratings_by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "—",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "—"
+              }
+            },
+            "research": "410,000",
+            "purchase": "1,100,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "15.0",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
           }
         }
       ],

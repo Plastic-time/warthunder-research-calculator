@@ -1,73 +1,72 @@
 // Generated from config/vehicle-release.json; reviewed game release additions only.
 window.WTVehicleUpdates = {
-  "date": "2026-11-11",
+  "date": "2026-12-16",
   "basis": "game-major-update",
   "status": "reviewed",
-  "major": "2.61",
-  "name": "Eagle's Shadow",
-  "announcement": "https://warthunder.com/en/game/changelog/current/1915",
+  "major": "2.63",
+  "name": "Spectre 35",
+  "announcement": "https://warthunder.com/en/game/changelog/current/1930",
   "trees": {
     "usa/ground": [
-      "us_m3a1_stuart_nvidia",
-      "us_stingray_2"
+      "us_m1134"
     ],
     "germany/ground": [
-      "germ_leopard_2a8"
+      "germ_leopard_1a3"
     ],
     "ussr/ground": [
-      "ussr_btr_90_2004"
+      "ussr_t_80bv_rm"
     ],
-    "britain/ground": [
-      "uk_olifant_optimering"
-    ],
+    "britain/ground": [],
     "japan/ground": [
-      "jp_bmp_3f"
+      "jp_mmpm"
     ],
     "china/ground": [
-      "cn_zbd_04"
+      "cn_vn_20"
     ],
     "italy/ground": [
-      "it_v_4_straussler",
-      "it_lancia_flak38"
+      "it_c1_ariete_hitfact_mk2"
     ],
     "france/ground": [
-      "fr_prtl"
+      "fr_vbci_philoctetes"
     ],
-    "sweden/ground": [
-      "sw_pv_m39",
-      "sw_leopard_2a8no"
-    ],
+    "sweden/ground": [],
     "israel/ground": [],
     "usa/aviation": [
-      "f_15ex",
-      "fa_18d_late",
-      "f2a-1_nvidia"
+      "f_35a",
+      "p_35a"
     ],
     "germany/aviation": [
-      "fokker_d7"
+      "f_35a_germany",
+      "f_4f_kws_lv_wtd61"
     ],
     "ussr/aviation": [
-      "su_15tm"
+      "su_35s",
+      "mig_29m2_egypt"
     ],
     "britain/aviation": [
-      "fulmar_mk2"
+      "f_35a_raaf",
+      "mig_29k_india"
     ],
     "japan/aviation": [
-      "firefly_mk1_thailand",
-      "b_33_indonesia"
+      "f_35a_japan",
+      "f_16bm_indonesia"
     ],
     "china/aviation": [
-      "q_5d"
+      "j_35",
+      "j_15"
     ],
-    "italy/aviation": [],
+    "italy/aviation": [
+      "f_35a_italy"
+    ],
     "france/aviation": [
-      "spad_13"
+      "f_35a_netherlands",
+      "mirage_2000_9ead_uae"
     ],
     "sweden/aviation": [
-      "saab_jas39_pre_serie"
+      "f_35a_finland"
     ],
     "israel/aviation": [
-      "f_15ia"
+      "f_35i_adir"
     ],
     "usa/helicopters": [],
     "germany/helicopters": [],
@@ -75,51 +74,49 @@ window.WTVehicleUpdates = {
     "britain/helicopters": [],
     "japan/helicopters": [],
     "china/helicopters": [],
-    "italy/helicopters": [
-      "aw_249_pre_serie"
-    ],
+    "italy/helicopters": [],
     "france/helicopters": [],
     "sweden/helicopters": [],
     "israel/helicopters": [],
     "usa/ships": [
-      "us_erie_class"
+      "us_cruiser_juneau_class",
+      "us_sub_cachalot",
+      "us_sub_porpoise",
+      "us_sub_dolphin",
+      "us_sub_plunger"
     ],
     "germany/ships": [
-      "germ_battleship_pr_h39"
+      "germ_sub_type_7",
+      "germ_sub_type_7c_41",
+      "germ_sub_type_9c_40",
+      "germ_sub_type_7b"
     ],
-    "ussr/ships": [
-      "ussr_destroyer_vifor_class_lyogkiy",
-      "ussr_battleship_imperator_nikolai_pervyi"
-    ],
-    "britain/ships": [
-      "uk_cruiser_danae_class",
-      "uk_battleship_duke_of_york"
-    ],
+    "ussr/ships": [],
+    "britain/ships": [],
     "japan/ships": [
-      "jp_cruiser_takao"
+      "jp_destroyer_akizuki1959"
     ],
     "china/ships": [],
-    "italy/ships": [
-      "it_destroyer_audace"
-    ],
+    "italy/ships": [],
     "france/ships": [
-      "fr_destroyer_le_hardi_class_le_hardi"
+      "fr_destroyer_jurien_de_la_graviere_class_duchaffault"
     ],
     "sweden/ships": [],
     "israel/ships": [],
     "usa/boats": [
-      "us_pce_842_class"
+      "us_mark6"
     ],
-    "germany/boats": [],
-    "ussr/boats": [],
+    "germany/boats": [
+      "germ_type148_marder"
+    ],
+    "ussr/boats": [
+      "ussr_tk_1003"
+    ],
     "britain/boats": [],
     "japan/boats": [],
     "china/boats": [],
     "italy/boats": [],
-    "france/boats": [
-      "fr_vc1",
-      "fr_l990_monitor"
-    ],
+    "france/boats": [],
     "sweden/boats": [],
     "israel/boats": []
   }

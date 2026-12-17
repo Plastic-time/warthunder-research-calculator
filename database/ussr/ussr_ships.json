@@ -1569,7 +1569,7 @@
           "rp": 180000,
           "sp": 540000,
           "data_unit_id": "ussr_battlecruiser_izmail",
-          "required_unit_id": "ussr_battleship_imperatritsa_mariya",
+          "required_unit_id": "ussr_battleship_imperator_nikolai_pervyi",
           "selected": false,
           "class_name": "",
           "details": true,

@@ -148,7 +148,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.0",
+                "AB": "9.3",
                 "RB": "9.3",
                 "SB": "8.7"
               }
@@ -205,7 +205,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "8.0",
+                "AB": "8.7",
                 "RB": "8.7",
                 "SB": "8.3"
               }
@@ -258,7 +258,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.0",
+                "AB": "9.3",
                 "RB": "9.3",
                 "SB": "8.7"
               }
@@ -322,7 +322,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.7",
+                "AB": "10.7",
                 "RB": "10.7",
                 "SB": "10.0"
               }
@@ -375,7 +375,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.7",
+                "AB": "11.0",
                 "RB": "11.0",
                 "SB": "10.3"
               }
@@ -430,7 +430,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.3",
+                "AB": "11.7",
                 "RB": "11.7",
                 "SB": "10.3"
               }
@@ -485,7 +485,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.7",
+                "AB": "10.0",
                 "RB": "10.0",
                 "SB": "9.7"
               }
@@ -496,7 +496,7 @@
           "type": "single",
           "title": "AH-1W",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/ah_1w.png",
-          "br": "11.0",
+          "br": "10.3",
           "rp": 380000,
           "sp": 1000000,
           "data_unit_id": "ah_1w",
@@ -533,6 +533,16 @@
             "status": null,
             "fetched_at": "2026-09-19T06:31:58.060Z",
             "sha256": "043bdfe95decf51e31f89ba34ca9471b55ef1b4c18ca391fed6861e779a93ec8"
+          },
+          "game_battle_ratings": {
+            "context": "tank",
+            "by_battle": {
+              "tank": {
+                "AB": "10.3",
+                "RB": "10.3",
+                "SB": "10.3"
+              }
+            }
           }
         }
       ]
@@ -585,7 +595,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.3",
+                "AB": "11.7",
                 "RB": "11.7",
                 "SB": "10.3"
               }
@@ -638,7 +648,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.3",
+                "AB": "11.7",
                 "RB": "11.7",
                 "SB": "10.3"
               }
@@ -691,7 +701,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.3",
+                "AB": "11.7",
                 "RB": "11.7",
                 "SB": "10.3"
               }
@@ -746,7 +756,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.7",
+                "AB": "10.0",
                 "RB": "10.0",
                 "SB": "9.7"
               }
@@ -799,7 +809,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.3",
+                "AB": "11.7",
                 "RB": "11.7",
                 "SB": "10.3"
               }
@@ -862,7 +872,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "11.3",
                 "RB": "11.3",
                 "SB": "10.7"
               }
@@ -917,7 +927,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "12.0",
                 "RB": "12.0",
                 "SB": "10.7"
               }
@@ -970,7 +980,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "11.0",
+                "AB": "13.3",
                 "RB": "13.3",
                 "SB": "11.0"
               }
@@ -1025,7 +1035,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.3",
+                "AB": "12.3",
                 "RB": "12.3",
                 "SB": "10.0"
               }

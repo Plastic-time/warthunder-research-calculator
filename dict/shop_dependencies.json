@@ -171,7 +171,8 @@
         "us_m60a3_slep": "us_ccvl",
         "us_losat_ccv": "us_m60a3_slep",
         "us_ags_teledyne": "us_losat_ccv",
-        "us_merkava_mk_3d": "us_ags_teledyne"
+        "us_merkava_mk_3d": "us_ags_teledyne",
+        "us_m1134": "us_m3_bradley"
       },
       "groups": {
         "us_sherman_group": [
@@ -281,7 +282,7 @@
         "f_16c_block_52_aesa": "f_16c_block_50",
         "p-36a": "",
         "p-36c": "p-36a",
-        "p-36g": "p-36c",
+        "p-36g": "",
         "p-40_group": "p-36g",
         "p-40e": "p-36g",
         "p-40f_10": "p-40e",
@@ -490,7 +491,8 @@
         "uav_quadcopter": "a_7k",
         "ucav_recon_micro": "uav_quadcopter",
         "ucav_recon_micro_flir": "ucav_recon_micro",
-        "f_14a_iriaf": "ucav_recon_micro_flir"
+        "f_14a_iriaf": "ucav_recon_micro_flir",
+        "f_35a": "f_16c_block_52_aesa"
       },
       "groups": {
         "p-26_group": [
@@ -670,8 +672,8 @@
         "us_destroyer_somers": "us_destroyer_porter_1941",
         "us_destroyer_cf_adams_class_cf_adams": "us_destroyer_somers",
         "us_destroyer_forrestsherman_class": "us_destroyer_cf_adams_class_cf_adams",
-        "us_cruiser_atlanta_class_atlanta": "us_destroyer_forrestsherman_class",
-        "us_cruiser_worcester_class_roanoke": "us_cruiser_atlanta_class_atlanta",
+        "us_cruiser_atlanta_class_atlanta": "",
+        "us_cruiser_worcester_class_roanoke": "us_cruiser_atlanta_juneau_group",
         "us_battleship_texas": "us_cruiser_worcester_class_roanoke",
         "us_battleship_arizona_1931": "us_battleship_texas",
         "us_battleship_colorado_class_colorado": "us_battleship_arizona_1931",
@@ -690,7 +692,7 @@
         "us_battleship_tennessee": "us_battleship_nevada",
         "us_battleship_south_dakota": "us_battleship_tennessee",
         "us_battleship_iowa_class_iowa": "us_battleship_south_dakota",
-        "us_destroyer_sumner": "",
+        "us_destroyer_sumner": "us_erie_class",
         "us_destroyer_gearing": "us_destroyer_sumner",
         "us_cruiser_northampton_pensacola_group": "us_destroyer_gearing",
         "us_cruiser_northampton_class": "us_destroyer_gearing",
@@ -717,7 +719,11 @@
         "us_cruiser_omaha_class_detroit": "us_destroyer_porter_1944",
         "us_cruiser_des_moines_class_newport_news": "us_cruiser_omaha_class_detroit",
         "us_cruiser_des_moines_class": "us_cruiser_des_moines_class_newport_news",
-        "us_battleship_oklahoma": "us_cruiser_des_moines_class"
+        "us_battleship_oklahoma": "us_cruiser_des_moines_class",
+        "us_cruiser_atlanta_juneau_group": "us_destroyer_forrestsherman_class",
+        "us_cruiser_juneau_class": "us_cruiser_atlanta_class_atlanta",
+        "us_sub_porpoise": "us_sub_cachalot",
+        "us_sub_dolphin": "us_sub_porpoise"
       },
       "groups": {
         "us_cruiser_fargo_brooklyn_group": [
@@ -728,6 +734,10 @@
           "us_cruiser_northampton_class",
           "us_cruiser_portland_class",
           "us_cruiser_pensacola_class"
+        ],
+        "us_cruiser_atlanta_juneau_group": [
+          "us_cruiser_atlanta_class_atlanta",
+          "us_cruiser_juneau_class"
         ]
       }
     },
@@ -857,8 +867,8 @@
         "germ_leopard_2_group": "germ_leopard_2a4",
         "germ_leopard_2a5": "germ_leopard_2a4",
         "germ_leopard_2a6": "germ_leopard_2a5",
-        "germ_leopard_2a5_pso": "germ_leopard_2_group",
-        "germ_leopard_2a7v": "germ_leopard_2a5_pso",
+        "germ_leopard_2a5_pso": "germ_leopard_2k",
+        "germ_leopard_2a7v": "germ_leopard_2_group",
         "germ_flakpanzer_1_group": "",
         "germ_flakpanzer_I_ausf_A": "",
         "germ_flakpanzer_38t_Gepard": "germ_flakpanzer_I_ausf_A",
@@ -987,7 +997,9 @@
         "germ_leopard_2a4_pzbtl_123": "germ_leopard_2_pt14",
         "germ_leopard_2a8": "germ_leopard_2a7v",
         "germ_leopard_i": "germ_pzkpfw_v_a_f_group",
-        "germ_leopard_i_a1": "germ_leopard_i"
+        "germ_leopard_i_a1": "germ_leopard_i",
+        "germ_leopard_1a3": "germ_leopard_i",
+        "germ_embt": "germ_leopard_2a5_pso"
       },
       "groups": {
         "germ_pzkpfw_38t_group": [
@@ -1351,7 +1363,8 @@
         "alpha_jet_a_jabog41": "me-262a-2a",
         "ffa_p16": "alpha_jet_a_jabog41",
         "f-4f": "ffa_p16",
-        "mig_23mf_germany": "f-4f"
+        "mig_23mf_germany": "f-4f",
+        "f_35a_germany": "tornado_ids_de_assta3_sle"
       },
       "groups": {
         "bf-109e_group": [
@@ -1577,7 +1590,9 @@
         "germ_destroyer_class1939_t31": "",
         "germ_destroyer_class1936a_z25": "germ_destroyer_class1939_t31",
         "germ_battlecruiser_mackensen_class": "germ_destroyer_class1936a_z25",
-        "germ_battleship_pr_h39": "germ_battleship_bismarck"
+        "germ_battleship_pr_h39": "germ_battleship_bismarck",
+        "germ_sub_type_7c_41": "germ_sub_type_7",
+        "germ_sub_type_9c_40": "germ_sub_type_7c_41"
       },
       "groups": {
         "germ_cruiser_leipzig_nurnberg_group": [
@@ -1628,7 +1643,8 @@
         "germ_skr_pr50_karl_marx": "germ_escort_typem1943",
         "germ_type143_bussard": "germ_skr_pr50_karl_marx",
         "germ_s_700_s_701": "",
-        "germ_frigate_koln_lubeck": "germ_s_700_s_701"
+        "germ_frigate_koln_lubeck": "germ_s_700_s_701",
+        "germ_type148_marder": "germ_minelayer_drache"
       },
       "groups": {}
     }
@@ -1747,7 +1763,7 @@
         "ussr_btr_82at": "ussr_it_9p149_group",
         "ussr_object_775": "ussr_btr_82at",
         "ussr_9p157": "ussr_object_775",
-        "ussr_bmpt": "ussr_775_157_group",
+        "ussr_bmpt": "ussr_btr_90_2004",
         "ussr_gaz_4m": "",
         "ussr_gaz_dshk": "ussr_gaz_4m",
         "ussr_gaz_mm_72k": "ussr_gaz_dshk",
@@ -1850,7 +1866,8 @@
         "ussr_t_80um2": "ussr_t_80u_yt_cup_2019",
         "ussr_t_80uk": "ussr_t_80um2",
         "ussr_t_80u_race": "ussr_t_80uk",
-        "ussr_btr_90_2004": "ussr_object_775"
+        "ussr_btr_90_2004": "ussr_775_157_group",
+        "ussr_t_80bv_rm": "ussr_t_80bvm"
       },
       "groups": {
         "ussr_t_34_40_41_group": [
@@ -2043,7 +2060,7 @@
         "su-7_group": "la_200_group",
         "su-7b": "la_200_group",
         "su-7bkl": "su-7b",
-        "su_17m2": "su-7_group",
+        "su_17m2": "su_15tm",
         "su_17m4": "su_17m2",
         "su_27": "su_17m4",
         "su_27sm": "su_27",
@@ -2195,7 +2212,9 @@
         "nt_mig_23mld": "ucav_orion",
         "nt_su_24m": "nt_mig_23mld",
         "nt_su_25t": "nt_su_24m",
-        "nt_tu_95m": "nt_su_25t"
+        "nt_tu_95m": "nt_su_25t",
+        "su_15tm": "su-7_group",
+        "su_35s": "su_30sm2"
       },
       "groups": {
         "yak-1_group": [
@@ -2405,7 +2424,7 @@
         "ussr_destroyer_pr56_spokoinyy": "ussr_destroyer_pr48k_erevan",
         "ussr_destroyer_pr56_bravy": "ussr_destroyer_pr56_spokoinyy",
         "ussr_battleship_imperatritsa_mariya": "ussr_destroyer_pr56_bravy",
-        "ussr_battlecruiser_izmail": "ussr_battleship_imperatritsa_mariya",
+        "ussr_battlecruiser_izmail": "ussr_battleship_imperator_nikolai_pervyi",
         "ussr_battlecruiser_kronshtadt": "ussr_battlecruiser_izmail",
         "ussr_battlecruiser_stalingrad": "ussr_battlecruiser_kronshtadt",
         "ussr_destroyer_kerch": "",
@@ -2958,7 +2977,9 @@
         "buccaneer_s1": "marut_mk1",
         "hunter_f9_rhodesia": "buccaneer_s1",
         "jaguar_is": "hunter_f9_rhodesia",
-        "harrier_t10": "jaguar_is"
+        "harrier_t10": "jaguar_is",
+        "fulmar_mk2": "blenheim_group",
+        "f_35a_raaf": "fa_18f_block_2_raaf"
       },
       "groups": {
         "fury_group": [
@@ -3127,7 +3148,7 @@
         "uk_battleship_prince_of_wales": "uk_battleship_rodney",
         "uk_destroyer_clemson_churchill": "",
         "uk_minelayer_abdiel_class_abdiel": "uk_egret_class",
-        "uk_cruiser_enterprise_d52": "uk_minelayer_abdiel_class_abdiel",
+        "uk_cruiser_enterprise_d52": "uk_cruiser_danae_class",
         "uk_cruiser_hawkins": "uk_cruiser_enterprise_d52",
         "uk_cruiser_kent_norfolk_group": "uk_cruiser_hawkins",
         "uk_cruiser_kent": "uk_cruiser_hawkins",
@@ -3232,7 +3253,7 @@
         "jp_type_87_89_group": "jp_type_87_rcv_prot",
         "jp_type_87_rcv": "jp_type_87_rcv_prot",
         "jp_type_89": "jp_type_87_rcv",
-        "jp_icv_ifv_prototype": "jp_type_87_89_group",
+        "jp_icv_ifv_prototype": "jp_bmp_3f",
         "jp_type_10_prototype": "jp_icv_ifv_prototype",
         "jp_type_89b_i_go_otsu": "",
         "jp_type_97_chi_ha": "jp_type_89b_i_go_otsu",
@@ -3313,7 +3334,8 @@
         "jp_type_97_kai_td": "jp_type_3_ka_chi",
         "jp_type_81_tansam_launcher": "jp_type_97_kai_td",
         "jp_type_03_chusam_launcher": "jp_type_81_tansam_launcher",
-        "jp_bmp_3f": "jp_type_87_rcv"
+        "jp_bmp_3f": "jp_type_87_89_group",
+        "jp_mmpm": "jp_harimau"
       },
       "groups": {
         "jp_type_60_group": [
@@ -3459,8 +3481,8 @@
         "d4y1": "b6n_group",
         "d4y2": "d4y1",
         "d4y3": "d4y_group",
-        "p1y1_mod11": "d4y3",
-        "b7a2": "p1y1_mod11",
+        "p1y1_mod11": "firefly_mk1_thailand",
+        "b7a2": "firefly_p1y1_group",
         "r2y2_group": "b7a2",
         "r2y2_v1": "b7a2",
         "r2y2_v2": "r2y2_v1",
@@ -3520,7 +3542,9 @@
         "ki_94_2": "fw-190a-5_japan",
         "ki_87": "ki_94_2",
         "j6k1": "ki_87",
-        "f-4ej_adtw": "j6k1"
+        "f-4ej_adtw": "j6k1",
+        "firefly_p1y1_group": "d4y3",
+        "f_35a_japan": "f_15j_group"
       },
       "groups": {
         "a6m2_n1k1_group": [
@@ -3619,6 +3643,10 @@
         "ki_67_group": [
           "ki_67_1_ko",
           "ki_67_1_otsu"
+        ],
+        "firefly_p1y1_group": [
+          "firefly_mk1_thailand",
+          "p1y1_mod11"
         ]
       }
     },
@@ -3648,7 +3676,7 @@
         "jp_cruiser_furutaka": "jp_cruiser_kako",
         "jp_cruiser_aoba": "jp_cruiser_furutaka",
         "jp_cruiser_haguro": "jp_cruiser_furutaka_aoba_group",
-        "jp_cruiser_tone": "jp_cruiser_haguro",
+        "jp_cruiser_tone": "jp_cruiser_takao",
         "jp_battleship_fuso": "jp_cruiser_tone",
         "jp_battleship_yamato": "jp_battleship_fuso",
         "jp_destroyer_mutsuki": "",
@@ -3692,7 +3720,8 @@
         "jp_armoredcruiser_kurama": "jp_destroyer_suzutsuki",
         "jp_battlecruiser_haruna": "jp_armoredcruiser_kurama",
         "jp_battleship_tosa": "jp_battlecruiser_haruna",
-        "jp_cruiser_takao": "jp_cruiser_haguro"
+        "jp_cruiser_takao": "jp_cruiser_haguro",
+        "jp_destroyer_akizuki1959": "jp_destroyer_kagero"
       },
       "groups": {
         "jp_cruiser_furutaka_aoba_group": [
@@ -3854,7 +3883,8 @@
         "cn_t_80ud_478be": "cn_ztz_96a_race",
         "cn_al_khalid_1": "cn_t_80ud_478be",
         "cn_cm_zbd_group": "cn_ptl_aft_group",
-        "cn_zbd_04": "cn_cm_34"
+        "cn_zbd_04": "cn_cm_34",
+        "cn_vn_20": "cn_zbd_04a"
       },
       "groups": {
         "cn_m3_m5_stuart_group": [
@@ -4017,7 +4047,8 @@
         "pe-2-359_china": "a6m5_zero_china",
         "f_100f_china": "pe-2-359_china",
         "ucav_wing_loong_i": "f_100f_china",
-        "su_30mkk": "ucav_wing_loong_i"
+        "su_30mkk": "ucav_wing_loong_i",
+        "j_35": "j_15t"
       },
       "groups": {
         "ki_27_group": [
@@ -4138,7 +4169,7 @@
         "it_ariete_amv_pt1": "it_ariete_group",
         "it_as_42_metropolitana": "",
         "it_fiat_cm52": "it_as_42_metropolitana",
-        "it_m15_42_contraereo": "it_fiat_cm52",
+        "it_m15_42_contraereo": "it_lancia_flak38",
         "it_leopard_bofors": "it_m15_42_contraereo",
         "it_oto_r3_t20_fa": "it_leopard_bofors",
         "it_zsu_57_2": "it_oto_r3_t20_fa",
@@ -4209,7 +4240,8 @@
         "it_c13_tua": "it_aubl_74_60_70m",
         "it_freccia_hitfist_ows": "it_c13_tua",
         "it_v_4_straussler": "it_39m_csaba",
-        "it_lancia_flak38": "it_fiat_cm52"
+        "it_lancia_flak38": "it_fiat_cm52",
+        "it_c1_ariete_hitfact_mk2": "it_centauro_mgs_120"
       },
       "groups": {
         "it_fiat_group": [
@@ -4390,7 +4422,8 @@
         "mc-202_d": "ro_57_quadriarma",
         "bf_110g_4_hungary": "mc-202_d",
         "bf-109f-4_hungary": "bf_110g_4_hungary",
-        "re_2005_vdm": "bf-109f-4_hungary"
+        "re_2005_vdm": "bf-109f-4_hungary",
+        "f_35a_italy": "m_346fa"
       },
       "groups": {
         "re_2000_group": [
@@ -4861,7 +4894,8 @@
         "so_4050_vautour_2a_iaf": "f-84f_iaf",
         "md_460_yt_cup_2019": "so_4050_vautour_2a_iaf",
         "jaguar_e": "md_460_yt_cup_2019",
-        "mirage_2000c_s4": "jaguar_e"
+        "mirage_2000c_s4": "jaguar_e",
+        "f_35a_netherlands": "f_16am_block_15_mlu_belgium"
       },
       "groups": {
         "d_371_group": [
@@ -4950,7 +4984,7 @@
         "fr_cruiser_chateaurenault_class_guichen": "fr_destroyer_vauquelin_class_vauquelin",
         "fr_destroyer_le_fantasque_class_le_malin": "fr_cruiser_chateaurenault_class_guichen",
         "fr_destroyer_mogador_class_mogador": "fr_destroyer_le_fantasque_class_le_malin",
-        "fr_cruiser_suffren_class_colbert": "fr_destroyer_mogador_class_mogador",
+        "fr_cruiser_suffren_class_colbert": "fr_destroyer_le_hardi_class_le_hardi",
         "fr_cruiser_suffren_class_suffren": "fr_cruiser_suffren_class_colbert",
         "fr_battleship_courbet_class_paris": "fr_cruiser_suffren_class_suffren",
         "fr_battleship_bretagne_class_lorraine": "fr_battleship_courbet_class_paris",
@@ -4959,8 +4993,8 @@
         "fr_destroyer_jaguar_class_leopard": "",
         "fr_destroyer_jaguar_class_chacal": "fr_destroyer_jaguar_class_leopard",
         "fr_destroyer_guepard_class_verdun": "fr_destroyer_jaguar_class_chacal",
-        "fr_destroyer_desaix_class_kleber": "fr_destroyer_guepard_class_verdun",
-        "fr_destroyer_aigle_class_milan": "fr_destroyer_desaix_class_kleber",
+        "fr_destroyer_desaix_class_kleber": "",
+        "fr_destroyer_aigle_class_milan": "fr_destroyer_kleber_duchaffault_group",
         "fr_destroyer_marceau_class_marceau": "fr_destroyer_aigle_class_milan",
         "fr_cruiser_jeanne_darc": "fr_destroyer_marceau_class_marceau",
         "fr_cruiser_dugauy_class_primaguet": "fr_cruiser_jeanne_darc",
@@ -4977,9 +5011,16 @@
         "fr_cruiser_suffren_class_dupleix": "fr_cruiser_dugauy_class_dugauy_trouin",
         "fr_battleship_courbet_class_courbet": "fr_cruiser_suffren_class_dupleix",
         "fr_battleship_strasbourg": "fr_battleship_courbet_class_courbet",
-        "fr_destroyer_le_hardi_class_le_hardi": "fr_destroyer_mogador_class_mogador"
+        "fr_destroyer_le_hardi_class_le_hardi": "fr_destroyer_mogador_class_mogador",
+        "fr_destroyer_kleber_duchaffault_group": "fr_destroyer_guepard_class_verdun",
+        "fr_destroyer_jurien_de_la_graviere_class_duchaffault": "fr_destroyer_desaix_class_kleber"
       },
-      "groups": {}
+      "groups": {
+        "fr_destroyer_kleber_duchaffault_group": [
+          "fr_destroyer_desaix_class_kleber",
+          "fr_destroyer_jurien_de_la_graviere_class_duchaffault"
+        ]
+      }
     },
     "boats": {
       "units": {
@@ -4990,7 +5031,7 @@
         "fr_vtb12_mod": "fr_vtb_group",
         "fr_vtb18": "fr_vtb12_mod",
         "fr_type40k_vedette": "fr_vtb18",
-        "fr_adroit_class": "fr_type40k_vedette",
+        "fr_adroit_class": "fr_vc1",
         "fr_arras_class_arras": "fr_adroit_class",
         "fr_vlt1": "fr_arras_class_arras",
         "fr_p730_combattante": "fr_vlt1",
@@ -5250,7 +5291,8 @@
         "saab_jas39d": "saab_ja37di_f21",
         "j9_early": "",
         "vl_myrsky_2_late": "j9_early",
-        "mosquito_j30_sweden": "vl_myrsky_2_late"
+        "mosquito_j30_sweden": "vl_myrsky_2_late",
+        "f_35a_finland": "fa_18c_mlu_2_finland"
       },
       "groups": {
         "gladiator_j8a_group": [
@@ -5468,7 +5510,8 @@
         "kfir_canard": "a_4e_late_iaf",
         "kfir_c2": "kfir_canard",
         "f_16a_block_10_netz_mod": "kfir_c2",
-        "kfir_c10_colombia": "f_16a_block_10_netz_mod"
+        "kfir_c10_colombia": "f_16a_block_10_netz_mod",
+        "f_35i_adir": "f_16c_block_40_barak_2"
       },
       "groups": {
         "md_460_iaf_group": [

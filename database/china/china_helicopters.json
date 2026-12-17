@@ -49,7 +49,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "8.7",
+                "AB": "9.7",
                 "RB": "9.7",
                 "SB": "8.7"
               }
@@ -104,7 +104,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "8.7",
+                "AB": "9.7",
                 "RB": "9.7",
                 "SB": "8.7"
               }
@@ -128,7 +128,7 @@
           "type": "single",
           "title": "Z-9W",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/z_9w.png",
-          "br": "10.7",
+          "br": "9.7",
           "rp": 360000,
           "sp": 980000,
           "data_unit_id": "z_9w",
@@ -170,9 +170,9 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.3",
-                "RB": "10.7",
-                "SB": "9.3"
+                "AB": "9.7",
+                "RB": "9.7",
+                "SB": "9.7"
               }
             }
           }
@@ -181,7 +181,7 @@
           "type": "single",
           "title": "Z-9WA",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/z_9wa.png",
-          "br": "11.3",
+          "br": "10.3",
           "rp": 380000,
           "sp": 1000000,
           "data_unit_id": "z_9wa",
@@ -223,9 +223,9 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.7",
-                "RB": "11.3",
-                "SB": "9.7"
+                "AB": "10.3",
+                "RB": "10.3",
+                "SB": "10.3"
               }
             }
           }
@@ -234,7 +234,7 @@
           "type": "single",
           "title": "Z-19",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/z_19.png",
-          "br": "12.3",
+          "br": "11.0",
           "rp": 390000,
           "sp": 1010000,
           "data_unit_id": "z_19",
@@ -276,9 +276,9 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.3",
-                "RB": "12.3",
-                "SB": "10.3"
+                "AB": "11.0",
+                "RB": "11.0",
+                "SB": "11.0"
               }
             }
           }
@@ -331,7 +331,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.7",
+                "AB": "11.0",
                 "RB": "11.0",
                 "SB": "10.3"
               }
@@ -342,7 +342,7 @@
           "type": "single",
           "title": "␗AH-1W",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/ah_1w_china.png",
-          "br": "11.0",
+          "br": "10.3",
           "rp": 390000,
           "sp": 1010000,
           "data_unit_id": "ah_1w_china",
@@ -379,6 +379,16 @@
             "status": null,
             "fetched_at": "2026-09-19T06:32:04.668Z",
             "sha256": "b898c3e776f628016d437ccf06f4cb7520a164e05727804af674240b6a723fa9"
+          },
+          "game_battle_ratings": {
+            "context": "tank",
+            "by_battle": {
+              "tank": {
+                "AB": "10.3",
+                "RB": "10.3",
+                "SB": "10.3"
+              }
+            }
           }
         }
       ]
@@ -431,7 +441,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "11.0",
                 "RB": "11.0",
                 "SB": "10.3"
               }
@@ -442,7 +452,7 @@
           "type": "single",
           "title": "Z-19E",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/z_19e.png",
-          "br": "12.3",
+          "br": "11.0",
           "rp": 0,
           "sp": 0,
           "data_unit_id": "z_19e",
@@ -484,9 +494,9 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.3",
-                "RB": "12.3",
-                "SB": "10.3"
+                "AB": "11.0",
+                "RB": "11.0",
+                "SB": "11.0"
               }
             }
           }
@@ -547,7 +557,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "12.3",
                 "RB": "12.3",
                 "SB": "10.7"
               }
@@ -600,7 +610,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "11.0",
+                "AB": "13.3",
                 "RB": "13.3",
                 "SB": "11.0"
               }
@@ -655,7 +665,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "11.0",
+                "AB": "13.3",
                 "RB": "13.3",
                 "SB": "11.0"
               }
@@ -712,7 +722,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "12.3",
                 "RB": "12.3",
                 "SB": "10.7"
               }

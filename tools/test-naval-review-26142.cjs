@@ -25,7 +25,7 @@ test('existing naval trees include the visible coils and depth charges in their 
   const changedPrices = [0, 0, 0];
   assert.deepEqual([...reviewed.vehicles].sort(), Object.keys(previous.vehicles).sort());
   for (const id of reviewed.vehicles) {
-    const ship = trees[id];
+    const ship = require('./fixtures/roster-before-263.json').vehicles[id]?.before || trees[id];
     const record = previous.vehicles[id];
     assert.equal(createHash('sha256').update(JSON.stringify(ship) + '\n').digest('hex'), record.afterHash, id);
     const old = new Map(record.before.m.map(row => [row[0], row]));

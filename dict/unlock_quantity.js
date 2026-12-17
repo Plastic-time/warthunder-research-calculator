@@ -1,4 +1,4 @@
-// Reviewed against Datamine 2.59.0.73; provenance: doc/game-data-review-20261017.md.
+// Reviewed against Datamine 2.63.0.12. See doc/game-data-2.63.0.12.md.
 const unlock_quantity = {
   usa: {
     ground: {
@@ -29,7 +29,7 @@ const unlock_quantity = {
     },
     ships: {
       I: 3,
-      II: 5,
+      II: 6,
       III: 6,
       IV: 6,
       V: 5,
@@ -120,7 +120,7 @@ const unlock_quantity = {
       II: 4,
       III: 6,
       IV: 3,
-      V: 4,
+      V: 5,
       VI: 4,
       VII: 5,
     },
@@ -162,7 +162,7 @@ const unlock_quantity = {
     ships: {
       I: 4,
       II: 6,
-      III: 5,
+      III: 6,
       IV: 6,
       V: 5,
       VI: 5,
@@ -281,7 +281,7 @@ const unlock_quantity = {
       I: 5,
       II: 4,
       III: 5,
-      IV: 4,
+      IV: 5,
       V: 5,
       VI: 2,
       VII: 5,
@@ -324,7 +324,7 @@ const unlock_quantity = {
     ships: {
       I: 5,
       II: 6,
-      III: 4,
+      III: 5,
       IV: 5,
       V: 4,
       VI: 1,
@@ -332,7 +332,7 @@ const unlock_quantity = {
     },
     boats: {
       I: 4,
-      II: 3,
+      II: 4,
       III: 4,
       IV: 3,
       V: 0,

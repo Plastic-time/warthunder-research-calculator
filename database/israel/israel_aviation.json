@@ -3026,7 +3026,86 @@
   {
     "rank": "IX",
     "researchable_vehicles": [
-      [],
+      [
+        {
+          "type": "single",
+          "title": "F-35I",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_35i_adir.png",
+          "br": "15.0",
+          "rp": 410000,
+          "sp": 1100000,
+          "data_unit_id": "f_35i_adir",
+          "required_unit_id": "f_16c_block_40_barak_2",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "IX",
+          "research_country": "Israel",
+          "main_role": "Fighter",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/f_35i_adir",
+            "rank": "IX",
+            "battle_rating_context": "air",
+            "battle_ratings": {
+              "AB": "15.0",
+              "RB": "15.0",
+              "SB": "15.0"
+            },
+            "battle_ratings_by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "—",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "—"
+              }
+            },
+            "research": "410,000",
+            "purchase": "1,100,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "15.0",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
+          }
+        }
+      ],
       [],
       [
         {

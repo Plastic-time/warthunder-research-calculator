@@ -1043,7 +1043,7 @@
           "rp": 21000,
           "sp": 70000,
           "data_unit_id": "uk_cruiser_enterprise_d52",
-          "required_unit_id": "uk_minelayer_abdiel_class_abdiel",
+          "required_unit_id": "uk_cruiser_danae_class",
           "selected": false,
           "class_name": "",
           "details": true,

@@ -41,7 +41,7 @@ assert.equal(docs.names.beaufighter_group.en, 'Beaufighter');
 assert.equal(docs.names.j_7d.zh, '歼-7D');
 assert.equal(docs.names.su_30mkk.zh, '␗苏-30MKK');
 assert(docs.translated > 2000);
-assert.equal(docs.count, 3678);
+assert.equal(docs.count, 3720);
 assert.equal(docs.sourceSha256, 'dcb65aaa40cbf3279b2e77140300b5750858fa3db6b5e6a77fedef882e146788');
 
 const modifications = read('docs/modification-names.json');
@@ -70,7 +70,7 @@ for (const [kind, payload] of [['vehicle', docs], ['modification', modifications
   for (const language of languages) {
     const coverage = payload.coverage.languages[language];
     assert.equal(coverage.source + coverage.englishFallback + coverage.existingFallback + coverage.idFallback, payload.count);
-    assert.equal(coverage.source, kind === 'vehicle' ? 3678 : 1320);
+    assert.equal(coverage.source, kind === 'vehicle' ? 3720 : 1320);
     assert.equal(coverage.englishFallback, 0);
     assert.equal(coverage.existingFallback, kind === 'vehicle' ? 0 : 507);
     assert.equal(coverage.idFallback, kind === 'vehicle' ? 0 : 84);
@@ -96,7 +96,9 @@ for (const chunk of Object.values(catalog.chunks)) {
         const current = require('./fixtures/modification-update-20261113.json').vehicles[vehicle.i]?.entries.find(e=>e.id===mod[0]);
         const later = require('./fixtures/naval-modifications-26142-previous.json').vehicles[vehicle.i]
           || require('./fixtures/modification-roster-261-previous.json').vehicles[vehicle.i];
-        if (catalog.rosterUpdate.ids.includes(vehicle.i)) {
+        if (vehicle.gameSource?.commit === catalog.spectre35.commit) {
+          assert.deepEqual([vehicle.l[mod[0]].zh, vehicle.l[mod[0]].en], mod.slice(4, 6));
+        } else if (catalog.rosterUpdate.ids.includes(vehicle.i)) {
           assert.equal(vehicle.gameSource.commit, catalog.rosterUpdate.commit);
           assert.deepEqual([vehicle.l[mod[0]].zh, vehicle.l[mod[0]].en], mod.slice(4, 6));
         } else if (later && !later.before.m.some(row => row[0] === mod[0])) {
@@ -111,5 +113,8 @@ for (const chunk of Object.values(catalog.chunks)) {
     }
   }
 }
-assert.deepEqual(Object.keys(modifications.names).sort(), [...modificationIds].sort());
+// The baseline dictionary retains names for retired modules.
+assert.deepEqual(Object.keys(modifications.names).filter(id => !modificationIds.has(id)).sort(), [
+  '25mm_mk38_naval_he_ammo_pack', 'su_grom', 'su_grom_e', 'su_x29td_x59m', 'su_x38mt_e', 'us_agm154_jsow',
+]);
 console.log(JSON.stringify({ pass: true, commit, languages: languages.length, vehicles: docs.count, modifications: modifications.count, modificationSourceNames: 1320, modificationFallbacks: 591 }));

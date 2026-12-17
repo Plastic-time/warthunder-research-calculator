@@ -9,6 +9,14 @@ const { once } = require('node:events');
 const { test } = require('node:test');
 const { loadSources, projectTree } = require('./audit-planning-rules.cjs');
 const fixture = require('./fixtures/planning-rules-2.59.0.73.json');
+// The remaining explicit fields match the earlier review.
+const rankRules = structuredClone(fixture.rankRules);
+rankRules.usa.ships.II = 6;
+rankRules.ussr.ships.V = 5;
+rankRules.britain.ships.III = 6;
+rankRules.italy.ships.IV = 5;
+rankRules.france.ships.III = 5;
+rankRules.france.boats.II = 4;
 const { get_unlock_quantity } = require('../dict/unlock_quantity');
 const { syncRankUnlocks, ruleRevision } = require('./sync-rank-unlocks.cjs');
 const cheerio = require('cheerio');
@@ -73,7 +81,7 @@ test('both copies match all 241 explicit source rank requirements', () => {
   assert.equal(fs.readFileSync(path.join(root, 'docs/unlock-quantity.js'), 'utf8'),
     fs.readFileSync(path.join(root, 'dict/unlock_quantity.js'), 'utf8'));
   let count = 0;
-  for (const [country, types] of Object.entries(fixture.rankRules)) {
+  for (const [country, types] of Object.entries(rankRules)) {
     for (const [type, ranks] of Object.entries(types)) for (const [rank, expected] of Object.entries(ranks)) {
       assert.equal(get_unlock_quantity(country, type, rank), expected, `${country}/${type}/${rank}`);
       count++;
@@ -162,7 +170,7 @@ test('50 backend trees and static trees use the reviewed gates and 15 prerequisi
     backend.state.type = web.state.type = type;
     backend.flattenTree(response.data);
     web.flattenTree(staticTree);
-    for (const [rank, required] of Object.entries(fixture.rankRules[country]?.[type] || {})) {
+    for (const [rank, required] of Object.entries(rankRules[country]?.[type] || {})) {
       assert.equal(backend.getRankUnlockQuantity(response.data.find(row => row.rank === rank)), required);
       assert.equal(web.getRankUnlockQuantity(staticTree.find(row => row.rank === rank)), required);
     }

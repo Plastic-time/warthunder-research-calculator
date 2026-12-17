@@ -5572,6 +5572,56 @@
             "fetched_at": "2026-09-19T06:27:54.745Z",
             "sha256": "381b4ac52bcc3d4fa26deee184969ae9ebbd9bd212fe2fa759294336b667ede5"
           }
+        },
+        {
+          "type": "single",
+          "title": "M48A2 G A2",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_mkpz_m48a2ga2.png",
+          "br": "8.3",
+          "rp": 120000,
+          "sp": 340000,
+          "data_unit_id": "germ_mkpz_m48a2ga2",
+          "required_unit_id": "germ_mkpz_m48a2c",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "V",
+          "research_country": "Germany",
+          "main_role": "Medium tank",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/germ_mkpz_m48a2ga2",
+            "rank": "VI",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "8.3",
+              "RB": "8.3",
+              "SB": "8.3"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "8.3",
+                "RB": "8.3",
+                "SB": "8.3"
+              }
+            },
+            "research": "135,000",
+            "purchase": "380,000",
+            "purchase_currency": "SL",
+            "status": null,
+            "fetched_at": "2026-09-19T06:27:54.873Z",
+            "sha256": "6f81c248a73ecede5d8c95a56b03d89c0b15ffefcc8da69c290e6e55b4e30b08"
+          },
+          "game_costs": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "rp": 120000,
+            "sl": 340000,
+            "provenance": "doc/game-data-2.63.0.12.md"
+          }
         }
       ],
       [
@@ -5616,6 +5666,64 @@
             "status": null,
             "fetched_at": "2026-09-19T06:27:53.971Z",
             "sha256": "ca514cc3c90c104dbb040247c38d41b8c1c16ace2714bc2f133de284344deb27"
+          }
+        },
+        {
+          "type": "single",
+          "title": "Leopard A3A1",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_leopard_1a3.png",
+          "br": "8.3",
+          "rp": 135000,
+          "sp": 380000,
+          "data_unit_id": "germ_leopard_1a3",
+          "required_unit_id": "germ_leopard_i",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "V",
+          "research_country": "Germany",
+          "main_role": "Medium tank",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/germ_leopard_1a3",
+            "rank": "V",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "8.3",
+              "RB": "8.3",
+              "SB": "8.3"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "8.3",
+                "RB": "8.3",
+                "SB": "8.3"
+              }
+            },
+            "research": "135,000",
+            "purchase": "380,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "tank",
+            "by_battle": {
+              "tank": {
+                "AB": "8.3",
+                "RB": "8.3",
+                "SB": "8.3"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
           }
         }
       ],
@@ -6239,49 +6347,6 @@
         }
       ],
       [
-        {
-          "type": "single",
-          "title": "M48A2 G A2",
-          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_mkpz_m48a2ga2.png",
-          "br": "8.3",
-          "rp": 135000,
-          "sp": 380000,
-          "data_unit_id": "germ_mkpz_m48a2ga2",
-          "required_unit_id": "germ_mkpz_m48a2c",
-          "selected": false,
-          "class_name": "",
-          "details": true,
-          "rank": "VI",
-          "research_country": "Germany",
-          "main_role": "Medium tank",
-          "is_component": false,
-          "component_of": null,
-          "is_premium": false,
-          "is_squadron": false,
-          "wiki": {
-            "url": "https://wiki.warthunder.com/unit/germ_mkpz_m48a2ga2",
-            "rank": "VI",
-            "battle_rating_context": "default",
-            "battle_ratings": {
-              "AB": "8.3",
-              "RB": "8.3",
-              "SB": "8.3"
-            },
-            "battle_ratings_by_battle": {
-              "default": {
-                "AB": "8.3",
-                "RB": "8.3",
-                "SB": "8.3"
-              }
-            },
-            "research": "135,000",
-            "purchase": "380,000",
-            "purchase_currency": "SL",
-            "status": null,
-            "fetched_at": "2026-09-19T06:27:54.873Z",
-            "sha256": "6f81c248a73ecede5d8c95a56b03d89c0b15ffefcc8da69c290e6e55b4e30b08"
-          }
-        },
         {
           "type": "multiple",
           "title": "KPz-70/M48 Super",
@@ -8086,13 +8151,73 @@
       [
         {
           "type": "single",
+          "title": "Leopard 2 PSO",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_leopard_2a5_pso.png",
+          "br": "13.0",
+          "rp": 400000,
+          "sp": 1080000,
+          "data_unit_id": "germ_leopard_2a5_pso",
+          "required_unit_id": "germ_leopard_2k",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "VIII",
+          "research_country": "Germany",
+          "main_role": "Medium tank",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/germ_leopard_2a5_pso",
+            "rank": "VIII",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "12.7",
+              "RB": "12.7",
+              "SB": "12.7"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "12.7",
+                "RB": "12.7",
+                "SB": "12.7"
+              }
+            },
+            "research": "410,000",
+            "purchase": "1,100,000",
+            "purchase_currency": "SL",
+            "status": null,
+            "fetched_at": "2026-09-19T06:27:52.589Z",
+            "sha256": "15c2104785b1c6ade870e73b3cb0a94edfa54a86dd8bc5eddefe67cac8a840f3"
+          },
+          "game_battle_ratings": {
+            "context": "tank",
+            "by_battle": {
+              "tank": {
+                "AB": "13.0",
+                "RB": "13.0",
+                "SB": "13.0"
+              }
+            }
+          },
+          "game_costs": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "rp": 400000,
+            "sl": 1080000,
+            "provenance": "doc/game-data-2.63.0.12.md"
+          }
+        },
+        {
+          "type": "single",
           "title": "◄EMBT",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_embt.png",
           "br": "13.3",
-          "rp": 400000,
-          "sp": 1080000,
+          "rp": 410000,
+          "sp": 1100000,
           "data_unit_id": "germ_embt",
-          "required_unit_id": "germ_leopard_2k",
+          "required_unit_id": "germ_leopard_2a5_pso",
           "selected": false,
           "class_name": "",
           "details": true,
@@ -8135,6 +8260,13 @@
                 "SB": "13.3"
               }
             }
+          },
+          "game_costs": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "rp": 410000,
+            "sl": 1100000,
+            "provenance": "doc/game-data-2.63.0.12.md"
           }
         }
       ],
@@ -8262,66 +8394,13 @@
         },
         {
           "type": "single",
-          "title": "Leopard 2 PSO",
-          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_leopard_2a5_pso.png",
-          "br": "13.0",
-          "rp": 410000,
-          "sp": 1100000,
-          "data_unit_id": "germ_leopard_2a5_pso",
-          "required_unit_id": "germ_leopard_2_group",
-          "selected": false,
-          "class_name": "",
-          "details": true,
-          "rank": "VIII",
-          "research_country": "Germany",
-          "main_role": "Medium tank",
-          "is_component": false,
-          "component_of": null,
-          "is_premium": false,
-          "is_squadron": false,
-          "wiki": {
-            "url": "https://wiki.warthunder.com/unit/germ_leopard_2a5_pso",
-            "rank": "VIII",
-            "battle_rating_context": "default",
-            "battle_ratings": {
-              "AB": "12.7",
-              "RB": "12.7",
-              "SB": "12.7"
-            },
-            "battle_ratings_by_battle": {
-              "default": {
-                "AB": "12.7",
-                "RB": "12.7",
-                "SB": "12.7"
-              }
-            },
-            "research": "410,000",
-            "purchase": "1,100,000",
-            "purchase_currency": "SL",
-            "status": null,
-            "fetched_at": "2026-09-19T06:27:52.589Z",
-            "sha256": "15c2104785b1c6ade870e73b3cb0a94edfa54a86dd8bc5eddefe67cac8a840f3"
-          },
-          "game_battle_ratings": {
-            "context": "tank",
-            "by_battle": {
-              "tank": {
-                "AB": "13.0",
-                "RB": "13.0",
-                "SB": "13.0"
-              }
-            }
-          }
-        },
-        {
-          "type": "single",
           "title": "Leopard 2A7V",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_leopard_2a7v.png",
           "br": "13.3",
-          "rp": 420000,
-          "sp": 1120000,
+          "rp": 410000,
+          "sp": 1100000,
           "data_unit_id": "germ_leopard_2a7v",
-          "required_unit_id": "germ_leopard_2a5_pso",
+          "required_unit_id": "germ_leopard_2_group",
           "selected": false,
           "class_name": "",
           "details": true,
@@ -8364,6 +8443,13 @@
                 "SB": "13.3"
               }
             }
+          },
+          "game_costs": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "rp": 410000,
+            "sl": 1100000,
+            "provenance": "doc/game-data-2.63.0.12.md"
           }
         },
         {

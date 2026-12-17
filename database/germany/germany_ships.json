@@ -432,7 +432,8 @@
             "sha256": "552eaebf82ba206b4d0bba3b3e96c105891d390f41e62d187cfd7ab0d31287eb"
           }
         }
-      ]
+      ],
+      []
     ],
     "premium_vehicles": [
       [
@@ -735,6 +736,65 @@
             "fetched_at": "2026-09-19T06:32:16.893Z",
             "sha256": "d357a50741c6751d291027f9e94723f4083476208f2771d8df222e71c44c03fd"
           }
+        }
+      ],
+      [
+        {
+          "type": "single",
+          "title": "U-27",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_sub_type_7.png",
+          "br": "4.0",
+          "rp": 21000,
+          "sp": 70000,
+          "data_unit_id": "germ_sub_type_7",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "III",
+          "research_country": "Germany",
+          "main_role": "Submarine",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/germ_sub_type_7",
+            "rank": "III",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "4.0",
+              "RB": "4.0"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "4.0",
+                "RB": "4.0"
+              }
+            },
+            "research": "21,000",
+            "purchase": "70,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "ship",
+            "by_battle": {
+              "ship": {
+                "AB": "4.0",
+                "RB": "4.0",
+                "SB": "4.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
+          },
+          "required_unit_id_explicit": true
         }
       ]
     ],
@@ -1179,6 +1239,64 @@
             "sha256": "724041cfc0d8e8a5ee4839da5ac9bca75f2d5bf4054ae0332ab8ca258c3eb6a9"
           }
         }
+      ],
+      [
+        {
+          "type": "single",
+          "title": "U-292",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_sub_type_7c_41.png",
+          "br": "5.7",
+          "rp": 46000,
+          "sp": 150000,
+          "data_unit_id": "germ_sub_type_7c_41",
+          "required_unit_id": "germ_sub_type_7",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "IV",
+          "research_country": "Germany",
+          "main_role": "Submarine",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/germ_sub_type_7c_41",
+            "rank": "IV",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "5.7",
+              "RB": "5.7"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "5.7",
+                "RB": "5.7"
+              }
+            },
+            "research": "46,000",
+            "purchase": "150,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "ship",
+            "by_battle": {
+              "ship": {
+                "AB": "5.7",
+                "RB": "5.7",
+                "SB": "5.7"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
+          }
+        }
       ]
     ],
     "premium_vehicles": [
@@ -1267,6 +1385,66 @@
         }
       ],
       [
+        {
+          "type": "single",
+          "title": "U-45",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_sub_type_7b.png",
+          "br": "5.3",
+          "rp": 0,
+          "sp": 0,
+          "data_unit_id": "germ_sub_type_7b",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "prem",
+          "details": true,
+          "rank": "IV",
+          "research_country": "Germany",
+          "main_role": "Submarine",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": true,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/germ_sub_type_7b",
+            "rank": "IV",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "5.3",
+              "RB": "5.3"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "5.3",
+                "RB": "5.3"
+              }
+            },
+            "research": null,
+            "purchase": null,
+            "purchase_currency": null,
+            "status": "Premium vehicle"
+          },
+          "game_battle_ratings": {
+            "context": "ship",
+            "by_battle": {
+              "ship": {
+                "AB": "5.3",
+                "RB": "5.3",
+                "SB": "5.3"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data",
+            "acquisition": {
+              "type": "pack",
+              "url": "https://warthunder.com/en/game/changelog/current/1930"
+            }
+          }
+        },
         {
           "type": "single",
           "title": "Admiral Scheer",
@@ -1581,6 +1759,64 @@
             "sha256": "25e20aac282ec938a8d0b17762ac86f78ae3af5f9ef89acfeb193402d93c15d5"
           }
         }
+      ],
+      [
+        {
+          "type": "single",
+          "title": "U-167",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/germ_sub_type_9c_40.png",
+          "br": "6.0",
+          "rp": 90000,
+          "sp": 280000,
+          "data_unit_id": "germ_sub_type_9c_40",
+          "required_unit_id": "germ_sub_type_7c_41",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "V",
+          "research_country": "Germany",
+          "main_role": "Submarine",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/germ_sub_type_9c_40",
+            "rank": "V",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "6.0",
+              "RB": "6.0"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "6.0",
+                "RB": "6.0"
+              }
+            },
+            "research": "90,000",
+            "purchase": "280,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "ship",
+            "by_battle": {
+              "ship": {
+                "AB": "6.0",
+                "RB": "6.0",
+                "SB": "6.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
+          }
+        }
       ]
     ],
     "premium_vehicles": [
@@ -1844,7 +2080,8 @@
             "sha256": "9b9b12a8e8056987c81a6dfb761af21964e2e70d53b6d27fb4b913a945e9bf12"
           }
         }
-      ]
+      ],
+      []
     ],
     "premium_vehicles": [
       [
@@ -2081,6 +2318,7 @@
           }
         }
       ],
+      [],
       []
     ],
     "premium_vehicles": [

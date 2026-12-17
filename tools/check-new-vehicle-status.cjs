@@ -32,11 +32,11 @@ async function main() {
         await page.evaluate(kind => {
           els.clearButton.click();
           if (kind === 'required' || kind === 'filler') {
-            state.planResult = { selectedIds: ['f_15ex'], fillerIds: kind === 'filler' ? ['f_15ex'] : [] };
+            state.planResult = { selectedIds: ['f_35a'], fillerIds: kind === 'filler' ? ['f_35a'] : [] };
             calculatePlan();
-          } else toggleUnitMode('f_15ex', kind);
+          } else toggleUnitMode('f_35a', kind);
         }, kind);
-        const tile = page.locator('.tree-canvas [data-unit-id="f_15ex"]');
+        const tile = page.locator('.tree-canvas [data-unit-id="f_35a"]');
         await tile.locator(':scope > img').evaluate(img => img.decode());
         await tile.evaluate(tile => {
           const tree = els.treeContainer, r = tile.getBoundingClientRect(), t = tree.getBoundingClientRect();

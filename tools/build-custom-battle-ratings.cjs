@@ -5,7 +5,7 @@ const path = require('node:path');
 const { battleRating } = require('./apply-game-roster-additions.cjs');
 const catalog = require('../docs/database/modifications/catalog.json');
 
-const { version, commit, sources } = catalog.navalModificationReview;
+const { version, commit, sources } = catalog.spectre35;
 const bytes = fs.readFileSync(process.argv[2]);
 assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'), sources['wpcost.blkx']);
 const costs = new Map(Object.entries(JSON.parse(bytes)).map(([id, unit]) => [id.toLowerCase(), unit]));

@@ -670,7 +670,7 @@
           "rp": 26000,
           "sp": 76000,
           "data_unit_id": "fr_adroit_class",
-          "required_unit_id": "fr_type40k_vedette",
+          "required_unit_id": "fr_vc1",
           "selected": false,
           "class_name": "",
           "details": true,

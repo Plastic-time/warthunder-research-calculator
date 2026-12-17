@@ -39,7 +39,7 @@ const publicCatalogPath = path.join(publicRoot, "catalog.json");
 assert.deepEqual(fs.readFileSync(docsCatalogPath), fs.readFileSync(publicCatalogPath), "Catalog copies differ");
 const catalog = readJson(docsCatalogPath);
 assert.equal(catalog.schema, 2);
-assert.deepEqual(catalog.stats, { treeUnits: 3278, vehicles: 3268, modifications: 53268, chunks: 44 });
+assert.deepEqual(catalog.stats, { treeUnits: 3317, vehicles: 3307, modifications: 53967, chunks: 44 });
 assert.equal(Object.keys(catalog.vehicles).length, catalog.stats.vehicles);
 assert.equal(Object.keys(catalog.chunks).length, catalog.stats.chunks);
 
@@ -161,11 +161,11 @@ for (const id of ca27Ids) {
   const all = planner.plan(data, data.mods.map(mod => mod.id), []);
   assert.deepEqual([all.rp, all.sl], [145800, 226000]);
 }
-assert.equal(j16.mods.length, 25);
+assert.equal(j16.mods.length, 26);
 assert.deepEqual(j16.tierRequirements, { 1: 1, 2: 3, 3: 3 });
-assert.deepEqual(j16.totals, { rp: 315000, sl: 482000 });
+assert.deepEqual(j16.totals, { rp: 313000, sl: 479000 });
 const pl12a = planner.plan(j16, ["cn_pl12a"], []);
-assert.deepEqual({ rp: pl12a.rp, sl: pl12a.sl }, { rp: 101000, sl: 154000 });
+assert.deepEqual({ rp: pl12a.rp, sl: pl12a.sl }, { rp: 52000, sl: 79000 });
 assert.deepEqual(pl12a.dependencyIds, ['cn_pl12', 'cn_pl8b']);
 assert(!pl12a.includedIds.includes('new_compressor_jet'), 'Boosters have no compressor prerequisite');
 

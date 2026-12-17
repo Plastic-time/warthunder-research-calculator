@@ -16,12 +16,14 @@ assert.throws(() => gameRequirements({ reqModification: 'missing' }, visible));
 assert.throws(() => gameRequirements({ reqModification: {} }, visible));
 for (const id of vehicleIds) {
   const raw = JSON.parse(fs.readFileSync(path.join(root, 'docs', catalog.chunks[catalog.vehicles[id]].path))).v[id];
-  const ids = new Set(raw.m.map(m => m[0]));
-  for (const mod of raw.m) assert.deepEqual(mod[10], gameRequirements(fixture.vehicles[id][mod[0]], ids), id + ':' + mod[0]);
-  assert.deepEqual(correctRafale(raw), raw, 'Correction must be idempotent');
-  const broken = structuredClone(raw);
+  const before = require('./fixtures/roster-before-263.json').vehicles[id].before;
+  assert.deepEqual(raw.m.find(m => m[0] === 'fr_mica_ir')[10], ['fr_mica_em']);
+  const ids = new Set(before.m.map(m => m[0]));
+  for (const mod of before.m) assert.deepEqual(mod[10], gameRequirements(fixture.vehicles[id][mod[0]], ids), id + ':' + mod[0]);
+  assert.deepEqual(correctRafale(before), before, 'Correction must be idempotent');
+  const broken = structuredClone(before);
   broken.m.find(m => m[0] === 'fr_mica_em')[10] = ['aden_new_gun'];
-  assert.deepEqual(correctRafale(broken), raw, 'Remove only incorrect prerequisites');
+  assert.deepEqual(correctRafale(broken), before, 'Remove only incorrect prerequisites');
   const data = {
     mods: raw.m.map(m => ({ id: m[0], tier: m[2], rp: m[7], sl: m[8], requires: m[10], order: m[11] })),
     tierRequirements: { 1: raw.r[0], 2: raw.r[1], 3: raw.r[2] },
@@ -46,21 +48,24 @@ console.log(JSON.stringify({ rafalePrerequisites: true, variants: vehicleIds.len
 const goldenSource = require('./fixtures/golden-eagle-modification-requirements.json');
 const { correctGoldenEagle } = require('./update-golden-eagle-modifications.cjs');
 const goldenRaw = JSON.parse(fs.readFileSync(path.join(root, 'docs', catalog.chunks[catalog.vehicles[goldenSource.vehicleId]].path))).v[goldenSource.vehicleId];
-const goldenIds = new Set(goldenRaw.m.map(m => m[0]));
-for (const mod of goldenRaw.m) {
+const oldGolden = require('./fixtures/roster-before-263.json').vehicles[goldenSource.vehicleId].before;
+const goldenIds = new Set(oldGolden.m.map(m => m[0]));
+for (const mod of oldGolden.m) {
   assert.deepEqual(mod[10], gameRequirements(goldenSource.mods[mod[0]], goldenIds), mod[0]);
 }
-assert.equal(goldenRaw.m.reduce((sum, m) => sum + m[10].length, 0), 5);
-assert.deepEqual(correctGoldenEagle(goldenRaw), goldenRaw);
-const brokenGolden = structuredClone(goldenRaw);
+assert.equal(oldGolden.m.reduce((sum, m) => sum + m[10].length, 0), 5);
+assert.deepEqual(correctGoldenEagle(oldGolden), oldGolden);
+const brokenGolden = structuredClone(oldGolden);
 for (const mod of brokenGolden.m) {
   const previous = goldenSource.mods[mod[0]].prevModification;
   if (previous) mod[10] = [previous];
 }
-assert.deepEqual(correctGoldenEagle(brokenGolden), goldenRaw, 'Remove layout edges without altering any other fields');
-const badTier = structuredClone(goldenRaw);
+assert.deepEqual(correctGoldenEagle(brokenGolden), oldGolden, 'Remove layout edges without altering any other fields');
+const badTier = structuredClone(oldGolden);
 badTier.m.find(m => m[0] === 'f_4c_g_suit')[2] = 2;
 assert.throws(() => correctGoldenEagle(badTier), /tier changed/);
 assert.deepEqual(goldenRaw.m.find(m => m[0] === 'us_aim_120d')[10], ['us_aim_120c']);
 assert.deepEqual(goldenRaw.m.find(m => m[0] === 'us_aim_120c')[10], ['us_aim_9m']);
-console.log(JSON.stringify({ goldenEaglePrerequisites: true, actualArrows: 5, gSuitTier: 3 }));
+assert.deepEqual(goldenRaw.m.find(m => m[0] === 'us_aim_9x_block_2')[10], ['us_aim_120d']);
+assert.equal(goldenRaw.m.reduce((sum, m) => sum + m[10].length, 0), 6);
+console.log(JSON.stringify({ goldenEaglePrerequisites: true, actualArrows: 6, gSuitTier: 3 }));

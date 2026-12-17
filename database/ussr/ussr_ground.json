@@ -7871,7 +7871,7 @@
           "rp": 260000,
           "sp": 710000,
           "data_unit_id": "ussr_btr_90_2004",
-          "required_unit_id": "ussr_object_775",
+          "required_unit_id": "ussr_775_157_group",
           "selected": false,
           "class_name": "",
           "details": true,
@@ -7929,7 +7929,7 @@
           "rp": 300000,
           "sp": 830000,
           "data_unit_id": "ussr_bmpt",
-          "required_unit_id": "ussr_775_157_group",
+          "required_unit_id": "ussr_btr_90_2004",
           "selected": false,
           "class_name": "",
           "details": true,
@@ -9050,6 +9050,64 @@
                 "SB": "13.3"
               }
             }
+          }
+        },
+        {
+          "type": "single",
+          "title": "T-80BV-RM",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/ussr_t_80bv_rm.png",
+          "br": "13.3",
+          "rp": 410000,
+          "sp": 1100000,
+          "data_unit_id": "ussr_t_80bv_rm",
+          "required_unit_id": "ussr_t_80bvm",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "VIII",
+          "research_country": "USSR",
+          "main_role": "Medium tank",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/ussr_t_80bv_rm",
+            "rank": "VIII",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "13.3",
+              "RB": "13.3",
+              "SB": "13.3"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "13.3",
+                "RB": "13.3",
+                "SB": "13.3"
+              }
+            },
+            "research": "410,000",
+            "purchase": "1,100,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "tank",
+            "by_battle": {
+              "tank": {
+                "AB": "13.3",
+                "RB": "13.3",
+                "SB": "13.3"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
           }
         }
       ],

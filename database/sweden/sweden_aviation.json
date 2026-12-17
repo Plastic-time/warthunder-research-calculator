@@ -3274,7 +3274,7 @@
           "type": "single",
           "title": "Saab F-35",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/saab_f35_wdns.png",
-          "br": "10.3",
+          "br": "9.7",
           "rp": 0,
           "sp": 0,
           "data_unit_id": "saab_f35_wdns",
@@ -3316,19 +3316,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "10.3",
-                "RB": "10.3",
-                "SB": "10.3"
+                "AB": "9.7",
+                "RB": "9.7",
+                "SB": "9.7"
               },
               "tank": {
-                "AB": "10.3",
-                "RB": "10.0",
-                "SB": "10.3"
+                "AB": "9.7",
+                "RB": "9.3",
+                "SB": "9.3"
               },
               "ship": {
-                "AB": "10.3",
-                "RB": "10.3",
-                "SB": "10.3"
+                "AB": "9.7",
+                "RB": "9.7",
+                "SB": "9.7"
               }
             }
           }
@@ -4289,7 +4289,7 @@
           "type": "single",
           "title": "JAS39E",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/saab_jas39e.png",
-          "br": "14.7",
+          "br": "15.0",
           "rp": 400000,
           "sp": 1080000,
           "data_unit_id": "saab_jas39e",
@@ -4341,19 +4341,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "14.7",
-                "RB": "14.7",
-                "SB": "14.7"
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
               },
               "tank": {
-                "AB": "14.7",
+                "AB": "15.0",
                 "RB": "14.0",
                 "SB": "13.0"
               },
               "ship": {
-                "AB": "14.7",
-                "RB": "14.7",
-                "SB": "14.7"
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
               }
             }
           }
@@ -4361,7 +4361,86 @@
       ],
       [],
       [],
-      []
+      [
+        {
+          "type": "single",
+          "title": "▄F-35A",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_35a_finland.png",
+          "br": "15.0",
+          "rp": 410000,
+          "sp": 1100000,
+          "data_unit_id": "f_35a_finland",
+          "required_unit_id": "fa_18c_mlu_2_finland",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "IX",
+          "research_country": "Sweden",
+          "main_role": "Fighter",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/f_35a_finland",
+            "rank": "IX",
+            "battle_rating_context": "air",
+            "battle_ratings": {
+              "AB": "15.0",
+              "RB": "15.0",
+              "SB": "15.0"
+            },
+            "battle_ratings_by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "—",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "—"
+              }
+            },
+            "research": "410,000",
+            "purchase": "1,100,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "15.0",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
+          }
+        }
+      ]
     ],
     "premium_vehicles": [
       [],

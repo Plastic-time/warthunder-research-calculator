@@ -92,7 +92,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "8.7",
+                "AB": "9.0",
                 "RB": "9.0",
                 "SB": "8.7"
               }
@@ -147,7 +147,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "8.7",
+                "AB": "9.0",
                 "RB": "9.0",
                 "SB": "9.0"
               }
@@ -204,7 +204,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "8.7",
+                "AB": "9.0",
                 "RB": "9.0",
                 "SB": "9.3"
               }
@@ -268,7 +268,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.0",
+                "AB": "9.3",
                 "RB": "9.3",
                 "SB": "9.7"
               }
@@ -321,7 +321,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.3",
+                "AB": "10.0",
                 "RB": "10.0",
                 "SB": "9.7"
               }
@@ -378,7 +378,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.0",
+                "AB": "10.7",
                 "RB": "10.7",
                 "SB": "10.3"
               }
@@ -441,7 +441,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "11.0",
+                "AB": "13.3",
                 "RB": "13.3",
                 "SB": "11.0"
               }
@@ -455,7 +455,7 @@
           "title": "Tiger HAD/Tiger HAC",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/tiger_group.png",
           "selected": false,
-          "br": "11.3-13.0",
+          "br": "10.7",
           "data_unit_id": "tiger_group",
           "required_unit_id": "sa_342m",
           "class_name": "",
@@ -464,7 +464,7 @@
               "type": "single",
               "title": "EC-665 Tiger HAD",
               "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/tiger_had_france.png",
-              "br": "11.3",
+              "br": "10.7",
               "rp": 400000,
               "sp": 1020000,
               "data_unit_id": "tiger_had_france",
@@ -507,7 +507,7 @@
                 "by_battle": {
                   "tank": {
                     "AB": "10.7",
-                    "RB": "11.3",
+                    "RB": "10.7",
                     "SB": "10.7"
                   }
                 }
@@ -517,7 +517,7 @@
               "type": "single",
               "title": "EC-665 Tiger HAC",
               "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/tiger_hac_france.png",
-              "br": "13.0",
+              "br": "10.7",
               "rp": 200000,
               "sp": 1030000,
               "data_unit_id": "tiger_hac_france",
@@ -559,9 +559,9 @@
                 "context": "tank",
                 "by_battle": {
                   "tank": {
-                    "AB": "11.0",
-                    "RB": "13.0",
-                    "SB": "11.7"
+                    "AB": "10.7",
+                    "RB": "10.7",
+                    "SB": "10.7"
                   }
                 }
               }
@@ -617,7 +617,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "11.0",
+                "AB": "13.0",
                 "RB": "13.0",
                 "SB": "11.7"
               }
@@ -674,7 +674,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "11.7",
                 "RB": "11.7",
                 "SB": "10.7"
               }

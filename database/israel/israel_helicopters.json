@@ -94,7 +94,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "8.7",
+                "AB": "9.3",
                 "RB": "9.3",
                 "SB": "8.7"
               }
@@ -160,7 +160,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.0",
+                "AB": "9.7",
                 "RB": "9.7",
                 "SB": "9.0"
               }
@@ -213,7 +213,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.7",
+                "AB": "10.0",
                 "RB": "10.0",
                 "SB": "9.7"
               }
@@ -266,7 +266,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.3",
+                "AB": "11.7",
                 "RB": "11.7",
                 "SB": "10.3"
               }
@@ -324,7 +324,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.3",
+                "AB": "11.7",
                 "RB": "11.7",
                 "SB": "10.3"
               }
@@ -387,7 +387,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "13.0",
                 "RB": "13.0",
                 "SB": "10.7"
               }
@@ -400,7 +400,7 @@
           "type": "single",
           "title": "AH-60",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/ah_60_iaf.png",
-          "br": "13.0",
+          "br": "11.3",
           "rp": 400000,
           "sp": 1020000,
           "data_unit_id": "ah_60_iaf",
@@ -442,8 +442,8 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
-                "RB": "13.0",
+                "AB": "11.3",
+                "RB": "11.3",
                 "SB": "10.7"
               }
             }

@@ -9396,7 +9396,7 @@
           "type": "single",
           "title": "◊MiG-29 (9-12A)",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/mig_29_9_12_germany.png",
-          "br": "12.7",
+          "br": "12.3",
           "rp": 290000,
           "sp": 780000,
           "data_unit_id": "mig_29_9_12_germany",
@@ -9443,6 +9443,26 @@
             "status": null,
             "fetched_at": "2026-09-19T06:30:18.126Z",
             "sha256": "aa189e9c5ace7fcf113aa08d2c3ff6196c1462cccc6941ebfef36107fbf8fc39"
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "12.3",
+                "RB": "12.3",
+                "SB": "12.0"
+              },
+              "tank": {
+                "AB": "12.3",
+                "RB": "11.3",
+                "SB": "11.3"
+              },
+              "ship": {
+                "AB": "12.3",
+                "RB": "12.3",
+                "SB": "12.0"
+              }
+            }
           }
         },
         {
@@ -9770,7 +9790,90 @@
           }
         }
       ],
-      []
+      [
+        {
+          "type": "single",
+          "title": "◄F-4F KWS LV WTD61",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_4f_kws_lv_wtd61.png",
+          "br": "13.3",
+          "rp": 0,
+          "sp": 0,
+          "data_unit_id": "f_4f_kws_lv_wtd61",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "prem",
+          "details": true,
+          "rank": "VIII",
+          "research_country": "Germany",
+          "main_role": "Fighter",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": true,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/f_4f_kws_lv_wtd61",
+            "rank": "VIII",
+            "battle_rating_context": "air",
+            "battle_ratings": {
+              "AB": "13.3",
+              "RB": "13.3",
+              "SB": "13.3"
+            },
+            "battle_ratings_by_battle": {
+              "air": {
+                "AB": "13.3",
+                "RB": "13.3",
+                "SB": "13.3"
+              },
+              "tank": {
+                "AB": "—",
+                "RB": "12.3",
+                "SB": "12.0"
+              },
+              "ship": {
+                "AB": "13.3",
+                "RB": "13.3",
+                "SB": "—"
+              }
+            },
+            "research": null,
+            "purchase": null,
+            "purchase_currency": null,
+            "status": "Premium vehicle"
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "13.3",
+                "RB": "13.3",
+                "SB": "13.3"
+              },
+              "tank": {
+                "AB": "13.3",
+                "RB": "12.3",
+                "SB": "12.0"
+              },
+              "ship": {
+                "AB": "13.3",
+                "RB": "13.3",
+                "SB": "13.3"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data",
+            "acquisition": {
+              "type": "pack",
+              "url": "https://warthunder.com/en/game/changelog/current/1930"
+            }
+          }
+        }
+      ]
     ],
     "selected": [],
     "unlock_quantity": null,
@@ -9928,7 +10031,86 @@
         }
       ],
       [],
-      [],
+      [
+        {
+          "type": "single",
+          "title": "◄F-35A",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_35a_germany.png",
+          "br": "15.0",
+          "rp": 410000,
+          "sp": 1100000,
+          "data_unit_id": "f_35a_germany",
+          "required_unit_id": "tornado_ids_de_assta3_sle",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "IX",
+          "research_country": "Germany",
+          "main_role": "Fighter",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/f_35a_germany",
+            "rank": "IX",
+            "battle_rating_context": "air",
+            "battle_ratings": {
+              "AB": "15.0",
+              "RB": "15.0",
+              "SB": "15.0"
+            },
+            "battle_ratings_by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "—",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "—"
+              }
+            },
+            "research": "410,000",
+            "purchase": "1,100,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "15.0",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
+          }
+        }
+      ],
       [],
       []
     ],

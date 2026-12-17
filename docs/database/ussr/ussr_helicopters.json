@@ -49,7 +49,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.0",
+                "AB": "8.3",
                 "RB": "8.3",
                 "SB": "8.7"
               }
@@ -104,7 +104,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "8.7",
+                "AB": "8.3",
                 "RB": "8.3",
                 "SB": "8.3"
               }
@@ -157,7 +157,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.3",
+                "AB": "9.0",
                 "RB": "9.0",
                 "SB": "9.0"
               }
@@ -215,7 +215,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.3",
+                "AB": "9.0",
                 "RB": "9.0",
                 "SB": "9.3"
               }
@@ -439,7 +439,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "11.0",
                 "RB": "11.0",
                 "SB": "10.3"
               }
@@ -494,7 +494,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.7",
+                "AB": "10.0",
                 "RB": "10.0",
                 "SB": "9.7"
               }
@@ -551,7 +551,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "11.7",
                 "RB": "11.7",
                 "SB": "10.3"
               }
@@ -614,7 +614,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "11.3",
                 "RB": "11.3",
                 "SB": "10.7"
               }
@@ -669,7 +669,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "11.3",
                 "RB": "11.3",
                 "SB": "10.7"
               }
@@ -722,7 +722,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "11.0",
+                "AB": "13.3",
                 "RB": "13.3",
                 "SB": "11.0"
               }
@@ -777,7 +777,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "11.0",
+                "AB": "12.3",
                 "RB": "12.3",
                 "SB": "10.7"
               }
@@ -792,7 +792,7 @@
           "type": "single",
           "title": "Mi-35P",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/mi_35p.png",
-          "br": "12.0",
+          "br": "11.3",
           "rp": 0,
           "sp": 0,
           "data_unit_id": "mi_35p",
@@ -834,9 +834,9 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "11.0",
-                "RB": "12.0",
-                "SB": "10.7"
+                "AB": "11.3",
+                "RB": "11.3",
+                "SB": "11.3"
               }
             }
           }

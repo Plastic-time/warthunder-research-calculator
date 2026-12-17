@@ -12,9 +12,9 @@ const read = file => JSON.parse(fs.readFileSync(path.join(root, file)));
 const hash = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 const tree = require('../docs/database/japan/japan_aviation.json');
 
-test('October 29 vehicle RP and Silver Lion prices match the pinned game configuration', () => {
+test('Spectre 35 vehicle RP and Silver Lion prices match the pinned game configuration', () => {
   const units = wikiUnits(tree);
-  for (const [id, rp, sl] of [['p1y1_mod11', 26000, 76000], ['b7a2', 33000, 105000], ['ki_93_1_ko', 40000, 135000]]) {
+  for (const [id, rp, sl] of [['p1y1_mod11', 13000, 76000], ['b7a2', 33000, 105000], ['ki_93_1_ko', 40000, 135000]]) {
     assert.equal(units.get(id).rp, rp, id + ': RP');
     assert.equal(units.get(id).sp, sl, id + ': SL');
   }
@@ -22,7 +22,7 @@ test('October 29 vehicle RP and Silver Lion prices match the pinned game configu
 
 test('research already invested is preserved when the total cost changes', () => {
   const { remaining } = require('../public/research-progress.js');
-  assert.equal(remaining(wikiUnits(tree).get('p1y1_mod11').rp, 10000), 16000);
+  assert.equal(remaining(wikiUnits(tree).get('p1y1_mod11').rp, 10000), 3000);
   assert.equal(remaining(wikiUnits(tree).get('b7a2').rp, 40000), 0);
   assert.equal(remaining(null, 10000), null);
 });
@@ -51,6 +51,7 @@ test('all 50 trees retain every field outside the three verified RP/SL correctio
   Object.assign(manifest, require('./aircraft-addition-snapshot.cjs').restoreManifest(manifest));
   delete manifest.eaglesShadowAircraft;
   delete manifest.rosterUpdate;
+  delete manifest.spectre35;
   for (const file of manifest.files) file.sha256 = evidence.trees[file.path];
   delete manifest.battleRatingCorrection;
   assert.equal(hash(JSON.stringify(manifest, null, 2) + '\n'), evidence.manifestSha256);

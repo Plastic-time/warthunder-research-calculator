@@ -47,10 +47,15 @@ test('calculation API and both browser versions agree without database writes', 
   // The next prerequisite in the shop has not taken effect yet. A rendered neighbour
   // or an older desktop dependency override must not introduce an extra purchase.
   for (const [country, type, id, required] of [
-    ['usa', 'ships', 'us_destroyer_sumner', ''],
+    ['usa', 'ships', 'us_destroyer_sumner', 'us_erie_class'],
+    ['usa', 'aviation', 'p-36g', ''],
+    ['usa', 'ground', 'us_m3a3_bradley', 'us_m3_bradley'],
+    ['germany', 'boats', 'germ_type143_albatros', 'germ_minelayer_drache'],
+    ['japan', 'ships', 'jp_armoredcruiser_ikoma', 'jp_destroyer_kagero'],
+    ['italy', 'ground', 'it_centauro_2', 'it_centauro_mgs_120'],
     ['usa', 'ships', 'us_erie_class', ''],
     ['italy', 'ships', 'it_destroyer_audace', ''],
-    ['ussr', 'ground', 'ussr_bmpt', 'ussr_775_157_group'],
+    ['ussr', 'ground', 'ussr_bmpt', 'ussr_btr_90_2004'],
     ['france', 'ground', 'fr_vab_santal', 'fr_dca_prtl_group'],
     ['china', 'ground', 'cn_ztl_11', 'cn_cm_zbd_group'],
   ]) {
@@ -71,7 +76,7 @@ test('calculation API and both browser versions agree without database writes', 
   await t.test('every new target has the same prerequisite budget in the service and on Pages', async () => {
     const calc = browserCalculator('docs');
     const catalog = require('../docs/database/modifications/catalog.json');
-    for (const id of catalog.rosterUpdate.ids) {
+    for (const id of [...catalog.rosterUpdate.ids, ...catalog.spectre35.ids]) {
       const [country, type] = catalog.vehicles[id].split('_');
       calc.flattenTree(require(`../docs/database/${country}/${country}_${type}.json`));
       const route = Array.from(calc.getDependencyIds(id)).filter(key => !calc.state.initialUnlocked.has(key));
@@ -80,6 +85,14 @@ test('calculation API and both browser versions agree without database writes', 
       assert.deepEqual(data.missing.map(unit => unit.data_unit_id).sort(), [...route].sort(), id);
       for (const [field, total] of [['rp', 'total_rp'], ['sp', 'total_sp']]) {
         assert.equal(data[total], route.reduce((sum, key) => sum + (calc.state.unitMap.get(key)[field] || 0), 0), id);
+      }
+      if (id === 'f_35a') {
+        for (const pre of ['f_101c', 'f_102a_late', 'f_16c_block_52_aesa']) assert(route.includes(pre), pre);
+      }
+      if (id === 'us_sub_dolphin' || id === 'germ_sub_type_9c_40') {
+        assert.equal(route.length, 3);
+        assert.equal(data.total_rp, 157000);
+        assert.equal(data.total_sp, 500000);
       }
       if (id === 'uk_cruiser_danae_class') assert(route.includes('uk_egret_class'));
       if (id === 'germ_leopard_2a8') assert(route.includes('germ_leopard_i'));
@@ -174,6 +187,12 @@ test('calculation API and both browser versions agree without database writes', 
       const localTree = (await treeResponse.json()).data;
       calculators[0][1].flattenTree(localTree);
       const units = calculators[0][1].state.units;
+      const pages = calculators[1][1];
+      pages.flattenTree(JSON.parse(webOriginal));
+      for (const unit of units) {
+        const id = unit.data_unit_id;
+        assert.deepEqual([...calculators[0][1].getDependencyIds(id)], [...pages.getDependencyIds(id)], id);
+      }
       const plannedIds = Array.from(units, unit => unit.data_unit_id);
       const ownedIds = plannedIds.filter((id, index) => index % 11 === 0);
       const progressRp = Object.fromEntries(Array.from(units).filter(unit => unit.rp > 0).map(unit => [unit.data_unit_id, Math.floor(unit.rp / 2)]));

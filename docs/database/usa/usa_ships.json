@@ -451,7 +451,8 @@
           },
           "required_unit_id_explicit": true
         }
-      ]
+      ],
+      []
     ],
     "premium_vehicles": [
       [
@@ -744,7 +745,7 @@
           "rp": 15000,
           "sp": 38000,
           "data_unit_id": "us_destroyer_sumner",
-          "required_unit_id": "",
+          "required_unit_id": "us_erie_class",
           "selected": false,
           "class_name": "",
           "details": true,
@@ -775,8 +776,7 @@
             "status": null,
             "fetched_at": "2026-09-19T06:32:14.802Z",
             "sha256": "54a6e780181dcd00f4593f69c95668ced630fd4c7bdebc75071d4d6bc0882cee"
-          },
-          "required_unit_id_explicit": true
+          }
         },
         {
           "type": "single",
@@ -818,6 +818,65 @@
             "fetched_at": "2026-09-19T06:32:13.464Z",
             "sha256": "b174f1e14a5c2a37337b5696cf01ca011110408188e86f00900181b0b742212b"
           }
+        }
+      ],
+      [
+        {
+          "type": "single",
+          "title": "USS Cachalot",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/us_sub_cachalot.png",
+          "br": "4.3",
+          "rp": 21000,
+          "sp": 70000,
+          "data_unit_id": "us_sub_cachalot",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "III",
+          "research_country": "USA",
+          "main_role": "Submarine",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/us_sub_cachalot",
+            "rank": "III",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "4.3",
+              "RB": "4.3"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "4.3",
+                "RB": "4.3"
+              }
+            },
+            "research": "21,000",
+            "purchase": "70,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "ship",
+            "by_battle": {
+              "ship": {
+                "AB": "4.3",
+                "RB": "4.3",
+                "SB": "4.3"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
+          },
+          "required_unit_id_explicit": true
         }
       ]
     ],
@@ -1225,45 +1284,116 @@
           }
         },
         {
-          "type": "single",
-          "title": "USS Atlanta",
-          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_atlanta_class_atlanta.png",
-          "br": "5.7",
-          "rp": 59000,
-          "sp": 185000,
-          "data_unit_id": "us_cruiser_atlanta_class_atlanta",
-          "required_unit_id": "us_destroyer_forrestsherman_class",
+          "type": "multiple",
+          "title": "USS Atlanta/USS Juneau",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_atlanta_juneau_group.png",
           "selected": false,
+          "br": "5.7",
+          "data_unit_id": "us_cruiser_atlanta_juneau_group",
+          "required_unit_id": "us_destroyer_forrestsherman_class",
           "class_name": "",
-          "details": true,
-          "rank": "IV",
-          "research_country": "USA",
-          "main_role": "Light cruiser",
-          "is_component": false,
-          "component_of": null,
-          "is_premium": false,
-          "is_squadron": false,
-          "wiki": {
-            "url": "https://wiki.warthunder.com/unit/us_cruiser_atlanta_class_atlanta",
-            "rank": "IV",
-            "battle_rating_context": "default",
-            "battle_ratings": {
-              "AB": "5.7",
-              "RB": "5.7"
-            },
-            "battle_ratings_by_battle": {
-              "default": {
-                "AB": "5.7",
-                "RB": "5.7"
+          "items": [
+            {
+              "type": "single",
+              "title": "USS Atlanta",
+              "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_atlanta_class_atlanta.png",
+              "br": "5.7",
+              "rp": 59000,
+              "sp": 185000,
+              "data_unit_id": "us_cruiser_atlanta_class_atlanta",
+              "required_unit_id": "",
+              "selected": false,
+              "class_name": "",
+              "details": true,
+              "rank": "IV",
+              "research_country": "USA",
+              "main_role": "Light cruiser",
+              "is_component": false,
+              "component_of": null,
+              "is_premium": false,
+              "is_squadron": false,
+              "wiki": {
+                "url": "https://wiki.warthunder.com/unit/us_cruiser_atlanta_class_atlanta",
+                "rank": "IV",
+                "battle_rating_context": "default",
+                "battle_ratings": {
+                  "AB": "5.7",
+                  "RB": "5.7"
+                },
+                "battle_ratings_by_battle": {
+                  "default": {
+                    "AB": "5.7",
+                    "RB": "5.7"
+                  }
+                },
+                "research": "59,000",
+                "purchase": "185,000",
+                "purchase_currency": "SL",
+                "status": null,
+                "fetched_at": "2026-09-19T06:32:10.473Z",
+                "sha256": "e24551e7f23e8282a753627dfb5d94653a55f34026ab0a6009c2d051b233eefb"
               }
             },
-            "research": "59,000",
-            "purchase": "185,000",
-            "purchase_currency": "SL",
-            "status": null,
-            "fetched_at": "2026-09-19T06:32:10.473Z",
-            "sha256": "e24551e7f23e8282a753627dfb5d94653a55f34026ab0a6009c2d051b233eefb"
-          }
+            {
+              "type": "single",
+              "title": "USS Juneau",
+              "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/us_cruiser_juneau_class.png",
+              "br": "5.7",
+              "rp": 36000,
+              "sp": 230000,
+              "data_unit_id": "us_cruiser_juneau_class",
+              "required_unit_id": "us_cruiser_atlanta_class_atlanta",
+              "selected": false,
+              "class_name": "",
+              "details": true,
+              "rank": "IV",
+              "research_country": "USA",
+              "main_role": "Light cruiser",
+              "is_component": false,
+              "component_of": null,
+              "is_premium": false,
+              "is_squadron": false,
+              "wiki": {
+                "url": "https://wiki.warthunder.com/unit/us_cruiser_juneau_class",
+                "rank": "IV",
+                "battle_rating_context": "default",
+                "battle_ratings": {
+                  "AB": "5.7",
+                  "RB": "5.7"
+                },
+                "battle_ratings_by_battle": {
+                  "default": {
+                    "AB": "5.7",
+                    "RB": "5.7"
+                  }
+                },
+                "research": "36,000",
+                "purchase": "230,000",
+                "purchase_currency": "SL",
+                "status": null
+              },
+              "game_battle_ratings": {
+                "context": "ship",
+                "by_battle": {
+                  "ship": {
+                    "AB": "5.7",
+                    "RB": "5.7",
+                    "SB": "5.7"
+                  }
+                }
+              },
+              "game_source": {
+                "version": "2.63.0.12",
+                "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+                "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+                "provenance": "doc/game-data-2.63.0.12.md",
+                "modification_status": "verified-game-data"
+              }
+            }
+          ],
+          "details": true,
+          "rp": 95000,
+          "sp": 415000
         }
       ],
       [
@@ -1586,10 +1716,128 @@
             "sha256": "853ecf7e76291cb6e8d31ce976b32aa6a86be73c867ff9c3cc4e13ebdbcc5b94"
           }
         }
+      ],
+      [
+        {
+          "type": "single",
+          "title": "USS Porpoise",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/us_sub_porpoise.png",
+          "br": "5.3",
+          "rp": 46000,
+          "sp": 150000,
+          "data_unit_id": "us_sub_porpoise",
+          "required_unit_id": "us_sub_cachalot",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "IV",
+          "research_country": "USA",
+          "main_role": "Submarine",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/us_sub_porpoise",
+            "rank": "IV",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "5.3",
+              "RB": "5.3"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "5.3",
+                "RB": "5.3"
+              }
+            },
+            "research": "46,000",
+            "purchase": "150,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "ship",
+            "by_battle": {
+              "ship": {
+                "AB": "5.3",
+                "RB": "5.3",
+                "SB": "5.3"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
+          }
+        }
       ]
     ],
     "premium_vehicles": [
       [
+        {
+          "type": "single",
+          "title": "USS Plunger",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/us_sub_plunger.png",
+          "br": "5.7",
+          "rp": 0,
+          "sp": 0,
+          "data_unit_id": "us_sub_plunger",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "prem",
+          "details": true,
+          "rank": "IV",
+          "research_country": "USA",
+          "main_role": "Submarine",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": true,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/us_sub_plunger",
+            "rank": "IV",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "5.7",
+              "RB": "5.7"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "5.7",
+                "RB": "5.7"
+              }
+            },
+            "research": null,
+            "purchase": null,
+            "purchase_currency": null,
+            "status": "Premium vehicle"
+          },
+          "game_battle_ratings": {
+            "context": "ship",
+            "by_battle": {
+              "ship": {
+                "AB": "5.7",
+                "RB": "5.7",
+                "SB": "5.7"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data",
+            "acquisition": {
+              "type": "pack",
+              "url": "https://warthunder.com/en/game/changelog/current/1930"
+            }
+          }
+        },
         {
           "type": "single",
           "title": "USS Helena",
@@ -1650,7 +1898,7 @@
           "rp": 90000,
           "sp": 280000,
           "data_unit_id": "us_cruiser_worcester_class_roanoke",
-          "required_unit_id": "us_cruiser_atlanta_class_atlanta",
+          "required_unit_id": "us_cruiser_atlanta_juneau_group",
           "selected": false,
           "class_name": "",
           "details": true,
@@ -1890,6 +2138,64 @@
             "status": null,
             "fetched_at": "2026-09-19T06:32:11.718Z",
             "sha256": "4d46f827887ce1ee76da2f6f89e990040e304dd23571feae6e849aef220150ee"
+          }
+        }
+      ],
+      [
+        {
+          "type": "single",
+          "title": "USS Dolphin",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/us_sub_dolphin.png",
+          "br": "5.7",
+          "rp": 90000,
+          "sp": 280000,
+          "data_unit_id": "us_sub_dolphin",
+          "required_unit_id": "us_sub_porpoise",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "V",
+          "research_country": "USA",
+          "main_role": "Submarine",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/us_sub_dolphin",
+            "rank": "V",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "5.7",
+              "RB": "5.7"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "5.7",
+                "RB": "5.7"
+              }
+            },
+            "research": "90,000",
+            "purchase": "280,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "ship",
+            "by_battle": {
+              "ship": {
+                "AB": "5.7",
+                "RB": "5.7",
+                "SB": "5.7"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
           }
         }
       ]
@@ -2281,7 +2587,8 @@
             "sha256": "b6a066b7562d3b8c42dcfe3c72ecb04a6177fa2a0299d4dd98764d7616b6d812"
           }
         }
-      ]
+      ],
+      []
     ],
     "premium_vehicles": [
       [
@@ -2546,6 +2853,7 @@
           }
         }
       ],
+      [],
       []
     ],
     "premium_vehicles": [

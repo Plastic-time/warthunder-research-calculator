@@ -21,21 +21,21 @@ async function checkVehicleUpdates({ evaluate, call, artifacts, suffix }) {
     return result.actual;
   };
   await evaluate("els.countrySelect.value='britain';els.typeSelect.value='aviation';loadTree()");
-  assert((await checkMarks()).includes('fulmar_mk2'));
-  await evaluate("els.searchInput.value='fulmar_mk2';els.searchInput.dispatchEvent(new Event('input'))");
+  assert((await checkMarks()).includes('f_35a_raaf'));
+  await evaluate("els.searchInput.value='f_35a_raaf';els.searchInput.dispatchEvent(new Event('input'))");
   await checkMarks();
   await evaluate("setLanguage('en')");
   assert.equal(await evaluate("document.querySelector('.unit-update-label').textContent"), 'NEW');
   await evaluate("setLanguage('zh')");
-  await evaluate("document.querySelector('[data-unit-id=fulmar_mk2]').click()");
-  assert(await evaluate("document.querySelector('[data-unit-id=fulmar_mk2]').classList.contains('planned')"));
+  await evaluate("document.querySelector('[data-unit-id=f_35a_raaf]').click()");
+  assert(await evaluate("document.querySelector('[data-unit-id=f_35a_raaf]').classList.contains('planned')"));
   await checkMarks();
-  await evaluate("document.querySelector('[data-unit-id=fulmar_mk2]').click()");
+  await evaluate("document.querySelector('[data-unit-id=f_35a_raaf]').click()");
   await evaluate(`els.treeContainer.scrollTop=0;
-    els.treeContainer.scrollLeft += document.querySelector('[data-unit-id=fulmar_mk2]').getBoundingClientRect().left - els.treeContainer.getBoundingClientRect().left - 104;
+    els.treeContainer.scrollLeft += document.querySelector('[data-unit-id=f_35a_raaf]').getBoundingClientRect().left - els.treeContainer.getBoundingClientRect().left - 104;
     WTTreeScroll.sync()`);
   assert(await evaluate(`(() => {
-    const card = document.querySelector('[data-unit-id=fulmar_mk2]');
+    const card = document.querySelector('[data-unit-id=f_35a_raaf]');
     const badge = card.querySelector('.unit-update-label').getBoundingClientRect();
     const tile = card.getBoundingClientRect();
     const edge = card.querySelector('.unit-update-edge').getBoundingClientRect();
@@ -48,7 +48,8 @@ async function checkVehicleUpdates({ evaluate, call, artifacts, suffix }) {
   assert(!aviation.includes('b_52h'));
   assert(!aviation.includes('f_14d'));
   assert(!aviation.includes('f_16xl'));
-  assert(aviation.includes('f_15ex'));
+  assert(!aviation.includes('f_15ex'));
+  assert(aviation.includes('f_35a'));
   assert(!aviation.includes('f_14d_vf_11'));
   if (suffix.startsWith('pages')) assert(await evaluate(`(() => {
     // Exercise the folder indicator even in releases with no new folded aircraft.

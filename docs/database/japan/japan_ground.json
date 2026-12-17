@@ -2805,7 +2805,7 @@
           "rp": 190000,
           "sp": 520000,
           "data_unit_id": "jp_bmp_3f",
-          "required_unit_id": "jp_type_87_rcv",
+          "required_unit_id": "jp_type_87_89_group",
           "selected": false,
           "class_name": "",
           "details": true,
@@ -3328,7 +3328,7 @@
           "rp": 260000,
           "sp": 710000,
           "data_unit_id": "jp_icv_ifv_prototype",
-          "required_unit_id": "jp_type_87_89_group",
+          "required_unit_id": "jp_bmp_3f",
           "selected": false,
           "class_name": "",
           "details": true,
@@ -3635,6 +3635,64 @@
             "status": null,
             "fetched_at": "2026-09-19T06:28:44.226Z",
             "sha256": "595107c8d6a775621b671967e6775679d699c94f533cf465e10bde30ea5bf886"
+          }
+        },
+        {
+          "type": "single",
+          "title": "MMPM",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/jp_mmpm.png",
+          "br": "11.0",
+          "rp": 350000,
+          "sp": 950000,
+          "data_unit_id": "jp_mmpm",
+          "required_unit_id": "jp_harimau",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "VII",
+          "research_country": "Japan",
+          "main_role": "Tank destroyer",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/jp_mmpm",
+            "rank": "VII",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "11.0",
+              "RB": "11.0",
+              "SB": "11.0"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "11.0",
+                "RB": "11.0",
+                "SB": "11.0"
+              }
+            },
+            "research": "350,000",
+            "purchase": "950,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "tank",
+            "by_battle": {
+              "tank": {
+                "AB": "11.0",
+                "RB": "11.0",
+                "SB": "11.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
           }
         }
       ],

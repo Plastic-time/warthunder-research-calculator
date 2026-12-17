@@ -3025,101 +3025,116 @@
       ],
       [
         {
-          "type": "single",
-          "title": "▄Firefly F Mk I",
-          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/firefly_mk1_thailand.png",
-          "br": "3.3",
-          "rp": 18000,
-          "sp": 47000,
-          "data_unit_id": "firefly_mk1_thailand",
-          "required_unit_id": "d4y3",
+          "type": "multiple",
+          "title": "▄Firefly/P1Y1",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/firefly_p1y1_group.png",
           "selected": false,
+          "br": "3.3",
+          "data_unit_id": "firefly_p1y1_group",
+          "required_unit_id": "d4y3",
           "class_name": "",
-          "details": true,
-          "rank": "III",
-          "research_country": "Japan",
-          "main_role": "Strike aircraft",
-          "is_component": false,
-          "component_of": null,
-          "is_premium": false,
-          "is_squadron": false,
-          "game_battle_ratings": {
-            "context": "air",
-            "by_battle": {
-              "air": {
-                "AB": "3.7",
-                "RB": "3.3",
-                "SB": "4.0"
+          "items": [
+            {
+              "type": "single",
+              "title": "▄Firefly F Mk I",
+              "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/firefly_mk1_thailand.png",
+              "br": "3.3",
+              "rp": 18000,
+              "sp": 47000,
+              "data_unit_id": "firefly_mk1_thailand",
+              "required_unit_id": "",
+              "selected": false,
+              "class_name": "",
+              "details": true,
+              "rank": "III",
+              "research_country": "Japan",
+              "main_role": "Strike aircraft",
+              "is_component": false,
+              "component_of": null,
+              "is_premium": false,
+              "is_squadron": false,
+              "game_battle_ratings": {
+                "context": "air",
+                "by_battle": {
+                  "air": {
+                    "AB": "3.7",
+                    "RB": "3.3",
+                    "SB": "4.0"
+                  },
+                  "tank": {
+                    "AB": "3.7",
+                    "RB": "3.3",
+                    "SB": "4.0"
+                  },
+                  "ship": {
+                    "AB": "3.7",
+                    "RB": "3.3",
+                    "SB": "4.0"
+                  }
+                }
               },
-              "tank": {
-                "AB": "3.7",
-                "RB": "3.3",
-                "SB": "4.0"
+              "game_source": {
+                "version": "2.61.0.9",
+                "commit": "7897e5c17bfb66ed6582772f4bba3ab1db1de9f3",
+                "official_url": "https://warthunder.com/en/game/changelog/current/1915",
+                "provenance": "config/eagles-shadow-aircraft.json",
+                "modification_status": "verified-game-data"
+              }
+            },
+            {
+              "type": "single",
+              "title": "P1Y1 mod. 11",
+              "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/p1y1_mod11.png",
+              "br": "3.3",
+              "rp": 13000,
+              "sp": 76000,
+              "data_unit_id": "p1y1_mod11",
+              "required_unit_id": "firefly_mk1_thailand",
+              "selected": false,
+              "class_name": "",
+              "details": true,
+              "rank": "III",
+              "research_country": "Japan",
+              "main_role": "Bomber",
+              "is_component": false,
+              "component_of": null,
+              "is_premium": false,
+              "is_squadron": false,
+              "wiki": {
+                "url": "https://wiki.warthunder.com/unit/p1y1_mod11",
+                "rank": "III",
+                "battle_rating_context": "default",
+                "battle_ratings": {
+                  "AB": "3.3",
+                  "RB": "3.3",
+                  "SB": "4.0"
+                },
+                "battle_ratings_by_battle": {
+                  "default": {
+                    "AB": "3.3",
+                    "RB": "3.3",
+                    "SB": "4.0"
+                  }
+                },
+                "research": "18,000",
+                "purchase": "47,000",
+                "purchase_currency": "SL",
+                "status": null,
+                "fetched_at": "2026-09-19T06:31:11.517Z",
+                "sha256": "61857a490208a4b45bc1982541eb4ea86a2435da21ee859a0d0ae19e698e6825"
               },
-              "ship": {
-                "AB": "3.7",
-                "RB": "3.3",
-                "SB": "4.0"
+              "game_costs": {
+                "version": "2.63.0.12",
+                "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+                "rp": 13000,
+                "sl": 76000,
+                "provenance": "doc/game-data-2.63.0.12.md"
               }
             }
-          },
-          "game_source": {
-            "version": "2.61.0.9",
-            "commit": "7897e5c17bfb66ed6582772f4bba3ab1db1de9f3",
-            "official_url": "https://warthunder.com/en/game/changelog/current/1915",
-            "provenance": "config/eagles-shadow-aircraft.json",
-            "modification_status": "verified-game-data"
-          }
-        },
-        {
-          "type": "single",
-          "title": "P1Y1 mod. 11",
-          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/p1y1_mod11.png",
-          "br": "3.3",
-          "rp": 26000,
-          "sp": 76000,
-          "data_unit_id": "p1y1_mod11",
-          "required_unit_id": "d4y3",
-          "selected": false,
-          "class_name": "",
+          ],
           "details": true,
-          "rank": "III",
-          "research_country": "Japan",
-          "main_role": "Bomber",
-          "is_component": false,
-          "component_of": null,
-          "is_premium": false,
-          "is_squadron": false,
-          "wiki": {
-            "url": "https://wiki.warthunder.com/unit/p1y1_mod11",
-            "rank": "III",
-            "battle_rating_context": "default",
-            "battle_ratings": {
-              "AB": "3.3",
-              "RB": "3.3",
-              "SB": "4.0"
-            },
-            "battle_ratings_by_battle": {
-              "default": {
-                "AB": "3.3",
-                "RB": "3.3",
-                "SB": "4.0"
-              }
-            },
-            "research": "18,000",
-            "purchase": "47,000",
-            "purchase_currency": "SL",
-            "status": null,
-            "fetched_at": "2026-09-19T06:31:11.517Z",
-            "sha256": "61857a490208a4b45bc1982541eb4ea86a2435da21ee859a0d0ae19e698e6825"
-          },
-          "game_costs": {
-            "version": "2.59.0.93",
-            "commit": "501af3e34af2cb82d65140297e1b994b444c4b88",
-            "rp": 26000,
-            "sl": 76000,
-            "provenance": "config/vehicle-cost-update.json"
-          }
+          "rp": 31000,
+          "sp": 123000
         },
         {
           "type": "single",
@@ -3129,7 +3144,7 @@
           "rp": 33000,
           "sp": 105000,
           "data_unit_id": "b7a2",
-          "required_unit_id": "p1y1_mod11",
+          "required_unit_id": "firefly_p1y1_group",
           "selected": false,
           "class_name": "",
           "details": true,
@@ -7591,14 +7606,96 @@
               },
               "tank": {
                 "AB": "13.0",
-                "RB": "12.7",
-                "SB": "12.3"
+                "RB": "12.0",
+                "SB": "12.0"
               },
               "ship": {
                 "AB": "13.0",
                 "RB": "13.0",
                 "SB": "13.0"
               }
+            }
+          }
+        },
+        {
+          "type": "single",
+          "title": "◥F-16BM",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_16bm_indonesia.png",
+          "br": "13.7",
+          "rp": 0,
+          "sp": 0,
+          "data_unit_id": "f_16bm_indonesia",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "prem",
+          "details": true,
+          "rank": "VIII",
+          "research_country": "Japan",
+          "main_role": "Fighter",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": true,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/f_16bm_indonesia",
+            "rank": "VIII",
+            "battle_rating_context": "air",
+            "battle_ratings": {
+              "AB": "13.7",
+              "RB": "13.7",
+              "SB": "13.7"
+            },
+            "battle_ratings_by_battle": {
+              "air": {
+                "AB": "13.7",
+                "RB": "13.7",
+                "SB": "13.7"
+              },
+              "tank": {
+                "AB": "—",
+                "RB": "13.3",
+                "SB": "13.3"
+              },
+              "ship": {
+                "AB": "13.7",
+                "RB": "13.7",
+                "SB": "—"
+              }
+            },
+            "research": null,
+            "purchase": null,
+            "purchase_currency": null,
+            "status": "Premium vehicle"
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "13.7",
+                "RB": "13.7",
+                "SB": "13.7"
+              },
+              "tank": {
+                "AB": "13.7",
+                "RB": "13.3",
+                "SB": "13.3"
+              },
+              "ship": {
+                "AB": "13.7",
+                "RB": "13.7",
+                "SB": "13.7"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data",
+            "acquisition": {
+              "type": "pack",
+              "url": "https://warthunder.com/en/game/changelog/current/1930"
             }
           }
         }
@@ -7612,7 +7709,86 @@
   {
     "rank": "IX",
     "researchable_vehicles": [
-      [],
+      [
+        {
+          "type": "single",
+          "title": "▅F-35A",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_35a_japan.png",
+          "br": "15.0",
+          "rp": 410000,
+          "sp": 1100000,
+          "data_unit_id": "f_35a_japan",
+          "required_unit_id": "f_15j_group",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "IX",
+          "research_country": "Japan",
+          "main_role": "Fighter",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/f_35a_japan",
+            "rank": "IX",
+            "battle_rating_context": "air",
+            "battle_ratings": {
+              "AB": "15.0",
+              "RB": "15.0",
+              "SB": "15.0"
+            },
+            "battle_ratings_by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "—",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "—"
+              }
+            },
+            "research": "410,000",
+            "purchase": "1,100,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "15.0",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
+          }
+        }
+      ],
       [],
       [],
       [],

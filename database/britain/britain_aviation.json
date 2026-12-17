@@ -520,7 +520,7 @@
           "rp": 5900,
           "sp": 6300,
           "data_unit_id": "fulmar_mk2",
-          "required_unit_id": "blenheim_mkiv",
+          "required_unit_id": "blenheim_group",
           "selected": false,
           "class_name": "",
           "details": true,
@@ -7551,7 +7551,7 @@
           "type": "single",
           "title": "Buccaneer S.2B",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/buccaneer_s2b.png",
-          "br": "10.7",
+          "br": "9.7",
           "rp": 210000,
           "sp": 580000,
           "data_unit_id": "buccaneer_s2b",
@@ -7593,19 +7593,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "10.7",
-                "RB": "10.7",
-                "SB": "10.7"
+                "AB": "9.7",
+                "RB": "9.7",
+                "SB": "9.7"
               },
               "tank": {
-                "AB": "10.7",
-                "RB": "11.7",
-                "SB": "10.7"
+                "AB": "9.7",
+                "RB": "11.0",
+                "SB": "11.0"
               },
               "ship": {
-                "AB": "10.7",
-                "RB": "10.7",
-                "SB": "10.7"
+                "AB": "9.7",
+                "RB": "9.7",
+                "SB": "9.7"
               }
             }
           }
@@ -8618,6 +8618,26 @@
             "status": "Premium vehicle",
             "fetched_at": "2026-09-19T06:30:50.228Z",
             "sha256": "76235c9d2e2c7739dc4bdb45c3de486032014c73fd6d611be55aec7ebc6fb378"
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "12.3",
+                "RB": "12.3",
+                "SB": "12.3"
+              },
+              "tank": {
+                "AB": "12.3",
+                "RB": "11.7",
+                "SB": "11.7"
+              },
+              "ship": {
+                "AB": "12.3",
+                "RB": "12.3",
+                "SB": "12.3"
+              }
+            }
           }
         },
         {
@@ -8690,6 +8710,88 @@
                 "RB": "12.7",
                 "SB": "12.7"
               }
+            }
+          }
+        },
+        {
+          "type": "single",
+          "title": "▄MiG-29K",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/mig_29k_india.png",
+          "br": "14.0",
+          "rp": 0,
+          "sp": 0,
+          "data_unit_id": "mig_29k_india",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "prem",
+          "details": true,
+          "rank": "VIII",
+          "research_country": "Great Britain",
+          "main_role": "Fighter",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": true,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/mig_29k_india",
+            "rank": "VIII",
+            "battle_rating_context": "air",
+            "battle_ratings": {
+              "AB": "14.0",
+              "RB": "14.0",
+              "SB": "14.0"
+            },
+            "battle_ratings_by_battle": {
+              "air": {
+                "AB": "14.0",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "tank": {
+                "AB": "—",
+                "RB": "13.3",
+                "SB": "13.3"
+              },
+              "ship": {
+                "AB": "14.0",
+                "RB": "14.0",
+                "SB": "—"
+              }
+            },
+            "research": null,
+            "purchase": null,
+            "purchase_currency": null,
+            "status": "Premium vehicle"
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "14.0",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "tank": {
+                "AB": "14.0",
+                "RB": "13.3",
+                "SB": "13.3"
+              },
+              "ship": {
+                "AB": "14.0",
+                "RB": "14.0",
+                "SB": "14.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data",
+            "acquisition": {
+              "type": "pack",
+              "url": "https://warthunder.com/en/game/changelog/current/1930"
             }
           }
         }
@@ -8924,6 +9026,84 @@
                 "SB": "14.7"
               }
             }
+          }
+        },
+        {
+          "type": "single",
+          "title": "▄F-35A",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_35a_raaf.png",
+          "br": "15.0",
+          "rp": 410000,
+          "sp": 1100000,
+          "data_unit_id": "f_35a_raaf",
+          "required_unit_id": "fa_18f_block_2_raaf",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "IX",
+          "research_country": "Great Britain",
+          "main_role": "Fighter",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/f_35a_raaf",
+            "rank": "IX",
+            "battle_rating_context": "air",
+            "battle_ratings": {
+              "AB": "15.0",
+              "RB": "15.0",
+              "SB": "15.0"
+            },
+            "battle_ratings_by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "—",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "—"
+              }
+            },
+            "research": "410,000",
+            "purchase": "1,100,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "15.0",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
           }
         }
       ],

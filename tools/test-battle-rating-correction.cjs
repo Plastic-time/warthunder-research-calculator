@@ -49,6 +49,7 @@ test('all 50 trees retain every field outside seven reviewed BR corrections', ()
   Object.assign(manifest, require('./aircraft-addition-snapshot.cjs').restoreManifest(manifest));
   delete manifest.eaglesShadowAircraft;
   delete manifest.rosterUpdate;
+  delete manifest.spectre35;
   for (const file of manifest.files) file.sha256 = evidence.trees[file.path];
   delete manifest.battleRatingCorrection;
   assert.equal(hash(JSON.stringify(manifest, null, 2) + '\n'), evidence.manifestSha256);

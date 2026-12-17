@@ -5631,7 +5631,7 @@
           "type": "single",
           "title": "◔MiG-29 (9-12B)",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/mig_29_9_12b_hungary.png",
-          "br": "12.7",
+          "br": "12.3",
           "rp": 290000,
           "sp": 780000,
           "data_unit_id": "mig_29_9_12b_hungary",
@@ -5678,6 +5678,26 @@
             "status": null,
             "fetched_at": "2026-09-19T06:31:28.845Z",
             "sha256": "c2df647ba074677b169866f14c81f881b6b137c94ccf66b31fe7166853d42818"
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "12.3",
+                "RB": "12.3",
+                "SB": "12.0"
+              },
+              "tank": {
+                "AB": "12.3",
+                "RB": "11.3",
+                "SB": "11.3"
+              },
+              "ship": {
+                "AB": "12.3",
+                "RB": "12.3",
+                "SB": "12.0"
+              }
+            }
           }
         },
         {
@@ -5761,7 +5781,7 @@
           "type": "single",
           "title": "MiG-29 Sniper",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/mig_29_9_12_sniper.png",
-          "br": "12.7",
+          "br": "12.3",
           "rp": 0,
           "sp": 0,
           "data_unit_id": "mig_29_9_12_sniper",
@@ -5808,6 +5828,26 @@
             "status": "Premium vehicle",
             "fetched_at": "2026-09-19T06:31:28.809Z",
             "sha256": "ecd7b91d9a1f4576330c68c055c4f7a5ea389db7673a05d46bd501944e5ae56b"
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "12.3",
+                "RB": "12.3",
+                "SB": "12.0"
+              },
+              "tank": {
+                "AB": "12.3",
+                "RB": "11.3",
+                "SB": "11.3"
+              },
+              "ship": {
+                "AB": "12.3",
+                "RB": "12.3",
+                "SB": "12.0"
+              }
+            }
           }
         }
       ],
@@ -5968,7 +6008,86 @@
           }
         }
       ],
-      [],
+      [
+        {
+          "type": "single",
+          "title": "▄F-35A",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_35a_italy.png",
+          "br": "15.0",
+          "rp": 410000,
+          "sp": 1100000,
+          "data_unit_id": "f_35a_italy",
+          "required_unit_id": "m_346fa",
+          "selected": false,
+          "class_name": "",
+          "details": true,
+          "rank": "IX",
+          "research_country": "Italy",
+          "main_role": "Fighter",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/f_35a_italy",
+            "rank": "IX",
+            "battle_rating_context": "air",
+            "battle_ratings": {
+              "AB": "15.0",
+              "RB": "15.0",
+              "SB": "15.0"
+            },
+            "battle_ratings_by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "—",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "—"
+              }
+            },
+            "research": "410,000",
+            "purchase": "1,100,000",
+            "purchase_currency": "SL",
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              },
+              "tank": {
+                "AB": "15.0",
+                "RB": "14.0",
+                "SB": "14.0"
+              },
+              "ship": {
+                "AB": "15.0",
+                "RB": "15.0",
+                "SB": "15.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.12",
+            "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+            "official_url": "https://warthunder.com/en/game/changelog/current/1930",
+            "provenance": "doc/game-data-2.63.0.12.md",
+            "modification_status": "verified-game-data"
+          }
+        }
+      ],
       [],
       [],
       []

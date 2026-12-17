@@ -1,115 +1,108 @@
 {
   "schema": 1,
-  "major": "2.61",
-  "previousMajor": "2.59",
-  "name": "Eagle's Shadow",
-  "date": "2026-11-11",
-  "announcement": "https://warthunder.com/en/game/changelog/current/1915",
+  "major": "2.63",
+  "previousMajor": "2.61",
+  "name": "Spectre 35",
+  "date": "2026-12-16",
+  "announcement": "https://warthunder.com/en/game/changelog/current/1930",
   "repository": "https://github.com/gszabi99/War-Thunder-Datamine",
   "scope": "Reviewed additions present in the calculator",
   "previous": {
-    "version": "2.59.0.92",
-    "commit": "af0cce561a73704e30c1df66eff06209bcc3f035",
-    "shopSha256": "e85bcd9c1d29c15545f1cdd6316fb6e1551a5157709f38d628e03cbf5a56c731"
+    "version": "2.61.0.65",
+    "commit": "872142b06588d682128b64f4edc4732cda8ead30",
+    "shopSha256": "bf591a5e65edf87c7d89f00ac80604a074fbef90b46b45517e1e98779230b278"
   },
   "current": {
-    "version": "2.61.0.42",
-    "commit": "4268c8d0acfeeb8ba175176fabce053ceb74702f",
-    "shopSha256": "3e95395dd133c5459d637bc89b394fb0fb67e3867f5610323b9a36ebdaaf67c9"
+    "version": "2.63.0.12",
+    "commit": "9c22889555881fc55987a54d597b5f6f84410208",
+    "shopSha256": "b0e7bcdc3b7879218a6819145afd43aff30859e51764de150bdba5ad0356bd29"
   },
   "trees": {
     "usa/aviation": [
-      "f_15ex",
-      "fa_18d_late",
-      "f2a-1_nvidia"
-    ],
-    "ussr/aviation": [
-      "su_15tm"
-    ],
-    "britain/aviation": [
-      "fulmar_mk2"
-    ],
-    "japan/aviation": [
-      "firefly_mk1_thailand",
-      "b_33_indonesia"
-    ],
-    "china/aviation": [
-      "q_5d"
-    ],
-    "sweden/aviation": [
-      "saab_jas39_pre_serie"
-    ],
-    "israel/aviation": [
-      "f_15ia"
-    ],
-    "usa/ground": [
-      "us_m3a1_stuart_nvidia",
-      "us_stingray_2"
-    ],
-    "germany/ground": [
-      "germ_leopard_2a8"
-    ],
-    "ussr/ground": [
-      "ussr_btr_90_2004"
-    ],
-    "britain/ground": [
-      "uk_olifant_optimering"
-    ],
-    "japan/ground": [
-      "jp_bmp_3f"
-    ],
-    "china/ground": [
-      "cn_zbd_04"
-    ],
-    "italy/ground": [
-      "it_v_4_straussler",
-      "it_lancia_flak38"
-    ],
-    "france/ground": [
-      "fr_prtl"
-    ],
-    "sweden/ground": [
-      "sw_pv_m39",
-      "sw_leopard_2a8no"
+      "f_35a",
+      "p_35a"
     ],
     "germany/aviation": [
-      "fokker_d7"
+      "f_35a_germany",
+      "f_4f_kws_lv_wtd61"
+    ],
+    "ussr/aviation": [
+      "su_35s",
+      "mig_29m2_egypt"
+    ],
+    "britain/aviation": [
+      "f_35a_raaf",
+      "mig_29k_india"
+    ],
+    "japan/aviation": [
+      "f_35a_japan",
+      "f_16bm_indonesia"
+    ],
+    "china/aviation": [
+      "j_35",
+      "j_15"
+    ],
+    "italy/aviation": [
+      "f_35a_italy"
     ],
     "france/aviation": [
-      "spad_13"
+      "f_35a_netherlands",
+      "mirage_2000_9ead_uae"
     ],
-    "italy/helicopters": [
-      "aw_249_pre_serie"
+    "sweden/aviation": [
+      "f_35a_finland"
+    ],
+    "israel/aviation": [
+      "f_35i_adir"
+    ],
+    "usa/ground": [
+      "us_m1134"
+    ],
+    "germany/ground": [
+      "germ_leopard_1a3"
+    ],
+    "ussr/ground": [
+      "ussr_t_80bv_rm"
+    ],
+    "japan/ground": [
+      "jp_mmpm"
+    ],
+    "china/ground": [
+      "cn_vn_20"
+    ],
+    "italy/ground": [
+      "it_c1_ariete_hitfact_mk2"
+    ],
+    "france/ground": [
+      "fr_vbci_philoctetes"
     ],
     "usa/ships": [
-      "us_erie_class"
+      "us_cruiser_juneau_class",
+      "us_sub_cachalot",
+      "us_sub_porpoise",
+      "us_sub_dolphin",
+      "us_sub_plunger"
     ],
     "germany/ships": [
-      "germ_battleship_pr_h39"
-    ],
-    "ussr/ships": [
-      "ussr_destroyer_vifor_class_lyogkiy",
-      "ussr_battleship_imperator_nikolai_pervyi"
-    ],
-    "britain/ships": [
-      "uk_cruiser_danae_class",
-      "uk_battleship_duke_of_york"
+      "germ_sub_type_7",
+      "germ_sub_type_7c_41",
+      "germ_sub_type_9c_40",
+      "germ_sub_type_7b"
     ],
     "japan/ships": [
-      "jp_cruiser_takao"
-    ],
-    "italy/ships": [
-      "it_destroyer_audace"
+      "jp_destroyer_akizuki1959"
     ],
     "france/ships": [
-      "fr_destroyer_le_hardi_class_le_hardi"
+      "fr_destroyer_jurien_de_la_graviere_class_duchaffault"
     ],
     "usa/boats": [
-      "us_pce_842_class"
+      "us_mark6"
     ],
-    "france/boats": [
-      "fr_vc1",
-      "fr_l990_monitor"
+    "germany/boats": [
+      "germ_type148_marder"
+    ],
+    "ussr/boats": [
+      "ussr_tk_1003"
     ]
   }
 }

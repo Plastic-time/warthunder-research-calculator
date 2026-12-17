@@ -49,7 +49,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "8.7",
+                "AB": "9.0",
                 "RB": "9.0",
                 "SB": "8.7"
               }
@@ -102,7 +102,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.0",
+                "AB": "9.3",
                 "RB": "9.3",
                 "SB": "9.0"
               }
@@ -170,7 +170,7 @@
           "type": "single",
           "title": "Lynx AH.Mk.1",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/lynx_ah_mk1.png",
-          "br": "11.3",
+          "br": "10.3",
           "rp": 380000,
           "sp": 1000000,
           "data_unit_id": "lynx_ah_mk1",
@@ -212,9 +212,9 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.7",
-                "RB": "11.3",
-                "SB": "10.0"
+                "AB": "10.3",
+                "RB": "10.3",
+                "SB": "10.3"
               }
             }
           }
@@ -270,7 +270,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.3",
+                "AB": "10.7",
                 "RB": "10.7",
                 "SB": "10.3"
               }
@@ -281,7 +281,7 @@
           "type": "single",
           "title": "G-LYNX",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/g_lynx.png",
-          "br": "11.3",
+          "br": "10.3",
           "rp": 0,
           "sp": 0,
           "data_unit_id": "g_lynx",
@@ -323,9 +323,9 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "9.7",
-                "RB": "11.3",
-                "SB": "10.0"
+                "AB": "10.3",
+                "RB": "10.3",
+                "SB": "10.3"
               }
             }
           }
@@ -376,7 +376,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "12.3",
                 "RB": "12.3",
                 "SB": "10.7"
               }
@@ -439,7 +439,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
+                "AB": "12.3",
                 "RB": "12.3",
                 "SB": "10.7"
               }
@@ -492,7 +492,7 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "11.0",
+                "AB": "13.3",
                 "RB": "13.3",
                 "SB": "11.0"
               }
@@ -505,7 +505,7 @@
           "type": "single",
           "title": "Wildcat HMA2",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/aw_159.png",
-          "br": "12.7",
+          "br": "12.0",
           "rp": 400000,
           "sp": 1020000,
           "data_unit_id": "aw_159",
@@ -547,9 +547,9 @@
             "context": "tank",
             "by_battle": {
               "tank": {
-                "AB": "10.7",
-                "RB": "12.7",
-                "SB": "10.7"
+                "AB": "12.0",
+                "RB": "12.0",
+                "SB": "12.0"
               }
             }
           }
