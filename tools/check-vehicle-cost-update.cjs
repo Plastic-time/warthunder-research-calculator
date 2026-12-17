@@ -83,8 +83,14 @@ async function run() {
         assert.equal(response.status, 200);
         const result = await response.json();
         assert.equal(result.total_rp, 76000); assert.equal(result.raw_total_rp, 86000); assert.equal(result.total_sp, 316000);
-        await page.locator('[data-folder-group="firefly_p1y1_group"]').click();
-        const card = page.locator('[data-unit-id="p1y1_mod11"]');
+        const folder = page.locator('[data-folder-group="firefly_p1y1_group"]');
+        // The popup closes on tree scroll. Finish positioning the button before opening it.
+        await folder.evaluate(async button => {
+          button.scrollIntoView({ block: 'center', inline: 'center', behavior: 'instant' });
+          await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+        });
+        await folder.click();
+        const card = page.locator('.folder-popup:visible [data-unit-id="p1y1_mod11"]');
         await card.scrollIntoViewIfNeeded();
         await page.waitForFunction(() => document.querySelector('[data-unit-id="p1y1_mod11"] img')?.naturalWidth > 0);
         assert.match(await card.locator('.pill.rp').innerText(), /3,000/);
