@@ -21,6 +21,14 @@ for (const [name, minimum] of Object.entries({ 'follow-redirects': '1.16.2', glo
   });
 }
 
+for (const file of ['../package-lock.json', '../cloudflare/online/package-lock.json']) {
+  test(`${file} uses patched semver for range parsing`, () => {
+    const copies = Object.entries(require(file).packages).filter(([key]) => key.endsWith('node_modules/semver'));
+    assert(copies.length > 0);
+    for (const [key, entry] of copies) assert(semver.gte(entry.version, '7.8.6'), `${key}: expected >=7.8.6`);
+  });
+}
+
 function temporaryDirectory(t) {
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'wt-dependency-security-'));
   t.after(() => fs.rmSync(directory, { recursive: true, force: true }));
