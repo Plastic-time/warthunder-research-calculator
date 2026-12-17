@@ -25,7 +25,7 @@ test('October 30 Hawk correction keeps air and ground ratings separate', () => {
 });
 
 test('all 50 trees retain every field outside seven reviewed BR corrections', () => {
-  const manifest = read('docs/database/manifest.json');
+  let manifest = read('docs/database/manifest.json');
   assert.equal(manifest.battleRatingCorrection.commit, evidence.commit);
   assert.equal(manifest.battleRatingCorrection.fullSnapshotUpgrade, false);
   let found = 0, defaults = 0, trees = 0;
@@ -46,10 +46,7 @@ test('all 50 trees retain every field outside seven reviewed BR corrections', ()
     file.sha256 = evidence.trees[file.path];
   }
   assert.equal(found, 7); assert.equal(defaults, 2); assert.equal(trees, 4);
-  Object.assign(manifest, require('./aircraft-addition-snapshot.cjs').restoreManifest(manifest));
-  delete manifest.eaglesShadowAircraft;
-  delete manifest.rosterUpdate;
-  delete manifest.spectre35;
+  manifest = require('./aircraft-addition-snapshot.cjs').restoreManifest(manifest);
   for (const file of manifest.files) file.sha256 = evidence.trees[file.path];
   delete manifest.battleRatingCorrection;
   assert.equal(hash(JSON.stringify(manifest, null, 2) + '\n'), evidence.manifestSha256);

@@ -49,11 +49,13 @@ function restoreReviews(value, undo) {
 }
 
 function restoreManifest(value) {
-  return restoreReviews(value, (copy, review) => {
+  const manifest = restoreReviews(value, (copy, review) => {
     copy.unit_count -= review.ids.length;
     copy.unique_units -= review.ids.length;
     for (const entry of copy.files) Object.assign(entry, review.manifest[entry.path]);
   });
+  delete manifest.vehicleUpdates;
+  return manifest;
 }
 
 function restoreRoster(value) {

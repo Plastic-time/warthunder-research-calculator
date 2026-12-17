@@ -28,7 +28,7 @@ test('research already invested is preserved when the total cost changes', () =>
 });
 
 test('all 50 trees retain every field outside the three verified RP/SL corrections', () => {
-  const manifest = read('docs/database/manifest.json');
+  let manifest = read('docs/database/manifest.json');
   let changed = 0;
   assert.deepEqual(manifest.vehicleCosts.ids, Object.keys(evidence.units).sort());
   assert.equal(manifest.vehicleCosts.fullSnapshotUpgrade, false);
@@ -48,10 +48,7 @@ test('all 50 trees retain every field outside the three verified RP/SL correctio
     file.sha256 = evidence.trees[file.path];
   }
   delete manifest.vehicleCosts;
-  Object.assign(manifest, require('./aircraft-addition-snapshot.cjs').restoreManifest(manifest));
-  delete manifest.eaglesShadowAircraft;
-  delete manifest.rosterUpdate;
-  delete manifest.spectre35;
+  manifest = require('./aircraft-addition-snapshot.cjs').restoreManifest(manifest);
   for (const file of manifest.files) file.sha256 = evidence.trees[file.path];
   delete manifest.battleRatingCorrection;
   assert.equal(hash(JSON.stringify(manifest, null, 2) + '\n'), evidence.manifestSha256);
