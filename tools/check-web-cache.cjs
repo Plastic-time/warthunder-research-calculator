@@ -9,11 +9,11 @@ const { launchOptions } = require('./browser-test-runtime.cjs');
 const root = path.resolve(__dirname, '..');
 const output = path.join(root, 'logs/web-cache-review');
 
-async function choose(page, type = 'aviation') {
+async function choose(page, type = 'aviation', country = 'israel') {
   await page.waitForFunction(() => typeof state !== 'undefined' && state.units.length && !treeSelectionLoading);
-  await page.evaluate(async type => {
-    els.countrySelect.value = 'israel'; els.typeSelect.value = type; await loadTree();
-  }, type);
+  await page.evaluate(async ({ country, type }) => {
+    els.countrySelect.value = country; els.typeSelect.value = type; await loadTree();
+  }, { country, type });
 }
 
 async function main() {
@@ -34,6 +34,9 @@ async function main() {
       else if (relative === 'asset-urls.js') body = Buffer.from('window.WTAssets = { url: value => value };');
       else if (relative.endsWith('.js')) {
         let source = body.toString();
+        if (folder === 'docs' && relative === 'vehicle-updates-data.js') {
+          source = 'window.WTVehicleUpdates = { major: "2.61", trees: { "usa/aviation": ["f_15ex"] } };';
+        }
         if (relative === 'roster.js') source = source.replace("cache: 'no-cache', ", '');
         body = Buffer.from(source + `\n(window.__legacyScripts ||= []).push(${JSON.stringify(relative)});\n`);
       } else if (relative.endsWith('.css')) body = Buffer.from(body.toString().replace(/\?r=[a-f0-9]{16}/g, '') + '\n:root { --cached-style-probe: legacy; }\n');
@@ -65,6 +68,14 @@ async function main() {
         requests = []; phase = 'legacy';
         const url = `http://127.0.0.1:${server.address().port}/${mode === 'pages' ? 'pages/' : ''}`;
         await page.goto(url, { waitUntil: 'domcontentloaded' });
+        if (mode === 'pages') {
+          await choose(page, 'aviation', 'usa');
+          const expected = require('../config/vehicle-release.json').trees['usa/aviation'] || [];
+          for (const marker of ['.unit-update-label', '.unit-update-edge']) {
+            const marked = await page.locator('.unit-tile:has(' + marker + ')').evaluateAll(cards => cards.map(c => c.dataset.unitId));
+            assert.deepEqual(marked.sort(), [...expected].sort(), 'Pages must ignore stale 2.61 badges');
+          }
+        }
         await choose(page);
         await page.evaluate(async () => {
           toggleUnitMode('meteor_nfmk13', 'target');

@@ -19,6 +19,7 @@ const readData = file => {
 };
 const live = readData(path.join(root, 'public/vehicle-updates-data.js'));
 assert.deepEqual(live, readData(path.join(root, 'docs/vehicle-updates-data.js')));
+assert.deepEqual(live, require('../docs/database/manifest.json').vehicleUpdates);
 assert.equal(live.basis, 'game-major-update');
 assert.equal(live.status, 'reviewed');
 assert.deepEqual(Object.values(live.trees).flat().sort(), [...marked].sort());
@@ -51,6 +52,7 @@ try {
   const partial = buildVehicleUpdates(temp);
   assert.equal(partial.status, 'needs-review');
   assert.deepEqual(partial.trees['usa/aviation'], []);
+  assert.deepEqual(JSON.parse(fs.readFileSync(path.join(temp, 'docs/database/manifest.json'), 'utf8')).vehicleUpdates, partial);
   write('config/data-version.json', { gameVersion: '2.61.0.1', latestReview: { gameVersion: '2.59.0.88' } });
   const future = buildVehicleUpdates(temp);
   assert.equal(future.status, 'needs-review');

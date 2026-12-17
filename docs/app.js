@@ -1434,6 +1434,8 @@ async function loadMeta() {
   const response = await fetch("database/manifest.json", { cache: "no-cache" });
   if (!response.ok) throw new Error(tr("数据核验清单暂不可用"));
   state.snapshot = await response.json();
+  // A cached entry page can still reference the previous major release's badges.
+  if (state.snapshot.vehicleUpdates) window.WTVehicleUpdates = state.snapshot.vehicleUpdates;
   els.countrySelect.innerHTML = state.meta.countries
     .map((country) => `<option value="${country.code}">${escapeHtml(translateCountry(country.code, country.label))}</option>`)
     .join("");

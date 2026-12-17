@@ -2,7 +2,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 function buildVehicleUpdates(root = path.resolve(__dirname, '..')) {
-  const manifest = JSON.parse(fs.readFileSync(path.join(root, 'docs/database/manifest.json'), 'utf8'));
+  const manifestPath = path.join(root, 'docs/database/manifest.json');
+  const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
   const version = JSON.parse(fs.readFileSync(path.join(root, 'config/data-version.json'), 'utf8'));
   const release = JSON.parse(fs.readFileSync(path.join(root, 'config/vehicle-release.json'), 'utf8'));
   // Never carry the previous major update's badges into an unreviewed new one.
@@ -23,6 +24,8 @@ function buildVehicleUpdates(root = path.resolve(__dirname, '..')) {
   const data = { date: release.date, basis: 'game-major-update',
     status: reviewed ? 'reviewed' : 'needs-review', major: release.major,
     name: release.name, announcement: release.announcement, trees };
+  manifest.vehicleUpdates = data;
+  fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
   const content = `// Generated from config/vehicle-release.json; reviewed game release additions only.\nwindow.WTVehicleUpdates = ${JSON.stringify(data, null, 2)};\n`;
   for (const dir of ['docs', 'public']) fs.writeFileSync(path.join(root, dir, 'vehicle-updates-data.js'), content);
   return data;
