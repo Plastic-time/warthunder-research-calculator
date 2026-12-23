@@ -13,7 +13,7 @@ const editorRequire = createRequire(beautifyRequire.resolve('editorconfig/packag
 const semver = editorRequire('semver');
 const lock = require('../package-lock.json');
 
-for (const [name, minimum] of Object.entries({ 'follow-redirects': '1.16.2', glob: '14.0.6', minimatch: '11.0.8' })) {
+for (const [name, minimum] of Object.entries({ axios: '1.22.0', 'follow-redirects': '1.16.2', glob: '14.0.6', minimatch: '11.0.8', parse5: '8.1.1' })) {
   test(`all locked ${name} copies include the reviewed security fix`, () => {
     const copies = Object.entries(lock.packages).filter(([key]) => key.endsWith(`node_modules/${name}`));
     assert(copies.length > 0);
@@ -28,6 +28,11 @@ for (const file of ['../package-lock.json', '../cloudflare/online/package-lock.j
     for (const [key, entry] of copies) assert(semver.gte(entry.version, '7.8.6'), `${key}: expected >=7.8.6`);
   });
 }
+
+test('consecutive low surrogates do not crash HTML parsing', () => {
+  const $ = require('cheerio').load('<a\uDC00\uDC00>ok</a>');
+  assert.equal($('body').text(), 'ok');
+});
 
 function temporaryDirectory(t) {
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'wt-dependency-security-'));
