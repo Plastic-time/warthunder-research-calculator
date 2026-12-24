@@ -38,9 +38,9 @@
         { "repository": "actions/setup-node", "version": "v7.2.0", "sha": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce" },
         { "repository": "actions/setup-dotnet", "version": "v6.1.0", "sha": "0f4a354dd5547a28c70b7853dbd95d5b67886e73" },
         { "repository": "actions/upload-artifact", "version": "v7.0.2", "sha": "cf430e030ddbb5b0abf93d22962f4752f3646cd9" },
-        { "repository": "actions/upload-artifact", "version": "v7.0.0", "sha": "bbbca2ddaa5d8feaa63e36b76fdaad77386f024f" },
+        { "repository": "actions/upload-artifact", "version": "v7.0.1", "sha": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a" },
         { "repository": "actions/configure-pages", "version": "v6.0.0", "sha": "45bfe0192ca1faeb007ade9deae92b16b8254a0d" },
-        { "repository": "actions/upload-pages-artifact", "version": "v5.0.0", "sha": "fc324d3547104276b827a68afc52ff2a11cc49c9" },
+        { "repository": "actions/upload-pages-artifact", "version": "v5.0.1", "sha": "184611a949513b20f61dfa428290541c8711cfdf" },
         { "repository": "actions/deploy-pages", "version": "v5.0.1", "sha": "368f82528645a54fb793d4d04e342629a3f51346" }
       ]
     },

@@ -30,7 +30,7 @@ function mockApi(overrides = {}) {
     const pin = entry.actions.find(item => item.repository === content[1] && item.sha === content[2]);
     assert(pin);
     const source = pin.repository === 'actions/upload-pages-artifact'
-      ? { runs: { using: 'composite', steps: [{ uses: overrides.nested || 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f' }] } }
+      ? { runs: { using: 'composite', steps: [{ uses: overrides.nested || 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a' }] } }
       : { runs: { using: overrides.runtime || 'node24', main: 'dist/index.js' } };
     const text = YAML.stringify(source);
     return { type: 'file', encoding: 'base64', content: Buffer.from(text).toString('base64'), size: text.length };
