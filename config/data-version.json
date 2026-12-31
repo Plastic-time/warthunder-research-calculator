@@ -9,11 +9,11 @@
   "wikiUnpricedVehicleCount": 156,
   "modificationsSnapshotChanged": false,
   "latestReview": {
-    "gameVersion": "2.63.0.12",
-    "gameDataCommit": "9c22889555881fc55987a54d597b5f6f84410208",
-    "scope": "partial-roster-modifications-and-battle-ratings",
+    "gameVersion": "2.63.0.54",
+    "gameDataCommit": "0379631ffca6dad091cd7c4a1aed5a8d8c5b2fac",
+    "scope": "aircraft-modifications-and-battle-ratings",
     "fullSnapshotUpgrade": false,
-    "provenance": "doc/game-data-2.63.0.12.md"
+    "provenance": "doc/game-data-2.63.0.54.md"
   },
   "latestCorrection": {
     "gameVersion": "2.59.0.50",

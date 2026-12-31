@@ -10735,8 +10735,8 @@
               },
               "tank": {
                 "AB": "14.7",
-                "RB": "14.0",
-                "SB": "13.0"
+                "RB": "13.7",
+                "SB": "12.7"
               },
               "ship": {
                 "AB": "14.7",
@@ -10750,7 +10750,7 @@
           "type": "single",
           "title": "Su-30SM2",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/su_30sm2.png",
-          "br": "15.0",
+          "br": "15.3",
           "rp": 410000,
           "sp": 1100000,
           "data_unit_id": "su_30sm2",
@@ -10802,19 +10802,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               },
               "tank": {
-                "AB": "15.0",
-                "RB": "14.0",
+                "AB": "15.3",
+                "RB": "14.3",
                 "SB": "13.0"
               },
               "ship": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               }
             }
           }
@@ -10823,7 +10823,7 @@
           "type": "single",
           "title": "Su-35S",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/su_35s.png",
-          "br": "15.0",
+          "br": "15.3",
           "rp": 420000,
           "sp": 1120000,
           "data_unit_id": "su_35s",
@@ -10873,19 +10873,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               },
               "tank": {
-                "AB": "15.0",
-                "RB": "14.0",
+                "AB": "15.3",
+                "RB": "14.3",
                 "SB": "14.0"
               },
               "ship": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               }
             }
           },

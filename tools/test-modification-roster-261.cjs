@@ -25,6 +25,17 @@ for (const [id, levels] of Object.entries(window.WTCustomBattleRatings)) {
   for (const level of levels) for (const key of level.mods) assert(keys.has(key), id + '/' + key);
 }
 assert.equal(Object.keys(window.WTCustomBattleRatings).length, 56);
+for (const id of ['fa_18e_block_2', 'fa_18f_block_2_raaf', 'ef_2000_block_10', 'ef_2000_fgr4',
+  'ef_2000a', 'j_10c', 'su_30sm', 'su_30mkm']) {
+  const levels = window.WTCustomBattleRatings[id];
+  assert.deepEqual(Array.from(levels, level => [level.air, level.ground]),
+    [['14.7', '13.7'], ['15.0', '14.0'], ['15.3', '14.3']], id);
+  if (id.startsWith('fa_18')) {
+    assert(!levels.some(level => level.mods.includes('us_aim_120b')));
+    assert(levels[1].mods.includes('us_aim_120c'));
+    assert(levels[2].mods.includes('us_aim_9x_block_2'));
+  }
+}
 assert.deepEqual(Array.from(window.WTCustomBattleRatings.mig_29_9_12_sniper,
   level => [level.air, level.ground, ...level.mods]), [
   ['12.3', '11.3'], ['12.7', '11.7', 'mig_29_r_27er1'], ['13.0', '12.0', 'mig_29_r_73'],

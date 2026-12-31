@@ -96,7 +96,7 @@ for (const chunk of Object.values(catalog.chunks)) {
         const current = require('./fixtures/modification-update-20261113.json').vehicles[vehicle.i]?.entries.find(e=>e.id===mod[0]);
         const later = require('./fixtures/naval-modifications-26142-previous.json').vehicles[vehicle.i]
           || require('./fixtures/modification-roster-261-previous.json').vehicles[vehicle.i];
-        if (vehicle.gameSource?.commit === catalog.spectre35.commit) {
+        if ([catalog.spectre35.commit, catalog.aircraftReview.commit].includes(vehicle.gameSource?.commit)) {
           assert.deepEqual([vehicle.l[mod[0]].zh, vehicle.l[mod[0]].en], mod.slice(4, 6));
         } else if (catalog.rosterUpdate.ids.includes(vehicle.i)) {
           assert.equal(vehicle.gameSource.commit, catalog.rosterUpdate.commit);

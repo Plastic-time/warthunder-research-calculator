@@ -3031,7 +3031,7 @@
           "type": "single",
           "title": "F-35I",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_35i_adir.png",
-          "br": "15.0",
+          "br": "15.3",
           "rp": 410000,
           "sp": 1100000,
           "data_unit_id": "f_35i_adir",
@@ -3081,19 +3081,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               },
               "tank": {
-                "AB": "15.0",
-                "RB": "14.0",
+                "AB": "15.3",
+                "RB": "14.3",
                 "SB": "14.0"
               },
               "ship": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               }
             }
           },
@@ -3112,7 +3112,7 @@
           "type": "single",
           "title": "F-15IA Ra’am II",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_15ia.png",
-          "br": "15.0",
+          "br": "15.3",
           "rp": 400000,
           "sp": 1080000,
           "data_unit_id": "f_15ia",
@@ -3131,19 +3131,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               },
               "tank": {
-                "AB": "15.0",
-                "RB": "14.0",
+                "AB": "15.3",
+                "RB": "14.3",
                 "SB": "14.0"
               },
               "ship": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               }
             }
           },
@@ -3161,7 +3161,7 @@
           "type": "single",
           "title": "▄Rafale EG",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/rafale_eg_greece.png",
-          "br": "15.0",
+          "br": "15.3",
           "rp": 400000,
           "sp": 1080000,
           "data_unit_id": "rafale_eg_greece",
@@ -3213,19 +3213,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               },
               "tank": {
-                "AB": "15.0",
-                "RB": "14.0",
+                "AB": "15.3",
+                "RB": "14.3",
                 "SB": "13.0"
               },
               "ship": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               }
             }
           }

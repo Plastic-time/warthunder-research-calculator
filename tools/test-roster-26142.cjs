@@ -22,7 +22,8 @@ test('all reviewed roster entries appear once with a localized name and a comple
         const meta = catalog.chunks[catalog.vehicles[id]];
         const vehicle = require('../docs/' + meta.path).v[id];
         assert.equal(catalog.vehicles[id], country + '_' + type);
-        assert.equal(vehicle.gameSource.commit, review.commit);
+        const source = catalog.aircraftReview.ids.includes(id) ? catalog.aircraftReview : review;
+        assert.equal(vehicle.gameSource.commit, source.commit);
         assert.deepEqual(vehicle.t, vehicle.m.reduce(([rp, sl], row) => [rp + row[7], sl + row[8]], [0, 0]));
         assert.equal(new Set(vehicle.m.map(row => row.slice(1, 4).join('/'))).size, vehicle.m.length);
         assert.equal(unit.game_source.commit, review.commit);
@@ -62,4 +63,41 @@ test('historical tree comparisons recover every pre-update byte including folder
     const restored = restoreTree(require('../docs/' + file));
     assert.equal(createHash('sha256').update(JSON.stringify(restored, null, 2) + '\n').digest('hex'), meta.sha256, file);
   }
+});
+
+test('J-35 requires PL-12A, PL-15 and three tier III purchases before PL-10', () => {
+  const jet = require('../docs/database/modifications/china_aviation.json').v.j_35;
+  const row = id => jet.m.find(m => m[0] === id);
+  assert.deepEqual(row('cn_pl15')?.slice(7, 11), [16000, 24000, 530, ['cn_pl12a']]);
+  assert.equal(row('cn_pl15')[2], 3);
+  assert.deepEqual(row('cn_pl10')[10], ['cn_pl15']);
+  assert.deepEqual(jet.r, [1, 2, 3]);
+  assert.deepEqual(jet.t, [317000, 487000]);
+  const data = {
+    mods: jet.m.map(m => ({ id: m[0], tier: m[2], rp: m[7], sl: m[8], requires: m[10], order: m[11] })),
+    tierRequirements: { 1: jet.r[0], 2: jet.r[1], 3: jet.r[2] },
+  };
+  const plan = require('../docs/modification-planner.js').plan(data, ['cn_pl10'], []);
+  assert.deepEqual(plan.dependencyIds.sort(), ['cn_pl12a', 'cn_pl15']);
+  assert.deepEqual([plan.rp, plan.sl], [117000, 179000]);
+});
+
+test('both Super Hornets branch from AIM-9M at tier I and keep AIM-120C independent of AIM-120B', () => {
+  for (const id of ['fa_18e_block_2', 'fa_18f_block_2_raaf']) {
+    const jet = require('../docs/' + catalog.chunks[catalog.vehicles[id]].path).v[id];
+    const row = key => jet.m.find(m => m[0] === key);
+    assert.deepEqual(row('us_aim_120b')?.slice(7, 11), [8800, 14000, 430, ['us_aim_9m']]);
+    assert.equal(row('us_aim_120b')[2], 1);
+    assert.deepEqual(row('us_aim_120c')[10], ['us_aim_9m']);
+    assert.deepEqual([row('M60_belt_pack')[2], row('M60_new_gun')[2]], [2, 3]);
+    assert.deepEqual(jet.r, [1, 3, 4]);
+    assert.deepEqual(jet.t, [305900, 476000]);
+  }
+});
+
+test('F-35I retains the old SPICE save key as an alias for SPICE 1000', () => {
+  const jet = require('../docs/database/modifications/israel_aviation.json').v.f_35i_adir;
+  assert.equal(jet.aliases?.il_spice_1000_2000, 'il_spice_1000');
+  assert(!jet.m.some(m => m[0] === 'il_spice_1000_2000'));
+  assert.deepEqual(jet.m.find(m => m[0] === 'il_spice_1000')[10], ['us_jdam']);
 });

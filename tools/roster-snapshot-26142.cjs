@@ -1,5 +1,6 @@
 // Reconstruct the preceding snapshot for the repository's historical integrity checks.
 const previous = require('./fixtures/roster-before-26142.json');
+const aircraft = require('./fixtures/aircraft-review-26354.json');
 const spectre = require('./fixtures/roster-before-263.json');
 const { createHash } = require('node:crypto');
 const assert = require('node:assert/strict');
@@ -16,11 +17,20 @@ function indexNodes(tree) {
 }
 
 function restoreTree(value) {
-  return restoreLayout(restoreLayout(value, spectre), previous);
+  const tree = structuredClone(value);
+  const nodes = indexNodes(tree);
+  for (const { ids, ratings } of aircraft.previousRatings) {
+    for (const id of ids) {
+      const unit = nodes.get('single:' + id);
+      if (!unit) continue;
+      unit.br = ratings.by_battle.air.RB;
+      unit.game_battle_ratings = structuredClone(ratings);
+    }
+  }
+  return restoreLayout(restoreLayout(tree, spectre), previous);
 }
 
-function restoreLayout(value, previous) {
-  const tree = structuredClone(value);
+function restoreLayout(tree, previous) {
   const nodes = indexNodes(tree);
   const entry = previous.trees.find(t => nodes.has('single:' + t.anchorId));
   if (!entry) return tree;
@@ -40,6 +50,7 @@ function restoreLayout(value, previous) {
 
 function restoreReviews(value, undo) {
   const copy = structuredClone(value);
+  delete copy.aircraftReview;
   for (const [field, review] of [['spectre35', spectre], ['rosterUpdate', previous]]) {
     if (!copy[field]) continue;
     delete copy[field];
@@ -89,7 +100,7 @@ function restoreChunk(value) {
   for (const [id, entry] of Object.entries(spectre.vehicles)) {
     if (!copy.v[id]) continue;
     const hash = createHash('sha256').update(JSON.stringify(copy.v[id]) + '\n').digest('hex');
-    assert.equal(hash, entry.afterHash, id);
+    assert.equal(hash, aircraft.afterHashes[id] ?? entry.afterHash, id);
     copy.v[id] = structuredClone(entry.before);
   }
   return copy;
