@@ -137,7 +137,7 @@ jobs:
                 if ($hash -ne (Get-FileHash -LiteralPath $file -Algorithm SHA256).Hash) { throw "Stale security fix: $file" }
               }
               if ($suffix -eq "-portable") {
-                $patchedDependencies = @{ "follow-redirects" = "1.16.2"; "glob" = "14.0.2"; "minimatch" = "11.0.1" }
+                $patchedDependencies = @{ "follow-redirects" = "1.16.2"; "glob" = "15.0.20"; "minimatch" = "11.0.31"; "domutils-core" = "4.1.2" }
                 foreach ($name in $patchedDependencies.Keys) {
                   $dependencyPath = "node_modules/$name/package.json"
                   $entry = $archive.Entries | Where-Object { $_.FullName.Replace('\', '/') -eq $dependencyPath }

@@ -41,7 +41,8 @@
     "cheerio": "^1.2.0",
     "express": "^5.2.1",
     "js-beautify": "^2.0.3",
-    "module-alias": "^2.3.4"
+    "module-alias": "^2.3.4",
+    "domutils": "file:src/domutils-compat"
   },
   "devDependencies": {
     "css-tree": "3.2.1",
@@ -54,12 +55,13 @@
       "parse5": "8.1.1"
     },
     "js-beautify": {
-      "glob": "14.0.7",
-      "minimatch": "11.0.10"
+      "glob": "15.0.20",
+      "minimatch": "11.0.31"
     },
     "cheerio-select": {
       "css-what": "8.1.0"
-    }
+    },
+    "domutils@3": "file:src/domutils-compat"
   },
   "engines": {
     "node": ">=24.21.0 <25"

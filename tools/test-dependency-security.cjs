@@ -13,7 +13,7 @@ const editorRequire = createRequire(beautifyRequire.resolve('editorconfig/packag
 const semver = editorRequire('semver');
 const lock = require('../package-lock.json');
 
-for (const [name, minimum] of Object.entries({ axios: '1.22.0', 'follow-redirects': '1.16.2', glob: '14.0.6', minimatch: '11.0.8', parse5: '8.1.1' })) {
+for (const [name, minimum] of Object.entries({ axios: '1.22.0', 'follow-redirects': '1.16.2', glob: '15.0.14', minimatch: '11.0.25', 'domutils-core': '4.1.2', parse5: '8.1.1' })) {
   test(`all locked ${name} copies include the reviewed security fix`, () => {
     const copies = Object.entries(lock.packages).filter(([key]) => key.endsWith(`node_modules/${name}`));
     assert(copies.length > 0);
@@ -28,6 +28,22 @@ for (const file of ['../package-lock.json', '../cloudflare/online/package-lock.j
     for (const [key, entry] of copies) assert(semver.gte(entry.version, '7.8.6'), `${key}: expected >=7.8.6`);
   });
 }
+
+test('Cheerio can select and filter elements using the patched DOM utilities', () => {
+  const $ = require('cheerio').load('<main><p class="unit">J-35</p><p>Other</p></main>');
+  assert.equal($('main > p').filter('.unit').text(), 'J-35');
+  assert.equal($('p:first').next().text(), 'Other');
+  assert.equal(lock.packages['node_modules/domutils-core'].name, 'domutils');
+  assert.equal(require('domutils').find, require('domutils-core').find);
+  assert(!fs.lstatSync(path.join(__dirname, '../node_modules/domutils')).isSymbolicLink());
+});
+
+test('the online counter uses a patched WebSocket library', () => {
+  const worker = require('../cloudflare/online/package-lock.json');
+  const copies = Object.entries(worker.packages).filter(([key]) => key.endsWith('node_modules/ws'));
+  assert(copies.length > 0);
+  for (const [, entry] of copies) assert(semver.gte(entry.version, '8.23.4'));
+});
 
 test('consecutive low surrogates do not crash HTML parsing', () => {
   const $ = require('cheerio').load('<a\uDC00\uDC00>ok</a>');

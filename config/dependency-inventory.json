@@ -8,6 +8,12 @@
       "files": ["package.json", "package-lock.json"]
     },
     {
+      "id": "domutils-compat",
+      "kind": "npm",
+      "coverage": "npm-audit",
+      "files": ["src/domutils-compat/package.json", "src/domutils-compat/package-lock.json"]
+    },
+    {
       "id": "online-counter",
       "kind": "npm",
       "coverage": "npm-audit",
