@@ -13,9 +13,12 @@ const editorRequire = createRequire(beautifyRequire.resolve('editorconfig/packag
 const semver = editorRequire('semver');
 const lock = require('../package-lock.json');
 
-for (const [name, minimum] of Object.entries({ axios: '1.22.0', 'follow-redirects': '1.16.2', glob: '15.0.14', minimatch: '11.0.25', 'domutils-core': '4.1.2', parse5: '8.1.1' })) {
+for (const [name, minimum] of Object.entries({ axios: '1.22.0', 'follow-redirects': '1.16.2', glob: '15.0.14', minimatch: '11.0.25', domutils: '4.1.2', parse5: '8.1.1' })) {
   test(`all locked ${name} copies include the reviewed security fix`, () => {
-    const copies = Object.entries(lock.packages).filter(([key]) => key.endsWith(`node_modules/${name}`));
+    const copies = Object.entries(lock.packages).filter(([key, entry]) => {
+      if (key === 'node_modules/domutils' && entry.resolved === 'file:src/domutils-compat') return false;
+      return entry.name === name || key.endsWith(`node_modules/${name}`);
+    });
     assert(copies.length > 0);
     for (const [key, entry] of copies) assert(semver.gte(entry.version, minimum), `${key}: expected >=${minimum}`);
   });
@@ -29,11 +32,16 @@ for (const file of ['../package-lock.json', '../cloudflare/online/package-lock.j
   });
 }
 
-test('Cheerio can select and filter elements using the patched DOM utilities', () => {
+test('Cheerio can select and filter elements using the patched DOM utilities', async () => {
   const $ = require('cheerio').load('<main><p class="unit">J-35</p><p>Other</p></main>');
   assert.equal($('main > p').filter('.unit').text(), 'J-35');
   assert.equal($('p:first').next().text(), 'Other');
   assert.equal(lock.packages['node_modules/domutils-core'].name, 'domutils');
+  const { load } = await import('cheerio');
+  assert.equal(load('<p>Wiki</p>')('p').text(), 'Wiki');
+  for (const consumer of ['cheerio', 'cheerio-select', 'css-select', 'htmlparser2']) {
+    assert.equal(createRequire(require.resolve(consumer)).resolve('domutils'), require.resolve('domutils'));
+  }
   assert.equal(require('domutils').find, require('domutils-core').find);
   assert(!fs.lstatSync(path.join(__dirname, '../node_modules/domutils')).isSymbolicLink());
 });
