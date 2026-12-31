@@ -141,7 +141,7 @@
     {
       "path": "database/usa/usa_aviation.json",
       "units": 204,
-      "sha256": "f9cd9441e1d61e65ad90eb44fe23e3b286031db9742fa0e33df5f8e75b32cfb3",
+      "sha256": "02a8e1f4edb7acb0e5ff63818da27888171793da3a1770a647d7c142daeaec4e",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "f_102a_late",
@@ -156,7 +156,7 @@
     {
       "path": "database/germany/germany_aviation.json",
       "units": 191,
-      "sha256": "8ee4ccef93b58ae20dcb253c31dbf50ea298e2b2f9b3e0e229feff972bb83242",
+      "sha256": "f0ce6a891dbb13f594b3f60d496c7219066b37b3f2e72a74839992b0546a1ae5",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "fw_189c_0",
@@ -171,7 +171,7 @@
     {
       "path": "database/ussr/ussr_aviation.json",
       "units": 201,
-      "sha256": "628c031f8b7183ed805a5cbbc37593b63479e1319896b3ee5ca3efebecefa074",
+      "sha256": "da8c6e6625000ab703879ad9eeb2749a99a9683294448538643ffc939c5264e6",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "mig_35"
@@ -181,7 +181,7 @@
     {
       "path": "database/britain/britain_aviation.json",
       "units": 167,
-      "sha256": "09befcab3cf3ad4bdae2d9e46c922fed69735c9394c155fcb922a367a86b5ae4",
+      "sha256": "d069095c526b0aa2210a36adb48d57e73ae58894c5b02b0a59f8de5e420c0acc",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "hawk_t1a_early",
@@ -193,7 +193,7 @@
     {
       "path": "database/japan/japan_aviation.json",
       "units": 144,
-      "sha256": "f9f109069f0c57edd73ab4f845951d377e51f04685c4a52a39bf31ab832dcc66",
+      "sha256": "ee8add5793f4cdc8e47418daff56b3e764e900da590aba61209dc5be98a9accf",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "ki_93_1_ko",
@@ -206,7 +206,7 @@
     {
       "path": "database/china/china_aviation.json",
       "units": 92,
-      "sha256": "8d8c666a259bfe0ad1c826ff3cd5452265f85b041614f75092fcbff4c98cbd57",
+      "sha256": "e7c806e42739a4b981dab429d5efca3ac69b1d11296a38e0c4afe098e0b7a820",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "j_16"
@@ -216,7 +216,7 @@
     {
       "path": "database/italy/italy_aviation.json",
       "units": 112,
-      "sha256": "405cdac07d0c478ac7551979f0f22cf0975d7e414b8de977d032352456f8a611",
+      "sha256": "9e7a641d28fab61754724a14f8462ead53779e3cf74c63496247b637b9bd6ae0",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "iar_81c_db_605"
@@ -226,7 +226,7 @@
     {
       "path": "database/france/france_aviation.json",
       "units": 116,
-      "sha256": "4809ef126d07735cf449429f47bb52ad6b768e23d2c0572942bd8e5bee384671",
+      "sha256": "6b7628b400025dd5bd09c5dae0d7946862ab4d9f313d2b854653fa9d29f109fd",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "se_203"
@@ -236,7 +236,7 @@
     {
       "path": "database/sweden/sweden_aviation.json",
       "units": 77,
-      "sha256": "88f2c30713decfba5173c86a36828bc2de3429a2949c2083eb0e1e9ce6e5a558",
+      "sha256": "69f27ce88f1f9578f36604a91e33df896d50a44c36cf4d2eedcbe6af919163ee",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "saab_j35j",
@@ -247,7 +247,7 @@
     {
       "path": "database/israel/israel_aviation.json",
       "units": 51,
-      "sha256": "5ff423f988cfe24faa0b525765ba43cf74e048b5dd18db746e02cff7b8ba2e8e",
+      "sha256": "b2c71bef9a9dd0f409d6879f3ba26190713b911b21a0b9f6f6002c9fbc8e131c",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "sb2c_5_greece",
@@ -2076,6 +2076,25 @@
       "france/boats": [],
       "sweden/boats": [],
       "israel/boats": []
+    }
+  },
+  "aircraftReview": {
+    "version": "2.63.0.54",
+    "commit": "0379631ffca6dad091cd7c4a1aed5a8d8c5b2fac",
+    "provenance": "doc/game-data-2.63.0.54.md",
+    "fullSnapshotUpgrade": false,
+    "ids": [
+      "j_35",
+      "fa_18e_block_2",
+      "fa_18f_block_2_raaf",
+      "f_35i_adir"
+    ],
+    "sources": {
+      "version": "7d4f988a725373a294bc14bacc2bcf56f3a48115dad1139ffb0d9df22174b228",
+      "wpcost.blkx": "795022cec034fe739d734f1eb133c0247bd26a79c15df774322117d18909dff4",
+      "modifications.blkx": "43c5a5be1fde58c76c25cc57dea76cba6790ea57afbf75a63ea4b28ce3ab5b99",
+      "units_modifications.csv": "34ed227a7506653206bd0fe5fbbc8506678f889b0eac8cf40e781508eb5ec833",
+      "units_weaponry.csv": "a8ea93af67357e5ee17797f33e5c037ab7e8850ae200a49d942750366fea965b"
     }
   }
 }

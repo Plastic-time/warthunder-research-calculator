@@ -10959,7 +10959,7 @@
           "type": "single",
           "title": "F-35A",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_35a.png",
-          "br": "15.0",
+          "br": "15.3",
           "rp": 410000,
           "sp": 1100000,
           "data_unit_id": "f_35a",
@@ -11009,19 +11009,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               },
               "tank": {
-                "AB": "15.0",
-                "RB": "14.0",
+                "AB": "15.3",
+                "RB": "14.3",
                 "SB": "14.0"
               },
               "ship": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               }
             }
           },
@@ -11039,7 +11039,7 @@
           "type": "single",
           "title": "F-15C Golden Eagle",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_15c_golden_eagle.png",
-          "br": "15.0",
+          "br": "15.3",
           "rp": 400000,
           "sp": 1080000,
           "data_unit_id": "f_15c_golden_eagle",
@@ -11091,19 +11091,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               },
               "tank": {
-                "AB": "15.0",
-                "RB": "14.0",
+                "AB": "15.3",
+                "RB": "14.3",
                 "SB": "13.0"
               },
               "ship": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               }
             }
           }
@@ -11172,8 +11172,8 @@
               },
               "tank": {
                 "AB": "14.7",
-                "RB": "14.0",
-                "SB": "13.0"
+                "RB": "13.7",
+                "SB": "12.7"
               },
               "ship": {
                 "AB": "14.7",
@@ -11190,7 +11190,7 @@
           "type": "single",
           "title": "F-15EX",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_15ex.png",
-          "br": "15.0",
+          "br": "15.3",
           "rp": 400000,
           "sp": 1080000,
           "data_unit_id": "f_15ex",
@@ -11209,19 +11209,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               },
               "tank": {
-                "AB": "15.0",
-                "RB": "14.0",
+                "AB": "15.3",
+                "RB": "14.3",
                 "SB": "14.0"
               },
               "ship": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               }
             }
           },

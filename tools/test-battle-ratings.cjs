@@ -10,11 +10,14 @@ const root = path.resolve(__dirname, '..');
 const read = file => JSON.parse(fs.readFileSync(path.join(root, file)));
 const unit = (country, type, id) => wikiUnits(read(`docs/database/${country}/${country}_${type}.json`)).get(id);
 
-test('October 29 default RB ratings use the correct battle context without changing research budgets', () => {
+test('Default RB ratings use the correct battle context without changing research budgets', () => {
   const eagle = unit('usa', 'aviation', 'f_15c_golden_eagle');
-  assert.equal(eagle.br, '15.0');
-  assert.equal(unit('ussr', 'aviation', 'su_30sm2').br, '15.0');
-  assert.equal(unit('china', 'aviation', 'j_16').br, '15.0');
+  assert.equal(eagle.br, '15.3');
+  assert.equal(unit('ussr', 'aviation', 'su_30sm2').br, '15.3');
+  assert.equal(unit('china', 'aviation', 'j_16').br, '15.3');
+  const j35 = unit('china', 'aviation', 'j_35').game_battle_ratings.by_battle;
+  assert.deepEqual([j35.air.RB, j35.tank.RB], ['15.3', '14.3']);
+  assert.equal(unit('usa', 'aviation', 'fa_18e_block_2').game_battle_ratings.by_battle.tank.RB, '13.7');
   for (const [type, id, context, br] of [
     ['ground', 'us_t58', 'tank', '9.0'],
     ['helicopters', 'uh_1b', 'tank', '9.0'],

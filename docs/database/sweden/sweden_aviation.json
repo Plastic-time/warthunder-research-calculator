@@ -4289,7 +4289,7 @@
           "type": "single",
           "title": "JAS39E",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/saab_jas39e.png",
-          "br": "15.0",
+          "br": "15.3",
           "rp": 400000,
           "sp": 1080000,
           "data_unit_id": "saab_jas39e",
@@ -4341,19 +4341,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               },
               "tank": {
-                "AB": "15.0",
-                "RB": "14.0",
+                "AB": "15.3",
+                "RB": "14.3",
                 "SB": "13.0"
               },
               "ship": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               }
             }
           }
@@ -4366,7 +4366,7 @@
           "type": "single",
           "title": "▄F-35A",
           "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/f_35a_finland.png",
-          "br": "15.0",
+          "br": "15.3",
           "rp": 410000,
           "sp": 1100000,
           "data_unit_id": "f_35a_finland",
@@ -4416,19 +4416,19 @@
             "context": "air",
             "by_battle": {
               "air": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               },
               "tank": {
-                "AB": "15.0",
-                "RB": "14.0",
+                "AB": "15.3",
+                "RB": "14.3",
                 "SB": "14.0"
               },
               "ship": {
-                "AB": "15.0",
-                "RB": "15.0",
-                "SB": "15.0"
+                "AB": "15.3",
+                "RB": "15.3",
+                "SB": "15.3"
               }
             }
           },

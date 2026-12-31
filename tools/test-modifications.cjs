@@ -39,7 +39,7 @@ const publicCatalogPath = path.join(publicRoot, "catalog.json");
 assert.deepEqual(fs.readFileSync(docsCatalogPath), fs.readFileSync(publicCatalogPath), "Catalog copies differ");
 const catalog = readJson(docsCatalogPath);
 assert.equal(catalog.schema, 2);
-assert.deepEqual(catalog.stats, { treeUnits: 3317, vehicles: 3307, modifications: 53967, chunks: 44 });
+assert.deepEqual(catalog.stats, { treeUnits: 3317, vehicles: 3307, modifications: 53970, chunks: 44 });
 assert.equal(Object.keys(catalog.vehicles).length, catalog.stats.vehicles);
 assert.equal(Object.keys(catalog.chunks).length, catalog.stats.chunks);
 
