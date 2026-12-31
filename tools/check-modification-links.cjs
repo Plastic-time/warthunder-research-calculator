@@ -28,6 +28,38 @@ function inspectLinks(board) {
   });
 }
 
+async function checkSpiceProgress(page) {
+  const key = 'wt-research:modifications:f_35i_adir';
+  const oldId = 'il_spice_1000_2000', id = 'il_spice_1000';
+  const open = vehicle => page.evaluate(vehicle => ModificationWorkbench.open(vehicle), vehicle);
+  const edit = async () => {
+    await open('f_35i_adir');
+    await page.locator('[data-modification-mode="progress"]').click();
+    await page.locator('[data-mod-id="il_spice_1000"]').click();
+    return page.locator('#researchProgressInput');
+  };
+  for (const [progressRp, expected] of [[{ [oldId]: 3000 }, '9000'], [{ [oldId]: 3000, [id]: 2000 }, '10000']]) {
+    await open('j_35');
+    await page.keyboard.press('Escape');
+    await page.evaluate(({ key, oldId, progressRp }) => {
+      PlanStorage.write(key, { selected: [oldId], progressRp });
+    }, { key, oldId, progressRp });
+    const input = await edit();
+    assert.equal(await input.inputValue(), expected);
+    await input.fill('12000');
+    await input.press('Enter');
+    await page.keyboard.press('Escape');
+    await open('j_35');
+    await page.keyboard.press('Escape');
+    assert.equal(await (await edit()).inputValue(), '12000');
+    const saved = await page.evaluate(key => PlanStorage.read(key), key);
+    assert.deepEqual(saved.selected, [id]);
+    assert.deepEqual(saved.progressRp, {});
+    await page.keyboard.press('Escape');
+    await page.keyboard.press('Escape');
+  }
+}
+
 async function main() {
   const app = express();
   app.use('/pages', express.static(path.resolve('docs')));
@@ -55,6 +87,7 @@ async function main() {
         failures.push(...links.filter(l => l.blocked.length).map(l => ({ entry, width, id, ...l })));
         await page.keyboard.press('Escape');
       }
+      await checkSpiceProgress(page);
       await page.close();
     }
     assert.deepEqual(failures, []);
