@@ -188,7 +188,9 @@
       ui.researched = restoreIds(saved.researched);
       ui.progressRp = window.ResearchProgress.cleanMap(saved.progressRp);
       for (const [oldId, newId] of Object.entries(ui.data.aliases)) {
-        if (Object.hasOwn(ui.progressRp, oldId) && !Object.hasOwn(ui.progressRp, newId)) ui.progressRp[newId] = ui.progressRp[oldId];
+        if (oldId === newId || !Object.hasOwn(ui.progressRp, oldId)) continue;
+        if (!Object.hasOwn(ui.progressRp, newId)) ui.progressRp[newId] = ui.progressRp[oldId];
+        delete ui.progressRp[oldId];
       }
     } catch {
       ui.selected.clear();
