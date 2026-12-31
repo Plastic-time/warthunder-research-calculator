@@ -123,10 +123,11 @@ jobs:
                 finally { $stream.Dispose(); $sha.Dispose() }
                 if ($hash -ne (Get-FileHash -LiteralPath $file -Algorithm SHA256).Hash) { throw "Stale image in $zipPath" }
               }
-              $securityFiles = @("src/wiki-http.js", "src/1-extract_tree_div.js", "src/3-request_details.js")
+              $securityFiles = @("src/wiki-http.js", "src/1-extract_tree_div.js", "src/3-request_details.js", "src/domutils-compat/index.js", "src/domutils-compat/package.json")
               if ($suffix -eq "") {
-                $securityFiles += @("tools/launcher/LaunchPolicy.cs", "tools/launcher/Program.cs", "tools/check-launcher-policy.cjs", "tools/fixtures/launcher-policy-tests.cs", "tools/check-release-privacy.ps1", "tools/test-release-privacy.ps1", "tools/check-datamine-updates.cjs", "tools/test-datamine-updates.cjs", "tools/test-dependency-security.cjs")
+                $securityFiles += @(".npmrc", "tools/launcher/LaunchPolicy.cs", "tools/launcher/Program.cs", "tools/check-launcher-policy.cjs", "tools/fixtures/launcher-policy-tests.cs", "tools/check-release-privacy.ps1", "tools/test-release-privacy.ps1", "tools/check-datamine-updates.cjs", "tools/test-datamine-updates.cjs", "tools/test-dependency-security.cjs")
               }
+              if ($suffix -eq "-portable") { $securityFiles += "node_modules/domutils/index.js" }
               foreach ($file in $securityFiles) {
                 $entry = $archive.Entries | Where-Object { $_.FullName.Replace('\', '/') -eq $file }
                 if (-not $entry) { throw "Missing security fix: $file" }

@@ -66,7 +66,7 @@ foreach ($item in $sourceItems) {
 }
 
 # Keep the local adapter portable without copying developer registry credentials.
-Set-Content -LiteralPath (Join-Path $sourceRoot ".npmrc") -Value "install-links=true" -Encoding Ascii
+[IO.File]::WriteAllText((Join-Path $sourceRoot ".npmrc"), "install-links=true`n")
 
 $sourceLauncherRoot = Join-Path $sourceRoot "tools\\launcher"
 New-Item -ItemType Directory -Path $sourceLauncherRoot -Force | Out-Null
