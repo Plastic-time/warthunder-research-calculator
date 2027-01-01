@@ -103,20 +103,38 @@ test('F-35I retains the old SPICE save key as an alias for SPICE 1000', () => {
 });
 
 test('New Year rewards occupy special slots without ordinary research costs', () => {
-  for (const [country, type, id, rank, br, count, rp, sl] of [
-    ['ussr', 'ground', 'ussr_aero_nkl_26_42', 'I', '1.0', 13, 2970, 890],
-    ['ussr', 'aviation', 'su_22m4_iriaf', 'VII', '11.0', 28, 239400, 371000],
-    ['usa', 'ground', 'us_himag', 'VII', '12.7', 18, 275300, 456000],
-    ['britain', 'ships', 'uk_battleship_king_georg_v', 'VI', '8.0', 17, 227900, 392000],
-    ['france', 'aviation', 'r_38_belgium', 'II', '2.3', 11, 0, 0],
+  for (const [country, type, id, rank, slot, br, count, rp, sl] of [
+    ['ussr', 'ground', 'ussr_aero_nkl_26_42', 'I', 0, '1.0', 13, 2970, 890],
+    ['ussr', 'aviation', 'su_22m4_iriaf', 'VII', 2, '11.0', 28, 239400, 371000],
+    ['usa', 'ground', 'us_himag', 'VII', 5, '12.7', 18, 275300, 456000],
+    ['britain', 'ships', 'uk_battleship_king_georg_v', 'VI', 1, '8.0', 17, 227900, 392000],
+    ['france', 'aviation', 'r_38_belgium', 'II', 0, '2.3', 11, 0, 0],
   ]) {
     const row = snapshot(country, type).find(r => r.rank === rank);
-    const unit = row.premium_vehicles[1].find(u => u.data_unit_id === id);
-    assert.ok(unit, id);
+    const unit = row.premium_vehicles[1][slot];
+    assert.equal(unit?.data_unit_id, id);
     assert.deepEqual([unit.br, unit.rp, unit.sp, unit.required_unit_id], [br, 0, 0, '']);
     assert.equal(unit.is_premium, id === 'r_38_belgium');
     assert.equal(unit.game_source.acquisition.type, 'event');
     const mods = require('../docs/' + catalog.chunks[catalog.vehicles[id]].path).v[id];
     assert.deepEqual([mods.m.length, ...mods.t], [count, rp, sl]);
+    if (id === 'su_22m4_iriaf') {
+      const data = {
+        branch: 'aviation',
+        mods: mods.m.map(m => ({ id: m[0], tier: m[2], rp: m[7], sl: m[8], requires: m[10], order: m[11] })),
+        tierRequirements: { 1: mods.r[0], 2: mods.r[1], 3: mods.r[2] },
+      };
+      const plan = require('../docs/modification-planner.js').plan(data, ['su_17_x25'], ['f_4c_CdMin_Fuse']);
+      assert.deepEqual(plan.dependencyIds, ['oghab_11']);
+      assert.deepEqual([plan.rp, plan.sl], [14600, 23000]);
+    }
+  }
+  for (const [id, moduleId, rp, sl] of [
+    ['ussr_aero_nkl_26_42', 'tank_tool_kit', 200, 60],
+    ['us_himag', 'tank_tool_kit', 6000, 31000],
+    ['uk_battleship_king_georg_v', 'ship_tool_kit', 9100, 16000],
+  ]) {
+    const mods = require('../docs/' + catalog.chunks[catalog.vehicles[id]].path).v[id];
+    assert.deepEqual(mods.m.find(m => m[0] === moduleId).slice(7, 9), [rp, sl], id);
   }
 });
