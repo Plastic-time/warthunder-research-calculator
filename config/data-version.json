@@ -4,16 +4,16 @@
   "scope": "vehicle-research-and-purchase-costs",
   "gameDataCommit": "510a793c2bdb01c51475118199c7b66b72935ff1",
   "treeCount": 50,
-  "vehicleCount": 3317,
+  "vehicleCount": 3322,
   "directCostPairCount": 2212,
   "wikiUnpricedVehicleCount": 156,
   "modificationsSnapshotChanged": false,
   "latestReview": {
     "gameVersion": "2.63.0.54",
     "gameDataCommit": "0379631ffca6dad091cd7c4a1aed5a8d8c5b2fac",
-    "scope": "aircraft-modifications-and-battle-ratings",
+    "scope": "new-year-rewards-and-modifications",
     "fullSnapshotUpgrade": false,
-    "provenance": "doc/game-data-2.63.0.54.md"
+    "provenance": "doc/new-year-rewards-2027.md"
   },
   "latestCorrection": {
     "gameVersion": "2.59.0.50",

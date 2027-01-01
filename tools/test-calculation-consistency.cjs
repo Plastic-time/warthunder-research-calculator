@@ -76,7 +76,7 @@ test('calculation API and both browser versions agree without database writes', 
   await t.test('every new target has the same prerequisite budget in the service and on Pages', async () => {
     const calc = browserCalculator('docs');
     const catalog = require('../docs/database/modifications/catalog.json');
-    for (const id of [...catalog.rosterUpdate.ids, ...catalog.spectre35.ids]) {
+    for (const id of [...catalog.rosterUpdate.ids, ...catalog.spectre35.ids, ...catalog.winterRewards.ids]) {
       const [country, type] = catalog.vehicles[id].split('_');
       calc.flattenTree(require(`../docs/database/${country}/${country}_${type}.json`));
       const route = Array.from(calc.getDependencyIds(id)).filter(key => !calc.state.initialUnlocked.has(key));

@@ -8,9 +8,10 @@ const { buildVehicleUpdates } = require('./build-vehicle-updates.cjs');
 const root = path.resolve(__dirname, '..');
 const release = JSON.parse(fs.readFileSync(path.join(root, 'config/vehicle-release.json'), 'utf8'));
 const marked = Object.values(release.trees).flat();
-const additions = require('../docs/database/manifest.json').spectre35.ids;
+const { spectre35, winterRewards } = require('../docs/database/manifest.json');
+const additions = [...spectre35.ids, ...winterRewards.ids];
 assert.equal(release.major, '2.63');
-assert.equal(marked.length, 38);
+assert.equal(marked.length, 43);
 assert.deepEqual([...marked].sort(), additions.filter(id => id !== 'cn_t_34_85_tpo_50').sort());
 const readData = file => {
   const context = { window: {} };

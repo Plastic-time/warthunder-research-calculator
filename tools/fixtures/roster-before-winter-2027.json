@@ -1,0 +1,116 @@
+{
+  "ids": [
+    "su_22m4_iriaf",
+    "r_38_belgium",
+    "us_himag",
+    "uk_battleship_king_georg_v",
+    "ussr_aero_nkl_26_42"
+  ],
+  "manifest": {
+    "database/ussr/ussr_aviation.json": {
+      "units": 201,
+      "sha256": "da8c6e6625000ab703879ad9eeb2749a99a9683294448538643ffc939c5264e6"
+    },
+    "database/france/france_aviation.json": {
+      "units": 116,
+      "sha256": "6b7628b400025dd5bd09c5dae0d7946862ab4d9f313d2b854653fa9d29f109fd"
+    },
+    "database/usa/usa_ground.json": {
+      "units": 157,
+      "sha256": "7c61f70f836309cc91089347d7398066ed7266750236cd23647413c39c52651e"
+    },
+    "database/britain/britain_ships.json": {
+      "units": 59,
+      "sha256": "f65834b737efd7c555333efb3044492215caff868ee1dbb4d7cc1f09d469f9cc"
+    },
+    "database/ussr/ussr_ground.json": {
+      "units": 196,
+      "sha256": "cffe342a88e548d45f3249b3f1ff21e0e0ca2062831f96b8a6fd8616e705f28f"
+    }
+  },
+  "audit": {
+    "ussr/aviation": {
+      "ids": [
+        "su_22m4_iriaf"
+      ],
+      "gameOnlyCount": 3,
+      "candidates": []
+    },
+    "france/aviation": {
+      "ids": [
+        "r_38_belgium"
+      ],
+      "gameOnlyCount": 3,
+      "candidates": []
+    },
+    "usa/ground": {
+      "ids": [
+        "us_himag"
+      ],
+      "gameOnlyCount": 3,
+      "candidates": []
+    },
+    "britain/ships": {
+      "ids": [
+        "uk_battleship_king_georg_v"
+      ],
+      "gameOnlyCount": 2,
+      "candidates": []
+    },
+    "ussr/ground": {
+      "ids": [
+        "ussr_aero_nkl_26_42"
+      ],
+      "gameOnlyCount": 3,
+      "candidates": []
+    }
+  },
+  "acquisitionCounts": {
+    "golden-eagles": 373,
+    "pack": 111,
+    "special": 315
+  },
+  "chunks": {
+    "ussr_aviation": {
+      "path": "database/modifications/ussr_aviation.json",
+      "vehicles": 201,
+      "modifications": 3147,
+      "bytes": 648260,
+      "sha256": "c8901681326df8402272d68cc7ff3551216bce22a7b6acaaa4820e343190a446"
+    },
+    "france_aviation": {
+      "path": "database/modifications/france_aviation.json",
+      "vehicles": 116,
+      "modifications": 1807,
+      "bytes": 347947,
+      "sha256": "f546f4fc8da46f80304650b061216f126f9ee0e2525b15ca43ad66ee1eb422db"
+    },
+    "usa_ground": {
+      "path": "database/modifications/usa_ground.json",
+      "vehicles": 155,
+      "modifications": 2610,
+      "bytes": 345974,
+      "sha256": "beb504a8d9789479e8b2b19fb1fac7308d1e19e2ae01b2dc35e0c55de15b0198"
+    },
+    "britain_ships": {
+      "path": "database/modifications/britain_ships.json",
+      "vehicles": 59,
+      "modifications": 1153,
+      "bytes": 178146,
+      "sha256": "fa197b9081c405fe671526965badc81e0ebf603c4a543f1f37e808d5fd787424"
+    },
+    "ussr_ground": {
+      "path": "database/modifications/ussr_ground.json",
+      "vehicles": 195,
+      "modifications": 3204,
+      "bytes": 431490,
+      "sha256": "91c660f31fefa3a8842046ed6e3163aa08e94a3efbfe2753358a7ddf7c09d6a7"
+    }
+  },
+  "catalogStats": {
+    "treeUnits": 3317,
+    "vehicles": 3307,
+    "modifications": 53970,
+    "chunks": 44
+  }
+}

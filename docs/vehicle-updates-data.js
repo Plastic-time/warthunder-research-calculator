@@ -8,13 +8,15 @@ window.WTVehicleUpdates = {
   "announcement": "https://warthunder.com/en/game/changelog/current/1930",
   "trees": {
     "usa/ground": [
-      "us_m1134"
+      "us_m1134",
+      "us_himag"
     ],
     "germany/ground": [
       "germ_leopard_1a3"
     ],
     "ussr/ground": [
-      "ussr_t_80bv_rm"
+      "ussr_t_80bv_rm",
+      "ussr_aero_nkl_26_42"
     ],
     "britain/ground": [],
     "japan/ground": [
@@ -41,7 +43,8 @@ window.WTVehicleUpdates = {
     ],
     "ussr/aviation": [
       "su_35s",
-      "mig_29m2_egypt"
+      "mig_29m2_egypt",
+      "su_22m4_iriaf"
     ],
     "britain/aviation": [
       "f_35a_raaf",
@@ -60,7 +63,8 @@ window.WTVehicleUpdates = {
     ],
     "france/aviation": [
       "f_35a_netherlands",
-      "mirage_2000_9ead_uae"
+      "mirage_2000_9ead_uae",
+      "r_38_belgium"
     ],
     "sweden/aviation": [
       "f_35a_finland"
@@ -92,7 +96,9 @@ window.WTVehicleUpdates = {
       "germ_sub_type_7b"
     ],
     "ussr/ships": [],
-    "britain/ships": [],
+    "britain/ships": [
+      "uk_battleship_king_georg_v"
+    ],
     "japan/ships": [
       "jp_destroyer_akizuki1959"
     ],

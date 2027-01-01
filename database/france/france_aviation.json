@@ -1877,7 +1877,82 @@
           }
         }
       ],
-      []
+      [
+        {
+          "type": "single",
+          "title": "▄R-38",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/r_38_belgium.png",
+          "br": "2.3",
+          "rp": 0,
+          "sp": 0,
+          "data_unit_id": "r_38_belgium",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "prem",
+          "details": true,
+          "rank": "II",
+          "research_country": "France",
+          "main_role": "Fighter",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": true,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/r_38_belgium",
+            "rank": "II",
+            "battle_rating_context": "default",
+            "battle_ratings": {
+              "AB": "2.3",
+              "RB": "2.3",
+              "SB": "2.3"
+            },
+            "battle_ratings_by_battle": {
+              "default": {
+                "AB": "2.3",
+                "RB": "2.3",
+                "SB": "2.3"
+              }
+            },
+            "research": null,
+            "purchase": null,
+            "purchase_currency": null,
+            "status": "Premium vehicle"
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "2.3",
+                "RB": "2.3",
+                "SB": "2.3"
+              },
+              "tank": {
+                "AB": "2.3",
+                "RB": "2.3",
+                "SB": "2.3"
+              },
+              "ship": {
+                "AB": "2.3",
+                "RB": "2.3",
+                "SB": "2.3"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.54",
+            "commit": "0379631ffca6dad091cd7c4a1aed5a8d8c5b2fac",
+            "official_url": "https://warthunder.com/en/news/10398-special-festive-gifts-and-promotions-in-war-thunder-en",
+            "provenance": "doc/new-year-rewards-2027.md",
+            "modification_status": "verified-game-data",
+            "acquisition": {
+              "type": "event",
+              "channel": "vehicle-event",
+              "url": "https://warthunder.com/en/news/10398-special-festive-gifts-and-promotions-in-war-thunder-en"
+            },
+            "cost_policy": "reward-excluded-from-ordinary-research"
+          }
+        }
+      ]
     ],
     "selected": [],
     "unlock_quantity": null,

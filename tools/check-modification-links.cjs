@@ -74,7 +74,7 @@ async function main() {
     for (const entry of ['/', '/pages/']) for (const width of [390, 1440]) {
       const page = await browser.newPage({ viewport: { width, height: 900 } });
       await page.goto(`http://127.0.0.1:${server.address().port}${entry}`);
-      for (const id of ['pbm_1', 'f-86f-35', 'ka_29', ...catalog.aircraftReview.ids]) {
+      for (const id of ['pbm_1', 'f-86f-35', 'ka_29', ...catalog.aircraftReview.ids, 'su_22m4_iriaf', 'r_38_belgium']) {
         await page.waitForFunction(id => window.ModificationWorkbench?.hasVehicle(id), id);
         await page.evaluate(id => ModificationWorkbench.open(id), id);
         const board = page.locator('#modificationDialog .modification-board');
