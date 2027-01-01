@@ -13,9 +13,9 @@
     "shopSha256": "bf591a5e65edf87c7d89f00ac80604a074fbef90b46b45517e1e98779230b278"
   },
   "current": {
-    "version": "2.63.0.12",
-    "commit": "9c22889555881fc55987a54d597b5f6f84410208",
-    "shopSha256": "b0e7bcdc3b7879218a6819145afd43aff30859e51764de150bdba5ad0356bd29"
+    "version": "2.63.0.54",
+    "commit": "0379631ffca6dad091cd7c4a1aed5a8d8c5b2fac",
+    "shopSha256": "f77d44ca410b2379b038bbde8e6da74cad3cd060e50eb5456e224e2ccce7adcd"
   },
   "trees": {
     "usa/aviation": [
@@ -28,7 +28,8 @@
     ],
     "ussr/aviation": [
       "su_35s",
-      "mig_29m2_egypt"
+      "mig_29m2_egypt",
+      "su_22m4_iriaf"
     ],
     "britain/aviation": [
       "f_35a_raaf",
@@ -47,7 +48,8 @@
     ],
     "france/aviation": [
       "f_35a_netherlands",
-      "mirage_2000_9ead_uae"
+      "mirage_2000_9ead_uae",
+      "r_38_belgium"
     ],
     "sweden/aviation": [
       "f_35a_finland"
@@ -56,13 +58,15 @@
       "f_35i_adir"
     ],
     "usa/ground": [
-      "us_m1134"
+      "us_m1134",
+      "us_himag"
     ],
     "germany/ground": [
       "germ_leopard_1a3"
     ],
     "ussr/ground": [
-      "ussr_t_80bv_rm"
+      "ussr_t_80bv_rm",
+      "ussr_aero_nkl_26_42"
     ],
     "japan/ground": [
       "jp_mmpm"
@@ -103,6 +107,9 @@
     ],
     "ussr/boats": [
       "ussr_tk_1003"
+    ],
+    "britain/ships": [
+      "uk_battleship_king_georg_v"
     ]
   }
 }

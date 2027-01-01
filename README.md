@@ -14,7 +14,7 @@
 
 <p align="center"><strong>English</strong> &nbsp; / &nbsp; <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><sub>3,317 vehicles · 3,307 modification trees · 5 vehicle categories · 7 UI languages</sub></p>
+<p align="center"><sub>3,322 vehicles · 3,312 modification trees · 5 vehicle categories · 7 UI languages</sub></p>
 
 ## Quick Start
 
@@ -88,7 +88,7 @@ Want to unlock specific shells, missiles, or countermeasures without spading the
 ## Data & Limitations
 
 - **Fixed snapshot**: baseline vehicle costs come from game version **2.59.0.17** and do not sync live with the game. Future cost and prerequisite reviews rely on game configuration as the primary source, with the Wiki supplying names, images, and layout. Some legacy importers still draw from older sources, so the dataset is not yet 100% game-config sourced.
-- **Latest reviewed version** **2.63.0.54** updates modifications for the J-35, both Super Hornets and the F-35I, plus battle ratings for 31 aircraft.
+- **Latest reviewed version** **2.63.0.54** updates modifications for the J-35, both Super Hornets and the F-35I, plus battle ratings for 31 aircraft. It also adds [five New Year rewards](doc/new-year-rewards-2027.md) and 87 modifications.
 - **Unknown is not free**: missing costs show as **Not provided**, never `0`. Rank unlock counts still use the project's own rules table. Verify every plan in-game before spending RP or Silver Lions.
 - **Plans stay in your browser**: selections, routes, and RP progress live only in this browser. Nothing is uploaded or synced across devices, and clearing site data deletes them. Vehicle images, Wiki pages, and the online counter require a network connection. The online counter estimates active browsers; if it goes down, calculations keep working.
 

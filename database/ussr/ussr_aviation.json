@@ -9664,6 +9664,90 @@
               }
             }
           }
+        },
+        {
+          "type": "single",
+          "title": "▄Su-22M4",
+          "vehicle_icon": "https://static.encyclopedia.warthunder.com/slots/su_22m4_iriaf.png",
+          "br": "11.0",
+          "rp": 0,
+          "sp": 0,
+          "data_unit_id": "su_22m4_iriaf",
+          "required_unit_id": "",
+          "selected": false,
+          "class_name": "event",
+          "details": true,
+          "rank": "VII",
+          "research_country": "USSR",
+          "main_role": "Strike aircraft",
+          "is_component": false,
+          "component_of": null,
+          "is_premium": false,
+          "is_squadron": false,
+          "wiki": {
+            "url": "https://wiki.warthunder.com/unit/su_22m4_iriaf",
+            "rank": "VII",
+            "battle_rating_context": "air",
+            "battle_ratings": {
+              "AB": "11.3",
+              "RB": "11.0",
+              "SB": "11.0"
+            },
+            "battle_ratings_by_battle": {
+              "air": {
+                "AB": "11.3",
+                "RB": "11.0",
+                "SB": "11.0"
+              },
+              "tank": {
+                "AB": "—",
+                "RB": "11.7",
+                "SB": "11.7"
+              },
+              "ship": {
+                "AB": "11.3",
+                "RB": "11.0",
+                "SB": "—"
+              }
+            },
+            "research": null,
+            "purchase": null,
+            "purchase_currency": null,
+            "status": null
+          },
+          "game_battle_ratings": {
+            "context": "air",
+            "by_battle": {
+              "air": {
+                "AB": "11.3",
+                "RB": "11.0",
+                "SB": "11.0"
+              },
+              "tank": {
+                "AB": "11.3",
+                "RB": "11.7",
+                "SB": "11.7"
+              },
+              "ship": {
+                "AB": "11.3",
+                "RB": "11.0",
+                "SB": "11.0"
+              }
+            }
+          },
+          "game_source": {
+            "version": "2.63.0.54",
+            "commit": "0379631ffca6dad091cd7c4a1aed5a8d8c5b2fac",
+            "official_url": "https://warthunder.com/en/news/10398-special-festive-gifts-and-promotions-in-war-thunder-en",
+            "provenance": "doc/new-year-rewards-2027.md",
+            "modification_status": "verified-game-data",
+            "acquisition": {
+              "type": "event",
+              "channel": "vehicle-event",
+              "url": "https://warthunder.com/en/news/10398-special-festive-gifts-and-promotions-in-war-thunder-en"
+            },
+            "cost_policy": "reward-excluded-from-ordinary-research"
+          }
         }
       ]
     ],

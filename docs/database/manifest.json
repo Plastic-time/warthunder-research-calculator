@@ -4,8 +4,8 @@
   "verified_at": "2026-09-19T06:41:19.929Z",
   "battle_rating_mode": "RB",
   "tree_count": 50,
-  "unit_count": 3317,
-  "unique_units": 3317,
+  "unit_count": 3322,
+  "unique_units": 3322,
   "failures": [],
   "limitations": [
     "Wiki rank unlock counts are unavailable; the calculator retains the existing dict/unlock_quantity.js rules separately from this source snapshot.",
@@ -15,8 +15,8 @@
   "files": [
     {
       "path": "database/usa/usa_ground.json",
-      "units": 157,
-      "sha256": "7c61f70f836309cc91089347d7398066ed7266750236cd23647413c39c52651e",
+      "units": 158,
+      "sha256": "6d91045225f301683726a3ae107cf06a9d6b5f91f56287d7d73d7990f1e1f034",
       "tree_source_sha256": "331b0c504d2bbdec6174ce12b7c83d98ce1e35464bbaec35c97730fb699bee35",
       "added": [
         "us_m7"
@@ -40,8 +40,8 @@
     },
     {
       "path": "database/ussr/ussr_ground.json",
-      "units": 196,
-      "sha256": "cffe342a88e548d45f3249b3f1ff21e0e0ca2062831f96b8a6fd8616e705f28f",
+      "units": 197,
+      "sha256": "d520cb53d247907fca1565fda006e529270a7db15e58f2ddd3ec4ec4226705ae",
       "tree_source_sha256": "331b0c504d2bbdec6174ce12b7c83d98ce1e35464bbaec35c97730fb699bee35",
       "added": [
         "ussr_t_44_kit_4rank",
@@ -170,8 +170,8 @@
     },
     {
       "path": "database/ussr/ussr_aviation.json",
-      "units": 201,
-      "sha256": "da8c6e6625000ab703879ad9eeb2749a99a9683294448538643ffc939c5264e6",
+      "units": 202,
+      "sha256": "6b323588e41ca9388e1d0c3e46ab8ebe1208a0bbb09de238a7d46c6c736f1a72",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "mig_35"
@@ -225,8 +225,8 @@
     },
     {
       "path": "database/france/france_aviation.json",
-      "units": 116,
-      "sha256": "6b7628b400025dd5bd09c5dae0d7946862ab4d9f313d2b854653fa9d29f109fd",
+      "units": 117,
+      "sha256": "7eae58eee242d460e0462109050d18ae7053f9cc718f934723425a752b62ff7f",
       "tree_source_sha256": "94a627c1d5d0aa005d0ea07c0835062db6c9a91b77f43b8dcc56eed5406f4b99",
       "added": [
         "se_203"
@@ -386,8 +386,8 @@
     },
     {
       "path": "database/britain/britain_ships.json",
-      "units": 59,
-      "sha256": "f65834b737efd7c555333efb3044492215caff868ee1dbb4d7cc1f09d469f9cc",
+      "units": 60,
+      "sha256": "41ef183305bb76964d865c4622bc799228268811cb6a0b17b4234d5f59df7e1e",
       "tree_source_sha256": "68089cf4b12f9f785a5cbfb9544ccfcd6ad09ba165ee5c0ff304db363e243dda",
       "added": [
         "uk_egret_class",
@@ -1965,13 +1965,15 @@
     "announcement": "https://warthunder.com/en/game/changelog/current/1930",
     "trees": {
       "usa/ground": [
-        "us_m1134"
+        "us_m1134",
+        "us_himag"
       ],
       "germany/ground": [
         "germ_leopard_1a3"
       ],
       "ussr/ground": [
-        "ussr_t_80bv_rm"
+        "ussr_t_80bv_rm",
+        "ussr_aero_nkl_26_42"
       ],
       "britain/ground": [],
       "japan/ground": [
@@ -1998,7 +2000,8 @@
       ],
       "ussr/aviation": [
         "su_35s",
-        "mig_29m2_egypt"
+        "mig_29m2_egypt",
+        "su_22m4_iriaf"
       ],
       "britain/aviation": [
         "f_35a_raaf",
@@ -2017,7 +2020,8 @@
       ],
       "france/aviation": [
         "f_35a_netherlands",
-        "mirage_2000_9ead_uae"
+        "mirage_2000_9ead_uae",
+        "r_38_belgium"
       ],
       "sweden/aviation": [
         "f_35a_finland"
@@ -2049,7 +2053,9 @@
         "germ_sub_type_7b"
       ],
       "ussr/ships": [],
-      "britain/ships": [],
+      "britain/ships": [
+        "uk_battleship_king_georg_v"
+      ],
       "japan/ships": [
         "jp_destroyer_akizuki1959"
       ],
@@ -2093,6 +2099,29 @@
       "version": "7d4f988a725373a294bc14bacc2bcf56f3a48115dad1139ffb0d9df22174b228",
       "wpcost.blkx": "795022cec034fe739d734f1eb133c0247bd26a79c15df774322117d18909dff4",
       "modifications.blkx": "43c5a5be1fde58c76c25cc57dea76cba6790ea57afbf75a63ea4b28ce3ab5b99",
+      "units_modifications.csv": "34ed227a7506653206bd0fe5fbbc8506678f889b0eac8cf40e781508eb5ec833",
+      "units_weaponry.csv": "a8ea93af67357e5ee17797f33e5c037ab7e8850ae200a49d942750366fea965b"
+    }
+  },
+  "winterRewards": {
+    "version": "2.63.0.54",
+    "commit": "0379631ffca6dad091cd7c4a1aed5a8d8c5b2fac",
+    "ids": [
+      "su_22m4_iriaf",
+      "r_38_belgium",
+      "us_himag",
+      "uk_battleship_king_georg_v",
+      "ussr_aero_nkl_26_42"
+    ],
+    "provenance": "doc/new-year-rewards-2027.md",
+    "fullSnapshotUpgrade": false,
+    "sources": {
+      "version": "7d4f988a725373a294bc14bacc2bcf56f3a48115dad1139ffb0d9df22174b228",
+      "shop.blkx": "f77d44ca410b2379b038bbde8e6da74cad3cd060e50eb5456e224e2ccce7adcd",
+      "rank.blkx": "92755a34bc15db4025fb5f0a8c75bf97ba03cc9baeafe8e4ea5dcb25e2e0bb22",
+      "wpcost.blkx": "795022cec034fe739d734f1eb133c0247bd26a79c15df774322117d18909dff4",
+      "modifications.blkx": "43c5a5be1fde58c76c25cc57dea76cba6790ea57afbf75a63ea4b28ce3ab5b99",
+      "units.csv": "03f1e451697aeb692a0b83c4bc55e3c13ea8c87ee1ed87aefe84304e659ee7d3",
       "units_modifications.csv": "34ed227a7506653206bd0fe5fbbc8506678f889b0eac8cf40e781508eb5ec833",
       "units_weaponry.csv": "a8ea93af67357e5ee17797f33e5c037ab7e8850ae200a49d942750366fea965b"
     }

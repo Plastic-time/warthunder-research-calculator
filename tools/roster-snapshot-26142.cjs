@@ -1,4 +1,5 @@
 // Reconstruct the preceding snapshot for the repository's historical integrity checks.
+const winter = require('./fixtures/roster-before-winter-2027.json');
 const previous = require('./fixtures/roster-before-26142.json');
 const aircraft = require('./fixtures/aircraft-review-26354.json');
 const spectre = require('./fixtures/roster-before-263.json');
@@ -18,6 +19,12 @@ function indexNodes(tree) {
 
 function restoreTree(value) {
   const tree = structuredClone(value);
+  for (const row of tree) {
+    for (const column of row.premium_vehicles || []) {
+      const index = column.findIndex(unit => winter.ids.includes(unit.data_unit_id));
+      if (index >= 0) column.splice(index, 1);
+    }
+  }
   const nodes = indexNodes(tree);
   for (const { ids, ratings } of aircraft.previousRatings) {
     for (const id of ids) {
@@ -51,7 +58,7 @@ function restoreLayout(tree, previous) {
 function restoreReviews(value, undo) {
   const copy = structuredClone(value);
   delete copy.aircraftReview;
-  for (const [field, review] of [['spectre35', spectre], ['rosterUpdate', previous]]) {
+  for (const [field, review] of [['winterRewards', winter], ['spectre35', spectre], ['rosterUpdate', previous]]) {
     if (!copy[field]) continue;
     delete copy[field];
     undo(copy, review);
@@ -96,7 +103,7 @@ function restoreCatalog(value) {
 
 function restoreChunk(value) {
   const copy = structuredClone(value);
-  for (const id of [...spectre.ids, ...previous.ids]) delete copy.v[id];
+  for (const id of [...winter.ids, ...spectre.ids, ...previous.ids]) delete copy.v[id];
   for (const [id, entry] of Object.entries(spectre.vehicles)) {
     if (!copy.v[id]) continue;
     const hash = createHash('sha256').update(JSON.stringify(copy.v[id]) + '\n').digest('hex');

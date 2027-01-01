@@ -11,8 +11,8 @@ const snapshot = (country, type) => require('../docs/database/' + country + '/' 
 test('all reviewed roster entries appear once with a localized name and a complete modification tree', () => {
   assert.equal(manifest.rosterUpdate.commit, '4268c8d0acfeeb8ba175176fabce053ceb74702f');
   assert.equal(manifest.spectre35.commit, '9c22889555881fc55987a54d597b5f6f84410208');
-  for (const review of [manifest.rosterUpdate, manifest.spectre35]) {
-    assert.equal(new Set(review.ids).size, review === manifest.spectre35 ? 39 : 31);
+  for (const review of [manifest.rosterUpdate, manifest.spectre35, manifest.winterRewards]) {
+    assert.equal(new Set(review.ids).size, review === manifest.winterRewards ? 5 : review === manifest.spectre35 ? 39 : 31);
     const seen = [];
     for (const [tree, audit] of Object.entries(roster.trees)) {
       const [country, type] = tree.split('/');
@@ -100,4 +100,23 @@ test('F-35I retains the old SPICE save key as an alias for SPICE 1000', () => {
   assert.equal(jet.aliases?.il_spice_1000_2000, 'il_spice_1000');
   assert(!jet.m.some(m => m[0] === 'il_spice_1000_2000'));
   assert.deepEqual(jet.m.find(m => m[0] === 'il_spice_1000')[10], ['us_jdam']);
+});
+
+test('New Year rewards occupy special slots without ordinary research costs', () => {
+  for (const [country, type, id, rank, br, count, rp, sl] of [
+    ['ussr', 'ground', 'ussr_aero_nkl_26_42', 'I', '1.0', 13, 2970, 890],
+    ['ussr', 'aviation', 'su_22m4_iriaf', 'VII', '11.0', 28, 239400, 371000],
+    ['usa', 'ground', 'us_himag', 'VII', '12.7', 18, 275300, 456000],
+    ['britain', 'ships', 'uk_battleship_king_georg_v', 'VI', '8.0', 17, 227900, 392000],
+    ['france', 'aviation', 'r_38_belgium', 'II', '2.3', 11, 0, 0],
+  ]) {
+    const row = snapshot(country, type).find(r => r.rank === rank);
+    const unit = row.premium_vehicles[1].find(u => u.data_unit_id === id);
+    assert.ok(unit, id);
+    assert.deepEqual([unit.br, unit.rp, unit.sp, unit.required_unit_id], [br, 0, 0, '']);
+    assert.equal(unit.is_premium, id === 'r_38_belgium');
+    assert.equal(unit.game_source.acquisition.type, 'event');
+    const mods = require('../docs/' + catalog.chunks[catalog.vehicles[id]].path).v[id];
+    assert.deepEqual([mods.m.length, ...mods.t], [count, rp, sl]);
+  }
 });
